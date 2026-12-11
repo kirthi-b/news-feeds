@@ -1,10 +1,10 @@
 {
   "meta": {
-    "generated_at": "2026-12-10T09:16:14.343979+00:00",
+    "generated_at": "2026-12-11T09:14:51.292984+00:00",
     "retention_days": 180,
     "bundles_count": 3,
     "queries_count": 22,
-    "items_count": 2823,
+    "items_count": 2837,
     "bundles_file": "config/bundles.md",
     "bundle_specs": {
       "Indiana TOD": [
@@ -129,6 +129,149 @@
   "items": [
     {
       "bundle": "Wayne County TOD",
+      "query": "Detroit housing",
+      "title": "Highland Park city leaders address concerns regarding fire at vacant building - CBS News",
+      "source": "CBS News",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNZl91eGY0SGpReHZTRFBCaHluVnlUT0hubzJFVDgzbU9SbktPUjhTTVNYNy1yNWZ0MXRxeDlPMVRHYnBSYzNrQk1EUW9wVzF4TWtoMkxzQjg5SDdhS1dpd2VNUUtvNnpFbnI3b0k0WTl6SnVxOXRyZkFxM1cxS1A4b0FXcl85V1gyR2ZDMF8tVEZvbDI3aGY2SA?oc=5",
+      "canonical_url": "",
+      "guid": "CBMimAFBVV95cUxNZl91eGY0SGpReHZTRFBCaHluVnlUT0hubzJFVDgzbU9SbktPUjhTTVNYNy1yNWZ0MXRxeDlPMVRHYnBSYzNrQk1EUW9wVzF4TWtoMkxzQjg5SDdhS1dpd2VNUUtvNnpFbnI3b0k0WTl6SnVxOXRyZkFxM1cxS1A4b0FXcl85V1gyR2ZDMF8tVEZvbDI3aGY2SA",
+      "published_ts": 1796948133,
+      "id": "b991c2f7ab0fbbe001fac73f"
+    },
+    {
+      "bundle": "Indiana TOD",
+      "query": "Indianapolis housing",
+      "title": "39 supportive housing units planned for Indy's near east side - WTHR",
+      "source": "WTHR",
+      "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNX2FndlBSelFXa0VuOUlSSlhhd1hHVGtJWlU3bHRUVHM4b0prNUtRVnFIY0hSSktFSmhDS0VJb1NXeEZGLVdfQ3pOb3h6U1UwZm81a3RkRUhLNldZYjhwUGIzeTZpQi1JT0RUdTROVjhud1k4N1JKV1JkeV94UncyT0RtdERQRDM1QWhOaUZ2ZENEMllIOU9CR2dUVDMxclowTXU3Unp4OVFHVkJrSkdZRGFCdEowampCLU9jS0Jub014WUgwTFNvQi1JTmZNV0E0cXFMMW9CdENlYlpkZ2pycFExbTBxZzBWcFRjR2xXdUs?oc=5",
+      "canonical_url": "",
+      "guid": "CBMi8AFBVV95cUxNX2FndlBSelFXa0VuOUlSSlhhd1hHVGtJWlU3bHRUVHM4b0prNUtRVnFIY0hSSktFSmhDS0VJb1NXeEZGLVdfQ3pOb3h6U1UwZm81a3RkRUhLNldZYjhwUGIzeTZpQi1JT0RUdTROVjhud1k4N1JKV1JkeV94UncyT0RtdERQRDM1QWhOaUZ2ZENEMllIOU9CR2dUVDMxclowTXU3Unp4OVFHVkJrSkdZRGFCdEowampCLU9jS0Jub014WUgwTFNvQi1JTmZNV0E0cXFMMW9CdENlYlpkZ2pycFExbTBxZzBWcFRjR2xXdUs",
+      "published_ts": 1796935500,
+      "id": "a064edc7c94e2e411558d5f9"
+    },
+    {
+      "bundle": "Indiana TOD",
+      "query": "Indianapolis economic development",
+      "title": "One Southern Indiana names chief economic development officer - Inside INdiana Business",
+      "source": "Inside INdiana Business",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNYnVIbmxxZWxFajIzbmZwby1LY2t5cENVanpGbWh1NWExMVhsYUpBWXlqSngtbDlaVUM2QnBxMVY3NUp2QXk5Zmpib1dlMlpDRmYyX3k2UV9DVkY0aWJXdlphQ1YtbklGLU94RDhMVUhFdkVQbVpnLXBYRmhIRC1DbWJfTmJZY3ZsWGpIU2VNRE9oY0JqdHNKanVLUDFtTm5kZEw4TjBrY1hMZG5v?oc=5",
+      "canonical_url": "",
+      "guid": "CBMirAFBVV95cUxNYnVIbmxxZWxFajIzbmZwby1LY2t5cENVanpGbWh1NWExMVhsYUpBWXlqSngtbDlaVUM2QnBxMVY3NUp2QXk5Zmpib1dlMlpDRmYyX3k2UV9DVkY0aWJXdlphQ1YtbklGLU94RDhMVUhFdkVQbVpnLXBYRmhIRC1DbWJfTmJZY3ZsWGpIU2VNRE9oY0JqdHNKanVLUDFtTm5kZEw4TjBrY1hMZG5v",
+      "published_ts": 1796935440,
+      "id": "8e0b6ab9fc6423747adb34a8"
+    },
+    {
+      "bundle": "Wayne County TOD",
+      "query": "Detroit housing",
+      "title": "U.S. home sales hit historic slowdown as Metro Detroit home prices climb - FOX 2 Detroit",
+      "source": "FOX 2 Detroit",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBocnRXWGt5NVY5THlhU3NISFI0VmV2OFUzeXR6Ynk2SzZBNDNBNHVsRVAtbGpacER5cFppREI3X3hCWnBUVmVweHNOU3FacHR5XzQxUzNBdHFCeXc1Q3JBVngwSTHSAWpBVV95cUxQQ180XzNBQ0paSVNMQ3dDTk1sZzJkSUdzblF3ZWNRSHJ5YW91WlZPNTI1WGdkOHdIaTNSSDM4RllucldvMEMzQ1dvTHRWaWJKUV8yX0trcGFGRUlXaUdVd2ZJUFRLZ2lOQnhR?oc=5",
+      "canonical_url": "",
+      "guid": "CBMiZEFVX3lxTFBocnRXWGt5NVY5THlhU3NISFI0VmV2OFUzeXR6Ynk2SzZBNDNBNHVsRVAtbGpacER5cFppREI3X3hCWnBUVmVweHNOU3FacHR5XzQxUzNBdHFCeXc1Q3JBVngwSTHSAWpBVV95cUxQQ180XzNBQ0paSVNMQ3dDTk1sZzJkSUdzblF3ZWNRSHJ5YW91WlZPNTI1WGdkOHdIaTNSSDM4RllucldvMEMzQ1dvTHRWaWJKUV8yX0trcGFGRUlXaUdVd2ZJUFRLZ2lOQnhR",
+      "published_ts": 1796934040,
+      "id": "d4f9b1aa59ce2b6b46467710"
+    },
+    {
+      "bundle": "Wayne County TOD",
+      "query": "Detroit housing",
+      "title": "Michigan has a housing shortage problem. Detroit has some answers | The Metro - WDET 101.9 FM",
+      "source": "WDET 101.9 FM",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQOUE0WHFMckpnb2Rtei1IVTRiMHVFYllkSFdWRmRWUTZNTDY4RlU4cWxQRzFEQmtiYWNWVHNWbDk2dThlNWZqa3JNbFRjWGxPWXlHb3NkQWR3UkVpYUFGZEllQTZ2TVcwY2dpaTdfcDRCZkZSOENZbGd0OU1BZG5xM3FMS1VDX0ZtNjI5Mmt2czczTWl1YU1qMElYMXlJbHV0M2NnLTln?oc=5",
+      "canonical_url": "",
+      "guid": "CBMipgFBVV95cUxQOUE0WHFMckpnb2Rtei1IVTRiMHVFYllkSFdWRmRWUTZNTDY4RlU4cWxQRzFEQmtiYWNWVHNWbDk2dThlNWZqa3JNbFRjWGxPWXlHb3NkQWR3UkVpYUFGZEllQTZ2TVcwY2dpaTdfcDRCZkZSOENZbGd0OU1BZG5xM3FMS1VDX0ZtNjI5Mmt2czczTWl1YU1qMElYMXlJbHV0M2NnLTln",
+      "published_ts": 1796933183,
+      "id": "2e3e35123256b3e89c8619e5"
+    },
+    {
+      "bundle": "Wayne County TOD",
+      "query": "Detroit housing",
+      "title": "Nearly 100 Detroit land bank lots are prepped to speed up infill home building - Crain's Detroit Business",
+      "source": "Crain's Detroit Business",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNTWhaYWdBdmlFZk43ZGwzWDgtT3Z4dWctWWxKajB4MThFYnNWcHJEOHl4YkwyUndzVDlMNmZkYmJYekNwcThXNlFvanJjQm5MczZvcGxaRjhPWU9ZMmdaSW5sWl9yUzF0bEVqT3lJX09xY2lTenZuOU9sZjBYeV9peGFwTVhyZWVEaWVKRTFFVjhMbkJUbGFkbGxKSUh4UUdYUmZ6NE9JMA?oc=5",
+      "canonical_url": "",
+      "guid": "CBMipwFBVV95cUxNTWhaYWdBdmlFZk43ZGwzWDgtT3Z4dWctWWxKajB4MThFYnNWcHJEOHl4YkwyUndzVDlMNmZkYmJYekNwcThXNlFvanJjQm5MczZvcGxaRjhPWU9ZMmdaSW5sWl9yUzF0bEVqT3lJX09xY2lTenZuOU9sZjBYeV9peGFwTVhyZWVEaWVKRTFFVjhMbkJUbGFkbGxKSUh4UUdYUmZ6NE9JMA",
+      "published_ts": 1796928660,
+      "id": "1f6bd8acc5f6fc416811357b"
+    },
+    {
+      "bundle": "Indiana TOD",
+      "query": "Indianapolis housing",
+      "title": "Damien Center targets 2027 groundbreaking for $15M apartment development - Indianapolis Business Journal",
+      "source": "Indianapolis Business Journal",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOTXlSSUx5Vjk2TTBtdlRIYl9VVW1aWXRKakV2YXdLNVhGb2RsbEUtbHZvSHlHeG9LamlfTkVJcEp4elF3LTJ1V0Fad1pPWmJZQ0xGUE5pb2gxa0hSdGg3dHNubldWWUc3d0NOeFd5TWdBY1V1RU8zV1dhQnMyc3JuaXZacll1U3lnZlZzNWRuNC11SjdSRkFBaGRfZnd6ZUY0UkE?oc=5",
+      "canonical_url": "",
+      "guid": "CBMiogFBVV95cUxOTXlSSUx5Vjk2TTBtdlRIYl9VVW1aWXRKakV2YXdLNVhGb2RsbEUtbHZvSHlHeG9LamlfTkVJcEp4elF3LTJ1V0Fad1pPWmJZQ0xGUE5pb2gxa0hSdGg3dHNubldWWUc3d0NOeFd5TWdBY1V1RU8zV1dhQnMyc3JuaXZacll1U3lnZlZzNWRuNC11SjdSRkFBaGRfZnd6ZUY0UkE",
+      "published_ts": 1796924340,
+      "id": "b96d73fa0c09272f7dcfd797"
+    },
+    {
+      "bundle": "Wayne County TOD",
+      "query": "Detroit economic development",
+      "title": "Tlaib risks undermining Detroit's hard-won gains | Letters - Detroit Free Press",
+      "source": "Detroit Free Press",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQOVNULTNEM3ZlVlhCNW1NUmNRa2JvcldNS2NNTndodnEtYXdoSDB1NnZkNC1lQWgyMGdBYW1BX3lONzI0cXJMYlNKSkI4SUJEall6NFcxdXBGOUd1U2ZWdzhSUnBZcmEyM2tYb1lRN2w4Q0xuUVYyWlJnVHNJenJKUmZ2amFQempKN2dhWlpiSWhiOXdUNWR3Yno2MzROTkJIZU00elUzNExVckk?oc=5",
+      "canonical_url": "",
+      "guid": "CBMiqwFBVV95cUxQOVNULTNEM3ZlVlhCNW1NUmNRa2JvcldNS2NNTndodnEtYXdoSDB1NnZkNC1lQWgyMGdBYW1BX3lONzI0cXJMYlNKSkI4SUJEall6NFcxdXBGOUd1U2ZWdzhSUnBZcmEyM2tYb1lRN2w4Q0xuUVYyWlJnVHNJenJKUmZ2amFQempKN2dhWlpiSWhiOXdUNWR3Yno2MzROTkJIZU00elUzNExVckk",
+      "published_ts": 1796919420,
+      "id": "f5846c091b6ccf2737c74bdb"
+    },
+    {
+      "bundle": "Indiana TOD",
+      "query": "Indianapolis housing",
+      "title": "Homebuilder revamps plans for 85-acre Noblesville development - Indianapolis Business Journal",
+      "source": "Indianapolis Business Journal",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPTVBWXzV4VG45endzdHpvMUI4U3A2R21OTkxrbnozeTlWUjFGMkVFRVZTNmZ3WlFPeGZYSFdQREkwOXNaOFdJbjZSbHl4OUJtNmVhdk9PUlJJLUVzd1A0eV9pTnVwNkduN0I0ZmpxWV9nNXZuNi1BM3RMZm9raGU1WTA2ekh2ZGhTMXpTcVRGd0ZUbi11?oc=5",
+      "canonical_url": "",
+      "guid": "CBMilAFBVV95cUxPTVBWXzV4VG45endzdHpvMUI4U3A2R21OTkxrbnozeTlWUjFGMkVFRVZTNmZ3WlFPeGZYSFdQREkwOXNaOFdJbjZSbHl4OUJtNmVhdk9PUlJJLUVzd1A0eV9pTnVwNkduN0I0ZmpxWV9nNXZuNi1BM3RMZm9raGU1WTA2ekh2ZGhTMXpTcVRGd0ZUbi11",
+      "published_ts": 1796919282,
+      "id": "08d338c714729246f76cdfe1"
+    },
+    {
+      "bundle": "Wayne County TOD",
+      "query": "Detroit workforce",
+      "title": "Barton Malow Earns 2026 Workplace Recognition in Detroit and Nationally - Construction Owners",
+      "source": "Construction Owners",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPRi1PbXpGdFFTdzJrbG42bVBvUTNTck5sYU1TWXNHTlg1X2VRcmRDZ09nck5FMVpkY1FnWGo2Mk5ISFJ2OFdaejNsVzJDU0laS0ZuS1p4alg2cXBSWVhyZkhneWl2QjlnLXZFaWgybTItM2JHS3lFdXBSN3ZaQjhjMjB0OUo0emZMTHBpX0RHdVJ6OG1MOEd1Ym9nTTZ5Z1l4UTFLVmNKZUp2N2g5X1dkcw?oc=5",
+      "canonical_url": "",
+      "guid": "CBMisAFBVV95cUxPRi1PbXpGdFFTdzJrbG42bVBvUTNTck5sYU1TWXNHTlg1X2VRcmRDZ09nck5FMVpkY1FnWGo2Mk5ISFJ2OFdaejNsVzJDU0laS0ZuS1p4alg2cXBSWVhyZkhneWl2QjlnLXZFaWgybTItM2JHS3lFdXBSN3ZaQjhjMjB0OUo0emZMTHBpX0RHdVJ6OG1MOEd1Ym9nTTZ5Z1l4UTFLVmNKZUp2N2g5X1dkcw",
+      "published_ts": 1796916622,
+      "id": "41e736cb0e331f06ea223f83"
+    },
+    {
+      "bundle": "Indiana TOD",
+      "query": "Indianapolis housing",
+      "title": "Affordability Pressures Continue to Reshape Midwest Suburban Housing Options - REBusinessOnline",
+      "source": "REBusinessOnline",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQU1NLaEZrcXN4QjlQT010d0dMQTA0RGNuWlAwclhVWFRqZk5LZmVpeUh5Unp5OVpRZllyNGhudzhqZFNaa1pGVEdReUdoa3dsQ1FIMlVCbEtmblhfRzBFY0NvVWtNRDFWbURCWmpNX3pQbzlyOFNEekxNY00yZUVvRzB4MXQ3V1pEeWdOVTluSEY5ODNIVV9NWXVkbXRkNnpXOFE5OU9DZlJGUQ?oc=5",
+      "canonical_url": "",
+      "guid": "CBMiqgFBVV95cUxQU1NLaEZrcXN4QjlQT010d0dMQTA0RGNuWlAwclhVWFRqZk5LZmVpeUh5Unp5OVpRZllyNGhudzhqZFNaa1pGVEdReUdoa3dsQ1FIMlVCbEtmblhfRzBFY0NvVWtNRDFWbURCWmpNX3pQbzlyOFNEekxNY00yZUVvRzB4MXQ3V1pEeWdOVTluSEY5ODNIVV9NWXVkbXRkNnpXOFE5OU9DZlJGUQ",
+      "published_ts": 1796909640,
+      "id": "44dbe1394cc67b7cb13a2f92"
+    },
+    {
+      "bundle": "Detroit Mayor",
+      "query": "Detroit Governance",
+      "title": "Longshore Labs Enhances Smart Onboarding in ALPINE | CLM® - The Detroit News",
+      "source": "The Detroit News",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPVjU4U0FqNXN2cnJaMnNDUUxtNjZobmFnQkhfcG1lNldSNm5QUzFGbnRZUUlpaXJjb0w5X0lQUExaQVAzMFpYaUpodVhTRy1oby03XzhkSDhzdzFoTUpaSV9UQ0dlUHJVS3dTSzZnZVA2dnBUX3lvZGQ0SXlPRDlUdmktb1dIYVlQc1FZVmVsYV91ZkNVd1BheFhIcHNNZWl0ZnpIU0lxTjNBYUp4ZzVR?oc=5",
+      "canonical_url": "",
+      "guid": "CBMirwFBVV95cUxPVjU4U0FqNXN2cnJaMnNDUUxtNjZobmFnQkhfcG1lNldSNm5QUzFGbnRZUUlpaXJjb0w5X0lQUExaQVAzMFpYaUpodVhTRy1oby03XzhkSDhzdzFoTUpaSV9UQ0dlUHJVS3dTSzZnZVA2dnBUX3lvZGQ0SXlPRDlUdmktb1dIYVlQc1FZVmVsYV91ZkNVd1BheFhIcHNNZWl0ZnpIU0lxTjNBYUp4ZzVR",
+      "published_ts": 1796903846,
+      "id": "cf224e761db0317309402b61"
+    },
+    {
+      "bundle": "Wayne County TOD",
+      "query": "Detroit housing",
+      "title": "Ann Arbor library prepares a coveted downtown site for large-scale development - Crain's Detroit Business",
+      "source": "Crain's Detroit Business",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOcndJa2thb3pNWGE0c3Rocmg5QkozNGRiUkN1cWpsbGFZRnZ3Zmx3TFZkNGUydTdWeE9LcHRmWExhVVprTHZlSEN0a0dWMnBCY3lJR0drcEhLVS1SWUgzODdOb2Zodm9tUU9WLWdlY0ktc2hiTHVlbVcwYk1zLU92UlBoYTZnQ0VKYmdhUGc4V0JIME44MWZv?oc=5",
+      "canonical_url": "",
+      "guid": "CBMilwFBVV95cUxOcndJa2thb3pNWGE0c3Rocmg5QkozNGRiUkN1cWpsbGFZRnZ3Zmx3TFZkNGUydTdWeE9LcHRmWExhVVprTHZlSEN0a0dWMnBCY3lJR0drcEhLVS1SWUgzODdOb2Zodm9tUU9WLWdlY0ktc2hiTHVlbVcwYk1zLU92UlBoYTZnQ0VKYmdhUGc4V0JIME44MWZv",
+      "published_ts": 1796899500,
+      "id": "01361d9a923f98cbc0068eb9"
+    },
+    {
+      "bundle": "Wayne County TOD",
       "query": "Wayne County workforce",
       "title": "IU School of Nursing in Fort Wayne faculty helps lead $3M initiative strengthening rural nursing workforce - WPTA | 21Alive | Fort Wayne, IN",
       "source": "WPTA | 21Alive | Fort Wayne, IN",
@@ -143,11 +286,44 @@
       "query": "Detroit housing",
       "title": "Detroit Public Schools Community District spreads holiday cheer to families facing housing instability - WXYZ Channel 7",
       "source": "WXYZ Channel 7",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOZFAtcEkyOXJMamotRi1aOFI1RmszcVNLVk5pdG1DMFpLTTFxanlicHpYUVE1TmIxQ1ZuZENMd3N1VDdGV28wdFZsYV8tRjBYMkJKLXhtY25jXzd3UE9ETVlCckdTOWVTRk1KczFwQ1ZYUXAwaW9tOW9OdmlWaHVaWWloUjZ1TlUyaGJpR2Z5VG5tY2VoU29QNDNWTGQ0LWsxR1NjaHVoM09pa0x6QnJVNVdPNUptLXQtR2V6S3RjWW9yOGV6WUt4cW9hWF80b1Y4?oc=5",
+      "canonical_url": "",
+      "guid": "CBMi0AFBVV95cUxOZFAtcEkyOXJMamotRi1aOFI1RmszcVNLVk5pdG1DMFpLTTFxanlicHpYUVE1TmIxQ1ZuZENMd3N1VDdGV28wdFZsYV8tRjBYMkJKLXhtY25jXzd3UE9ETVlCckdTOWVTRk1KczFwQ1ZYUXAwaW9tOW9OdmlWaHVaWWloUjZ1TlUyaGJpR2Z5VG5tY2VoU29QNDNWTGQ0LWsxR1NjaHVoM09pa0x6QnJVNVdPNUptLXQtR2V6S3RjWW9yOGV6WUt4cW9hWF80b1Y4",
+      "published_ts": 1796855592,
+      "id": "7f7383de9a403970ec4656c7"
+    },
+    {
+      "bundle": "Wayne County TOD",
+      "query": "Detroit housing",
+      "title": "Detroit Public Schools Community District spreads holiday cheer to families facing housing instability - WXYZ Channel 7",
+      "source": "WXYZ Channel 7",
       "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPM3pxQmhRNWIyd0RXcUxIY2pVb3pZdnI0U1pIazl2N2RBNFdGM2gzLVZNQ3hRYmZqTDNZM1VtNkdyQ3lIUEJ0b0FGWUw2UGFaZFBqZ241Rm5DeUh6U1ZPMEV3UTJINlpWeEZuYllDVTFzZ1J1VEdtYzZITkxCV3lSU014T1NwN1JheVBvZEF6T3dBYjlrQ0VidnQ0WE1UTlNKNjAzMG5oZDRhMEd2ZVVuYU95NzQ5T05GWHliTVc1RlU0QjV4Z0tB?oc=5",
       "canonical_url": "",
       "guid": "CBMixwFBVV95cUxPM3pxQmhRNWIyd0RXcUxIY2pVb3pZdnI0U1pIazl2N2RBNFdGM2gzLVZNQ3hRYmZqTDNZM1VtNkdyQ3lIUEJ0b0FGWUw2UGFaZFBqZ241Rm5DeUh6U1ZPMEV3UTJINlpWeEZuYllDVTFzZ1J1VEdtYzZITkxCV3lSU014T1NwN1JheVBvZEF6T3dBYjlrQ0VidnQ0WE1UTlNKNjAzMG5oZDRhMEd2ZVVuYU95NzQ5T05GWHliTVc1RlU0QjV4Z0tB",
       "published_ts": 1796844960,
       "id": "5bf14aabb6dce1337a5656a6"
+    },
+    {
+      "bundle": "Indiana TOD",
+      "query": "Indianapolis housing",
+      "title": "Berkadia Announces Three Senior Living Sales in Indiana, Wisconsin, Florida - Connect CRE",
+      "source": "Connect CRE",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNeFdhdEh5Q2R2aC10dGhNTWVJSVNYcUxNNVJDckJjQUdBU2J1Z2dTNjBPTGVPSG8tX1AtWi1wczFaeHpWY0J3SlNsZXZUemFLQ2dtWFFNUlpianZQbG5KSW43WlU2ZHBrMW40TERJNkl1RXJHZ0tRWEJfTUJ6NkhDUGJwbU9RV2dlam9ZTF9STkl3UmF6bzBEVnVxSXNPSGNGZDNMcEdiRUxqdmxPSFE?oc=5",
+      "canonical_url": "",
+      "guid": "CBMirgFBVV95cUxNeFdhdEh5Q2R2aC10dGhNTWVJSVNYcUxNNVJDckJjQUdBU2J1Z2dTNjBPTGVPSG8tX1AtWi1wczFaeHpWY0J3SlNsZXZUemFLQ2dtWFFNUlpianZQbG5KSW43WlU2ZHBrMW40TERJNkl1RXJHZ0tRWEJfTUJ6NkhDUGJwbU9RV2dlam9ZTF9STkl3UmF6bzBEVnVxSXNPSGNGZDNMcEdiRUxqdmxPSFE",
+      "published_ts": 1796843691,
+      "id": "58c1565a2df54eec0a228878"
+    },
+    {
+      "bundle": "Detroit Mayor",
+      "query": "Sheffield Administration",
+      "title": "Former Sheffield Village police officer indicted, accused of sexual misconduct with minors while working as school resource officer - FOX 8 News",
+      "source": "FOX 8 News",
+      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQWWN3ejBSSzNZMkNkS3BFaFN5MFBndTdWRTZNTDhZZ3c5NTBkNVNBYUJya3dlbFlKS25zM0lPRXg0Q3RJWnhkSGx3NktpSXJiUG1qc1ZQcEZuakxndnNDbGFkUy1LdjRQYkZFdUZ0d3R4Q2IzRVM0dGJzbWRrWGFBRmlLNXhOczg0bDk2SU91U2tmVEpPSEM2WlZnWHZ1SHlyajNIa0YteTd2WXh3dWFvTXF5N2cxSkh6YTdnR1JLazVjQkh6Y2RuenQ2Y1h1TjlDZ0ZqY3ZLTnVGV1dYTGVMc0dRY2N4eTlI0gHuAUFVX3lxTE9wc2JGYmVUQVV6X1hEMENKNDdxQW9jaVhnQTB6aVhZRXBoemZqWG4wRDl0eTcza0Zyd3hzZVVCbjQ3UC1EWXl4VDNaRDZrMlRxYVJ5OEx1OEY2cnlLRUZMdXlHYVVzUkN0UU0yU1BNbk5VZnF0MnB3aG9xSHc0V0FGM0kzY01fdmloa1Rrby1DYzlGalYzN3pGamViMldKUlpNWW9QUE11alhZaFE0Rlo5ZjhVQmoyUURvZG9oQXE1VkhuQ1BrSXhveEVteUQyZDZCbklPXzExMGR3SVpuRm85TmYwc1pUNXdzWGpFalE?oc=5",
+      "canonical_url": "",
+      "guid": "CBMi6AFBVV95cUxQWWN3ejBSSzNZMkNkS3BFaFN5MFBndTdWRTZNTDhZZ3c5NTBkNVNBYUJya3dlbFlKS25zM0lPRXg0Q3RJWnhkSGx3NktpSXJiUG1qc1ZQcEZuakxndnNDbGFkUy1LdjRQYkZFdUZ0d3R4Q2IzRVM0dGJzbWRrWGFBRmlLNXhOczg0bDk2SU91U2tmVEpPSEM2WlZnWHZ1SHlyajNIa0YteTd2WXh3dWFvTXF5N2cxSkh6YTdnR1JLazVjQkh6Y2RuenQ2Y1h1TjlDZ0ZqY3ZLTnVGV1dYTGVMc0dRY2N4eTlI0gHuAUFVX3lxTE9wc2JGYmVUQVV6X1hEMENKNDdxQW9jaVhnQTB6aVhZRXBoemZqWG4wRDl0eTcza0Zyd3hzZVVCbjQ3UC1EWXl4VDNaRDZrMlRxYVJ5OEx1OEY2cnlLRUZMdXlHYVVzUkN0UU0yU1BNbk5VZnF0MnB3aG9xSHc0V0FGM0kzY01fdmloa1Rrby1DYzlGalYzN3pGamViMldKUlpNWW9QUE11alhZaFE0Rlo5ZjhVQmoyUURvZG9oQXE1VkhuQ1BrSXhveEVteUQyZDZCbklPXzExMGR3SVpuRm85TmYwc1pUNXdzWGpFalE",
+      "published_ts": 1796838872,
+      "id": "6ed29671e2fe389befdedf7e"
     },
     {
       "bundle": "Indiana TOD",
@@ -181,6 +357,17 @@
       "guid": "CBMiyAFBVV95cUxOUkdQOURLUDY2MndLU0V5M2UwU1BBeTEyWWtqVUw0ZnVkblZwdHRQdk9Ea25wTVJCdEZEOWZsXzFTRjd0N0lnRTM4alFYN2lDdHZEcEVEQ3lkZ0ZicTFNYVJfOTZHR3ZTY096b3VSaFFjYXdJTHRtSXFZTXh4dE12T3hQMWZWellkd0VMTU1odFE3WGdFd2Y1YnpMWUdCaEdneFVyNGZuSVlHYUV4THB0NlR3SmZwenpoLW8zUUlIQ2R5LVZuR1diNg",
       "published_ts": 1796792520,
       "id": "78d131654339fd0614da3921"
+    },
+    {
+      "bundle": "Wayne County TOD",
+      "query": "Detroit economic development",
+      "title": "As she exits, Gretchen Whitmer worries about Michigan’s economic development future - Bridge Michigan",
+      "source": "Bridge Michigan",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOVS00WmNVZEIwcXhmMlFDWGZDcUxpOE9IZGNQNHRQb2hNdWhnVmxnQXJZMnc0ejBOYTFnc3VQc2N0Mm5lSW5idEowU2wwVDZ0ZmxZUDdKVW5wbENyaVViN0tSX0NmQlRoenBsMTZKam8wd0o3UlZoWWVUY2FVZDR6NnVMT0ZhclN0X0NSNTlKdFZGS294Z3ZmeDE3Z1E3YkZEa0tVY2JYTW9TWWFhT0F1M29uNERlUERwelctVWt3?oc=5",
+      "canonical_url": "",
+      "guid": "CBMivgFBVV95cUxOVS00WmNVZEIwcXhmMlFDWGZDcUxpOE9IZGNQNHRQb2hNdWhnVmxnQXJZMnc0ejBOYTFnc3VQc2N0Mm5lSW5idEowU2wwVDZ0ZmxZUDdKVW5wbENyaVViN0tSX0NmQlRoenBsMTZKam8wd0o3UlZoWWVUY2FVZDR6NnVMT0ZhclN0X0NSNTlKdFZGS294Z3ZmeDE3Z1E3YkZEa0tVY2JYTW9TWWFhT0F1M29uNERlUERwelctVWt3",
+      "published_ts": 1796766247,
+      "id": "feb8caf3b6e46e36b3602634"
     },
     {
       "bundle": "Wayne County TOD",
@@ -3066,6 +3253,17 @@
     },
     {
       "bundle": "Indiana TOD",
+      "query": "Indianapolis housing",
+      "title": "It’s time to rethink multifamily housing - Inside INdiana Business",
+      "source": "Inside INdiana Business",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNTHJqYVJhN3ZOZ01zSU9BbURYa3FZdXFseng0SFZqS3B2MTA2R0NUN1RYdTltcVNDZGZzZV81R3M4Y1RwZHk0T28xQ1gwMmViQkVqekJDY2YycVpXem8wWUFqZFBFUDh6dV91b2tkcC1ZSzZXNENlVEk0NERSblBsYXVDNmNWei05SlhXQlpfZw?oc=5",
+      "canonical_url": "",
+      "guid": "CBMijwFBVV95cUxNTHJqYVJhN3ZOZ01zSU9BbURYa3FZdXFseng0SFZqS3B2MTA2R0NUN1RYdTltcVNDZGZzZV81R3M4Y1RwZHk0T28xQ1gwMmViQkVqekJDY2YycVpXem8wWUFqZFBFUDh6dV91b2tkcC1ZSzZXNENlVEk0NERSblBsYXVDNmNWei05SlhXQlpfZw",
+      "published_ts": 1795161600,
+      "id": "4c3ba0eb4b53454ec4da1ec5"
+    },
+    {
+      "bundle": "Indiana TOD",
       "query": "Indianapolis workforce",
       "title": "Ivy Tech Tell City Campus to host Southwest Indiana Workforce Board job fair - 14 News",
       "source": "14 News",
@@ -5527,6 +5725,17 @@
       "guid": "CBMiuAFBVV95cUxQd1VtQWhQSk5PSE5DeTBGbVNLTDN0MG9ndzNCZk5LQ0xYVE01bXJ0UEN3UnVNMXVMQ2pkcXE3ZUJfWjVjdEM3dk9YQUhfaU80MGxwUXFMd1Fud1lZSUZXVjZ4T3pERGJxY3JvYkh4ZDZBSGd4N2xaMUN4VWsxN1VBNlU3VFo5eW1sQk9uUmRUUEhZSF9uN19HN1NBY1BlamZlYkJuMDk0elFGdUlBcU1kYWdNLWpiS3dO",
       "published_ts": 1794556800,
       "id": "ad1b13f52d33c3fa3bb50017"
+    },
+    {
+      "bundle": "Wayne County TOD",
+      "query": "Detroit transit",
+      "title": "Detroit transit officials looking into 'unsafe' incident where 2 horses boarded public bus - 6abc Philadelphia",
+      "source": "6abc Philadelphia",
+      "url": "https://news.google.com/rss/articles/CBMixwdBVV95cUxNYTVDaFFiYjlrbTVFLW9YdzJnQlU2dHZHRk8yUjBqMC03QW9EaFJRWWZBYkJRZGVaNFhGS1JUNEtLZ3IwbjBQY1RIc0ZvSUw2VlotQnJaUFl1UmNEMVpDZnZfZFBpMWtnR0t6MzBxbHpmb0xWSXZJc2VtVjRaV24taFJyWVI5NG5LWVFBSHlESUp4dU80UDVlUDItRUxBNmVMcnRRNDhEd1luOG5zWHJ5TjRPbWlPNzVPTm8xX2NkY1ZBRU5GQURDY181UFBNaTV0YU9SNy13eU80bGt5Rmt3NXFNdTE2eERKaU5XVnY3RnhTOGlGRzRuTXJIeU51YW9fb0VneWduUV9xclhKanBhVVBRbmNQU1k2MnhjNVZrMVhKRXBfZnh5cjhBUVhDR1Rhcll6RXlidmt6QXdUOG1waWhfbHhmR0d6N3h4bGxBNWhEQm5mQ2dzX3Brblo0Zmd0ZVJacjd3UXVVcDNwaDI4dndiSGdlbFpLWWowRzRpU0s2YkNNTmVIVGZKUDZ6dkczZF9pVTNVN0RLcUtORHVfWERFbnBsbmRUVVJ4Q2ctWmQ2NkNzVkhTeHRFTmN1OXlVd2I1YUp1UG1qTGxnN2V4UW56Smd1SnZwT2FzZXJySnE3MEN6ZUNxenM5eEt6NWZ3eTMzU19UNzJWYnpjNVVFRkJSQWNueVdJWTJIV1hsM3lXaXFVMUZ6QzUzc3g2aUxsV0NRbU9NNnktb24xdGNvX0tPRkRJMjd0RFpiWVFDczVyWjlLUjFkVzY3Q2xlcEZraWVzTk8xdHEtdFhPRUJCcjdZQl92WkZPd2hyOFRjd1htV0NBdjFXSy1rVmVaWVV0TFg4S1lsS0FZeERkN3F6b3FZYm1wc2JVakwxMmp4QUt2NVJicHByTWNvMjNSdGNfZE5naXVfc1dMWTQ4Tmd1TU91cG5EUkZnd1pSTkxOVGx1RnJCZ3QzRFFzVllob09HS1diMFJ5V3ZRYTJIb2Vpa2RVRDZHVUN5OEtVNXJnM1pRaHFoUjVvT3FsaVZsYnVEb1A1aUpnMDdTTkg0R21hanBuQXM5YTNYSlNlREhrbGJkck5Id0xyLVE4MS1nV1htNmVoNW9VckNQU05aNGUyOTdyNDN1WTVDSFhscmVnbmZVWDdsWk1YV09fZy0xbGdrWk9sOGI0c3QyZTNQWWRwam16SXhoNTFWRXA0bGtYeGhJWWFlYUlJVUhGMGl3MGZndXVmbWxtQ2R4U2hUNFdVbTBnYzYtTWIzMWd3QjZNeDAzYlktay13?oc=5",
+      "canonical_url": "",
+      "guid": "CBMixwdBVV95cUxNYTVDaFFiYjlrbTVFLW9YdzJnQlU2dHZHRk8yUjBqMC03QW9EaFJRWWZBYkJRZGVaNFhGS1JUNEtLZ3IwbjBQY1RIc0ZvSUw2VlotQnJaUFl1UmNEMVpDZnZfZFBpMWtnR0t6MzBxbHpmb0xWSXZJc2VtVjRaV24taFJyWVI5NG5LWVFBSHlESUp4dU80UDVlUDItRUxBNmVMcnRRNDhEd1luOG5zWHJ5TjRPbWlPNzVPTm8xX2NkY1ZBRU5GQURDY181UFBNaTV0YU9SNy13eU80bGt5Rmt3NXFNdTE2eERKaU5XVnY3RnhTOGlGRzRuTXJIeU51YW9fb0VneWduUV9xclhKanBhVVBRbmNQU1k2MnhjNVZrMVhKRXBfZnh5cjhBUVhDR1Rhcll6RXlidmt6QXdUOG1waWhfbHhmR0d6N3h4bGxBNWhEQm5mQ2dzX3Brblo0Zmd0ZVJacjd3UXVVcDNwaDI4dndiSGdlbFpLWWowRzRpU0s2YkNNTmVIVGZKUDZ6dkczZF9pVTNVN0RLcUtORHVfWERFbnBsbmRUVVJ4Q2ctWmQ2NkNzVkhTeHRFTmN1OXlVd2I1YUp1UG1qTGxnN2V4UW56Smd1SnZwT2FzZXJySnE3MEN6ZUNxenM5eEt6NWZ3eTMzU19UNzJWYnpjNVVFRkJSQWNueVdJWTJIV1hsM3lXaXFVMUZ6QzUzc3g2aUxsV0NRbU9NNnktb24xdGNvX0tPRkRJMjd0RFpiWVFDczVyWjlLUjFkVzY3Q2xlcEZraWVzTk8xdHEtdFhPRUJCcjdZQl92WkZPd2hyOFRjd1htV0NBdjFXSy1rVmVaWVV0TFg4S1lsS0FZeERkN3F6b3FZYm1wc2JVakwxMmp4QUt2NVJicHByTWNvMjNSdGNfZE5naXVfc1dMWTQ4Tmd1TU91cG5EUkZnd1pSTkxOVGx1RnJCZ3QzRFFzVllob09HS1diMFJ5V3ZRYTJIb2Vpa2RVRDZHVUN5OEtVNXJnM1pRaHFoUjVvT3FsaVZsYnVEb1A1aUpnMDdTTkg0R21hanBuQXM5YTNYSlNlREhrbGJkck5Id0xyLVE4MS1nV1htNmVoNW9VckNQU05aNGUyOTdyNDN1WTVDSFhscmVnbmZVWDdsWk1YV09fZy0xbGdrWk9sOGI0c3QyZTNQWWRwam16SXhoNTFWRXA0bGtYeGhJWWFlYUlJVUhGMGl3MGZndXVmbWxtQ2R4U2hUNFdVbTBnYzYtTWIzMWd3QjZNeDAzYlktay13",
+      "published_ts": 1794556800,
+      "id": "f77fc5441a715e684054a3bb"
     },
     {
       "bundle": "Wayne County TOD",
@@ -27453,6 +27662,17 @@
     },
     {
       "bundle": "Wayne County TOD",
+      "query": "Wayne County economic development",
+      "title": "Wayne County Calendar Events - Greenleaf Family Center Services for Deaf - Your Ohio News",
+      "source": "Your Ohio News",
+      "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxPenVLMzFHUjgzZmtRM05PZjBOaHNQb0EtRERKYnBSZ2lPdjFlX3ZtdTZmWW04RGMzTFdwSVpBQUwzeTNlMS1SU1dycE5IYlpEMm1odnBBRFI2bmNOVG9TaTNGM3U0R0FRbnlsYmJTOHBxb3Y2eFIzaHJlTTdsalRya3NRNmdPVHhWVGJNbG0wcXR1V1BtVkJGbE5LMFhsdEN5Nm5Od2dRWnJ5QTh5NFJGeC1EVTFxT1BGeE5YWHBMZDdEck9xeDBVRDlLWHZfcVdPQkRjcjVhUDJEWTlaZUppRDFMRFFWTTNHUkNGYy00Y0JETy0zSWpFNVB6dVBFbUsyOFg0eDljNTRHaWI2cFE?oc=5",
+      "canonical_url": "",
+      "guid": "CBMijgJBVV95cUxPenVLMzFHUjgzZmtRM05PZjBOaHNQb0EtRERKYnBSZ2lPdjFlX3ZtdTZmWW04RGMzTFdwSVpBQUwzeTNlMS1SU1dycE5IYlpEMm1odnBBRFI2bmNOVG9TaTNGM3U0R0FRbnlsYmJTOHBxb3Y2eFIzaHJlTTdsalRya3NRNmdPVHhWVGJNbG0wcXR1V1BtVkJGbE5LMFhsdEN5Nm5Od2dRWnJ5QTh5NFJGeC1EVTFxT1BGeE5YWHBMZDdEck9xeDBVRDlLWHZfcVdPQkRjcjVhUDJEWTlaZUppRDFMRFFWTTNHUkNGYy00Y0JETy0zSWpFNVB6dVBFbUsyOFg0eDljNTRHaWI2cFE",
+      "published_ts": 1783321200,
+      "id": "a822a361210db2219ae72004"
+    },
+    {
+      "bundle": "Wayne County TOD",
       "query": "Wayne County transit",
       "title": "Wayne County can better its transit system | Opinion - The Detroit News",
       "source": "The Detroit News",
@@ -31113,72 +31333,6 @@
       "guid": "CBMixAFBVV95cUxNd0dUUHJieDBTZTItTWRkUDRWbDI2Mzh3NG5oNkk5R2JuQ0dYbWVTRDlzX2E2VVdIYXI1bkY2RkhYV1A3RUl1WVE4UlBWcHlNMlhTYXprTW5uSExWZ2w5eTkxTmdtZ1dzeENNSnFGTk11VVUzcXB3SFNEMUxFc3pvZHhFMm1Tbnd0aWdpQ2xIbmxKZUFhbXFjQ2t1eWxUY2h1MmU5c1pQTFpSdklOdFBXVDNmYU5PSG1DSTdZTkszcHRtak1V",
       "published_ts": 1781431380,
       "id": "ad4e29dd3dd9554133e6ebbd"
-    },
-    {
-      "bundle": "Wayne County TOD",
-      "query": "Detroit workforce",
-      "title": "Saline data center will energize Michigan's workforce | Letter - The Detroit News",
-      "source": "The Detroit News",
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPVFZHUDRySHdVeGQ3cTBIZVpwdlVqZFRuMmIyNTVSek5wWWlEX1dDTjZWdi1lc2ZQbEVsMDVlT21WNVo4dTJBOWdRR2RBeGRfMDRVTk1BRjktTC1RS0JzOU1ScXVTY2pxN19qX2x4NFZpNktIdXpLZlJJQVJKaDYtV3l1UlgxVzZvSm81bndkemNkNlNJX0xSTTBWajM5T0Nzc2duX0daRjJTXzh4VTVCb0FscUpYVlFPdjJCN3ViSGJxY0FXTE9wU3RLY0VOQQ?oc=5",
-      "canonical_url": "",
-      "guid": "CBMizgFBVV95cUxPVFZHUDRySHdVeGQ3cTBIZVpwdlVqZFRuMmIyNTVSek5wWWlEX1dDTjZWdi1lc2ZQbEVsMDVlT21WNVo4dTJBOWdRR2RBeGRfMDRVTk1BRjktTC1RS0JzOU1ScXVTY2pxN19qX2x4NFZpNktIdXpLZlJJQVJKaDYtV3l1UlgxVzZvSm81bndkemNkNlNJX0xSTTBWajM5T0Nzc2duX0daRjJTXzh4VTVCb0FscUpYVlFPdjJCN3ViSGJxY0FXTE9wU3RLY0VOQQ",
-      "published_ts": 1781420400,
-      "id": "8018c3bcb9faf108b97a939d"
-    },
-    {
-      "bundle": "Detroit Mayor",
-      "query": "Detroit Governance",
-      "title": "Detroit vs Cleveland: First Inning Run - Coinbase",
-      "source": "Coinbase",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOZUhtYURjUTNPQ3JNM3VqbHd2dW5WdEVEVzhVOVRiRC1xZGtNak9QbVM2UG9aSkdxd0JkY3NqVklzWHFrdnVNSUJFVmg0Z3B4clc0NlpuRXpHLUpRVXB0d09rR3dDSUxnRDV1NURyMUFzMHc1d0JORTVSa1pPcE14UQ?oc=5",
-      "canonical_url": "",
-      "guid": "CBMigAFBVV95cUxOZUhtYURjUTNPQ3JNM3VqbHd2dW5WdEVEVzhVOVRiRC1xZGtNak9QbVM2UG9aSkdxd0JkY3NqVklzWHFrdnVNSUJFVmg0Z3B4clc0NlpuRXpHLUpRVXB0d09rR3dDSUxnRDV1NURyMUFzMHc1d0JORTVSa1pPcE14UQ",
-      "published_ts": 1781377729,
-      "id": "65264d1b5cd0f18e6e73a7a8"
-    },
-    {
-      "bundle": "Indiana TOD",
-      "query": "Indianapolis housing",
-      "title": "726 Parkway Ave, Indianapolis, IN 46203 - Realtor.com",
-      "source": "Realtor.com",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNR01HSTJOMlA2ak1BY1BXRTVFWEpXSTJkYlhsMUhvRGY3MGlHY2hPZTJEWlhYOXhuMm1NdldGaXRDZTdFV21iZ1dNQldGZFRhbDVMRXdKS25pLV9JanF4QmJZVkJrcXU0V0dHV0JySTl1YXlmeWNiYjRxMjRMMEJQODJqNVQtTVJJM3BzakRBZ2FEUU9J?oc=5",
-      "canonical_url": "",
-      "guid": "CBMilAFBVV95cUxNR01HSTJOMlA2ak1BY1BXRTVFWEpXSTJkYlhsMUhvRGY3MGlHY2hPZTJEWlhYOXhuMm1NdldGaXRDZTdFV21iZ1dNQldGZFRhbDVMRXdKS25pLV9JanF4QmJZVkJrcXU0V0dHV0JySTl1YXlmeWNiYjRxMjRMMEJQODJqNVQtTVJJM3BzakRBZ2FEUU9J",
-      "published_ts": 1781371488,
-      "id": "dd94b108837ebe1f3b4cba8e"
-    },
-    {
-      "bundle": "Indiana TOD",
-      "query": "Indianapolis housing",
-      "title": "2540 W 79th St, Indianapolis, IN 46268 - Realtor.com",
-      "source": "Realtor.com",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQbTBPVDRnVHBKTUtUOVBwcWVDeHVkcXBoQThVMTllSmIxanEzZlBPWkEtMVFMQnozZ3ZUUHVCMW9KTXI4SHotdDh6dWxqWVVoOWtTS0s2VU54Qm9aX1RfUk1rVEZPdXRYZjRZXzFPc0VqdEwzU2pTYUN2dXpwSm5zdWI4QXN3eGt3dDFjLXhxUWRaWVk?oc=5",
-      "canonical_url": "",
-      "guid": "CBMikwFBVV95cUxQbTBPVDRnVHBKTUtUOVBwcWVDeHVkcXBoQThVMTllSmIxanEzZlBPWkEtMVFMQnozZ3ZUUHVCMW9KTXI4SHotdDh6dWxqWVVoOWtTS0s2VU54Qm9aX1RfUk1rVEZPdXRYZjRZXzFPc0VqdEwzU2pTYUN2dXpwSm5zdWI4QXN3eGt3dDFjLXhxUWRaWVk",
-      "published_ts": 1781348555,
-      "id": "1ca8c4f5a2dc663b38ebd694"
-    },
-    {
-      "bundle": "Wayne County TOD",
-      "query": "Wayne County workforce",
-      "title": "Johnson College receives grant to help Wayne County residents access workforce training - fox56.com",
-      "source": "fox56.com",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQbDlBcTEyWUhkMXNBNERRWE5BUlNLUlltM0I4eU9PWXowajgzZ0J3LXktME5mU1Z5NFUwRG43Y2hSVlJubzRyNTJUcFpIUXE4VWpiWHd6dTEzNi1mNFN3YzhWXzhUVnRrcWZrYUtpVzlsOXFJdng3S2t0YmduMHBGN3ViRGsya2J2Mkl1cEJZcG9saUhrWkJuYnhpVE5BRlg4b1UxVGhOTV9CTzVDSDUteFh4RE1Rakk?oc=5",
-      "canonical_url": "",
-      "guid": "CBMitwFBVV95cUxQbDlBcTEyWUhkMXNBNERRWE5BUlNLUlltM0I4eU9PWXowajgzZ0J3LXktME5mU1Z5NFUwRG43Y2hSVlJubzRyNTJUcFpIUXE4VWpiWHd6dTEzNi1mNFN3YzhWXzhUVnRrcWZrYUtpVzlsOXFJdng3S2t0YmduMHBGN3ViRGsya2J2Mkl1cEJZcG9saUhrWkJuYnhpVE5BRlg4b1UxVGhOTV9CTzVDSDUteFh4RE1Rakk",
-      "published_ts": 1781346716,
-      "id": "8fdb1e80fc08ddd2b6e6e0d2"
-    },
-    {
-      "bundle": "Wayne County TOD",
-      "query": "Wayne County workforce",
-      "title": "Johnson College receives grant to help Wayne County residents access workforce training - MSN",
-      "source": "MSN",
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNSUlrTmF6UTNCSjFMcWZJQ213SjczZ0JXVXdrNURGNVR2S0dBUGlRcHhLNEtMaHFjcDZxbkRvRi1GWlhiMEExaHNCaFk2YVRIVTNfOWlqcGpQOE45bWFhOV8taHF6aGRxc3dQdEpZOVR2ZWF6QVFGYlhnMmwtM3lNNEFDVF9Ma3dUbXgybExjWFYzZC1tT3lTeEFKTy1UUFE1bFNwLWp0YU5aRTVkRkNYRmw1NllkcnN1amg1MWZVa2VPMk1VRTRzX29aTlgwZw?oc=5",
-      "canonical_url": "",
-      "guid": "CBMizgFBVV95cUxNSUlrTmF6UTNCSjFMcWZJQ213SjczZ0JXVXdrNURGNVR2S0dBUGlRcHhLNEtMaHFjcDZxbkRvRi1GWlhiMEExaHNCaFk2YVRIVTNfOWlqcGpQOE45bWFhOV8taHF6aGRxc3dQdEpZOVR2ZWF6QVFGYlhnMmwtM3lNNEFDVF9Ma3dUbXgybExjWFYzZC1tT3lTeEFKTy1UUFE1bFNwLWp0YU5aRTVkRkNYRmw1NllkcnN1amg1MWZVa2VPMk1VRTRzX29aTlgwZw",
-      "published_ts": 1781346600,
-      "id": "2fa9e7693de1b492566eb3db"
     }
   ]
 }
