@@ -1,10 +1,10 @@
 {
   "meta": {
-    "generated_at": "2026-12-11T09:14:51.292984+00:00",
+    "generated_at": "2026-12-12T09:15:47.138852+00:00",
     "retention_days": 180,
     "bundles_count": 3,
     "queries_count": 22,
-    "items_count": 2837,
+    "items_count": 2845,
     "bundles_file": "config/bundles.md",
     "bundle_specs": {
       "Indiana TOD": [
@@ -128,6 +128,94 @@
   },
   "items": [
     {
+      "bundle": "Indiana TOD",
+      "query": "Indianapolis workforce",
+      "title": "Gov. Braun Deploys AI Labor Market Monitor to Prepare Hoosiers for Workforce Trends - WIMS AM 1420",
+      "source": "WIMS AM 1420",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNeDEzN1N1SzUyaS1pbXZvQUtXdHpWczJCX0t2YWE1R1owTkFZTXBKbkVXOVlpUDAtaXB6VXJxNlJtMGc1eXM1V0RpMjhsUUpMbFFhY0JvV2thWDJHb3NpNFBkNVZHZjdsbFlJZVBDaXdBS0pEMlVTTDRjZjdFX3ZKbDhoTnREMHFBZ21DZEczenBMa19VckQwbGI2NEJUak14OFpQZlRjdTZGeEhqcHMtTnNHbzJjSHc?oc=5",
+      "canonical_url": "",
+      "guid": "CBMitwFBVV95cUxNeDEzN1N1SzUyaS1pbXZvQUtXdHpWczJCX0t2YWE1R1owTkFZTXBKbkVXOVlpUDAtaXB6VXJxNlJtMGc1eXM1V0RpMjhsUUpMbFFhY0JvV2thWDJHb3NpNFBkNVZHZjdsbFlJZVBDaXdBS0pEMlVTTDRjZjdFX3ZKbDhoTnREMHFBZ21DZEczenBMa19VckQwbGI2NEJUak14OFpQZlRjdTZGeEhqcHMtTnNHbzJjSHc",
+      "published_ts": 1797057324,
+      "id": "8272f43d042621c032a5d6a2"
+    },
+    {
+      "bundle": "Indiana TOD",
+      "query": "Indianapolis housing",
+      "title": "Too much parking? Study says Indy rules could be limiting new businesses and housing - WTHR",
+      "source": "WTHR",
+      "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQOW5MZ2FuVUxLMnNuWUtaclVGUjN5V21jb2Jzd1k4N1Q3Rm1xT0R0eVJDRGppVHVBM0J0R1EtamliQmdJeFlvTnlkeUVoZlI5TVdWYndIT2YybTktdTNMQXpUWTZKcXRMaEs3bG9tWmNMdzJ2QmsweUpmUXBlM3FjMzc0MEdVY2E3d2xpdUJORXFOdjZFRUNvamRuTGpBOUpCZzc5RlZTSW56N1hDb3lTbGxxY2xaNHRkOU5UQ3FDbEJYRGZqR0ZnYU4xU0F1dUtERUhwaE5XYzdaZmFyMDhFQTVGS0lKQVY5QVNqdi1iWEVEbDBHOUdTSWxhLTE?oc=5",
+      "canonical_url": "",
+      "guid": "CBMi_AFBVV95cUxQOW5MZ2FuVUxLMnNuWUtaclVGUjN5V21jb2Jzd1k4N1Q3Rm1xT0R0eVJDRGppVHVBM0J0R1EtamliQmdJeFlvTnlkeUVoZlI5TVdWYndIT2YybTktdTNMQXpUWTZKcXRMaEs3bG9tWmNMdzJ2QmsweUpmUXBlM3FjMzc0MEdVY2E3d2xpdUJORXFOdjZFRUNvamRuTGpBOUpCZzc5RlZTSW56N1hDb3lTbGxxY2xaNHRkOU5UQ3FDbEJYRGZqR0ZnYU4xU0F1dUtERUhwaE5XYzdaZmFyMDhFQTVGS0lKQVY5QVNqdi1iWEVEbDBHOUdTSWxhLTE",
+      "published_ts": 1797029760,
+      "id": "3214a3be83bc97be958c007f"
+    },
+    {
+      "bundle": "Indiana TOD",
+      "query": "Indianapolis economic development",
+      "title": "Indiana’s electricity rate cuts touted as national model for data center growth - Indiana Capital Chronicle",
+      "source": "Indiana Capital Chronicle",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPR21PXy0tS0luVDYtRU1uNXNfdXh6ZkJCQnhSWHh5QjQxbktDTzlRZVNHZmhrMENwTGJ5SXJHZEpWeTM0LTBYcDk1RXJBQUQ5cUdtdU5XQkZUd2gyQ05ydWRjTTdTMlVkUTE0b3J1aS1kU2Y0bmV2MW1BUGluVzd2Wkl0bUdCbFV5SHFfYlZTZlBPMmNTU0lXaTk3OVd2aXdmRmlRc1pqWHpSLWh1RUFZTHFyX3FobE9oaFliSUVUQVBZT2FB?oc=5",
+      "canonical_url": "",
+      "guid": "CBMixAFBVV95cUxPR21PXy0tS0luVDYtRU1uNXNfdXh6ZkJCQnhSWHh5QjQxbktDTzlRZVNHZmhrMENwTGJ5SXJHZEpWeTM0LTBYcDk1RXJBQUQ5cUdtdU5XQkZUd2gyQ05ydWRjTTdTMlVkUTE0b3J1aS1kU2Y0bmV2MW1BUGluVzd2Wkl0bUdCbFV5SHFfYlZTZlBPMmNTU0lXaTk3OVd2aXdmRmlRc1pqWHpSLWh1RUFZTHFyX3FobE9oaFliSUVUQVBZT2FB",
+      "published_ts": 1797028651,
+      "id": "b6f98a74a6c1cfc35e40fa8e"
+    },
+    {
+      "bundle": "Indiana TOD",
+      "query": "Indianapolis housing",
+      "title": "Proposed zoning code changes aim to boost city’s supply - Indianapolis Business Journal",
+      "source": "Indianapolis Business Journal",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOZnVaanZONXZjQ3pvMmhURFByc2FvWlFzeFVkbVN0ZThMbWJpMFpib09MeDg2SWZMb3JSLUtvTldKcWFWdkV6aEE5akFsNDZZc05yQXMxY21qSHpoZXRiTTZvWXRIdjVZVHc4aUtyZzA0VHpyclFnNkxvWkxVdXBVQkdBVmhUci13YkNj?oc=5",
+      "canonical_url": "",
+      "guid": "CBMiiwFBVV95cUxOZnVaanZONXZjQ3pvMmhURFByc2FvWlFzeFVkbVN0ZThMbWJpMFpib09MeDg2SWZMb3JSLUtvTldKcWFWdkV6aEE5akFsNDZZc05yQXMxY21qSHpoZXRiTTZvWXRIdjVZVHc4aUtyZzA0VHpyclFnNkxvWkxVdXBVQkdBVmhUci13YkNj",
+      "published_ts": 1797015600,
+      "id": "64cb5ca6ddcd09efe0230bab"
+    },
+    {
+      "bundle": "Wayne County TOD",
+      "query": "Detroit housing",
+      "title": "Detroit landlords band together with new trade association - Crain's Detroit Business",
+      "source": "Crain's Detroit Business",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNWVVtNy0zdzdMUnpEU0RLX2FtSnBNMUhVR3J1eXpZWE5rbEtFRW9zVTFKdDZqMEFzM21VUTZXYUtXUE9neFR3Uk1DN3dBc3V0cGkxcnRPVkVyZVY1cThZMHF1SDVkT2tndnVrYk1SUlNyQm5MZVlfaHNzYVFlbE1RWDM5OTNhSjZ5dmhLdUtKdHhaMmRj?oc=5",
+      "canonical_url": "",
+      "guid": "CBMilAFBVV95cUxNWVVtNy0zdzdMUnpEU0RLX2FtSnBNMUhVR3J1eXpZWE5rbEtFRW9zVTFKdDZqMEFzM21VUTZXYUtXUE9neFR3Uk1DN3dBc3V0cGkxcnRPVkVyZVY1cThZMHF1SDVkT2tndnVrYk1SUlNyQm5MZVlfaHNzYVFlbE1RWDM5OTNhSjZ5dmhLdUtKdHhaMmRj",
+      "published_ts": 1797010500,
+      "id": "6ba3753901822f2a9944948b"
+    },
+    {
+      "bundle": "Indiana TOD",
+      "query": "Indianapolis workforce",
+      "title": "New tool measures AI impact on Indiana workforce - WFYI",
+      "source": "WFYI",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQNDJDZ2xOdVdpd0xhOUlwZExOTkFiR3RjUE1seUhRN21nNXNGTzRVRVJuS2V4aHJYVm5jOXdzeGNwVHJIR0l2RXVabi02d0VrOVdWTmp4TDBkRlJoalp3U2tkTFdaNXFhekJtXzNqbUk5V3B0ZnBsSmswaV90emZ0Y0RmWC1qSjJwbGpieFFnM09NNE83?oc=5",
+      "canonical_url": "",
+      "guid": "CBMilAFBVV95cUxQNDJDZ2xOdVdpd0xhOUlwZExOTkFiR3RjUE1seUhRN21nNXNGTzRVRVJuS2V4aHJYVm5jOXdzeGNwVHJIR0l2RXVabi02d0VrOVdWTmp4TDBkRlJoalp3U2tkTFdaNXFhekJtXzNqbUk5V3B0ZnBsSmswaV90emZ0Y0RmWC1qSjJwbGpieFFnM09NNE83",
+      "published_ts": 1797005400,
+      "id": "2814ca520ffe3b217f0e80e6"
+    },
+    {
+      "bundle": "Indiana TOD",
+      "query": "Indianapolis housing",
+      "title": "Person Shot at Downtown Indianapolis Housing Complex - WIBC 93.1 FM",
+      "source": "WIBC 93.1 FM",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPV04wSV9sY2ZnUEJiZDBDRGNKbU04cjAyck5DTFJ5TXlwZ3lhdDRsM2JUVnQwaDJYUTRRdFdXZ2NEcnRzYXJCOVZvNU1nRGh5M2U1allWNk1uazh6SU9IZVRUajk3ZXVMX1Y3TFdiZ0RXXzg3bHJuSnFFV3JRa19UTExIZw?oc=5",
+      "canonical_url": "",
+      "guid": "CBMigwFBVV95cUxPV04wSV9sY2ZnUEJiZDBDRGNKbU04cjAyck5DTFJ5TXlwZ3lhdDRsM2JUVnQwaDJYUTRRdFdXZ2NEcnRzYXJCOVZvNU1nRGh5M2U1allWNk1uazh6SU9IZVRUajk3ZXVMX1Y3TFdiZ0RXXzg3bHJuSnFFV3JRa19UTExIZw",
+      "published_ts": 1796983544,
+      "id": "abfa32f694788fae246bc450"
+    },
+    {
+      "bundle": "Wayne County TOD",
+      "query": "Wayne County housing",
+      "title": "TDOC: Nurse was being escorted in prison housing unit when she was killed - WKRN News 2",
+      "source": "WKRN News 2",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQVVBpNC1jOFRwTWNBb01BWUtZaGFnZEVQXzdzNGJZUEhlaVZqWkJVNE1teEZoU1ZlSFpINGNVM2c3MXl4MHQ0ZXhPQzVaZmRidi1JaUQ3SXRCSVMxdHQtUUdGclZ0VlVoQnVqVDlZT1dOQUx4X1I2UzlRNE14ZnRKalRHZm5IbEsySjZ4UUpkaktzb2FoR2xldXdreFk3U0pVYlMwZU80QlNIajBDU1RqNERvNG5fUdIBuwFBVV95cUxNNWowSHZUYkhLUnpfWmw3YnZpd045cjhhbmRvRTBUOVRZMGsyeHBzRExsNHRCaHBHZ1daZWxVdl9QcjVHRWRPR0oyMy1kVUxVVEhHWnFrejFiLW9XNWY5c1RJX3FnWm0xbFctWTRGcXNOd2FZdno1eTNhaFQzTDR5eXE1OWJKX1hDZmMtZTh6dXlzRTZrZFJFdFFOR2t2MmJwcDFKTHJ5dVFYdGdXSUYzc2VlRzVQWDZ4TFJj?oc=5",
+      "canonical_url": "",
+      "guid": "CBMitgFBVV95cUxQVVBpNC1jOFRwTWNBb01BWUtZaGFnZEVQXzdzNGJZUEhlaVZqWkJVNE1teEZoU1ZlSFpINGNVM2c3MXl4MHQ0ZXhPQzVaZmRidi1JaUQ3SXRCSVMxdHQtUUdGclZ0VlVoQnVqVDlZT1dOQUx4X1I2UzlRNE14ZnRKalRHZm5IbEsySjZ4UUpkaktzb2FoR2xldXdreFk3U0pVYlMwZU80QlNIajBDU1RqNERvNG5fUdIBuwFBVV95cUxNNWowSHZUYkhLUnpfWmw3YnZpd045cjhhbmRvRTBUOVRZMGsyeHBzRExsNHRCaHBHZ1daZWxVdl9QcjVHRWRPR0oyMy1kVUxVVEhHWnFrejFiLW9XNWY5c1RJX3FnWm0xbFctWTRGcXNOd2FZdno1eTNhaFQzTDR5eXE1OWJKX1hDZmMtZTh6dXlzRTZrZFJFdFFOR2t2MmJwcDFKTHJ5dVFYdGdXSUYzc2VlRzVQWDZ4TFJj",
+      "published_ts": 1796964824,
+      "id": "6b5c73e503f6b2f2c0eac212"
+    },
+    {
       "bundle": "Wayne County TOD",
       "query": "Detroit housing",
       "title": "Highland Park city leaders address concerns regarding fire at vacant building - CBS News",
@@ -192,6 +280,17 @@
       "guid": "CBMipwFBVV95cUxNTWhaYWdBdmlFZk43ZGwzWDgtT3Z4dWctWWxKajB4MThFYnNWcHJEOHl4YkwyUndzVDlMNmZkYmJYekNwcThXNlFvanJjQm5MczZvcGxaRjhPWU9ZMmdaSW5sWl9yUzF0bEVqT3lJX09xY2lTenZuOU9sZjBYeV9peGFwTVhyZWVEaWVKRTFFVjhMbkJUbGFkbGxKSUh4UUdYUmZ6NE9JMA",
       "published_ts": 1796928660,
       "id": "1f6bd8acc5f6fc416811357b"
+    },
+    {
+      "bundle": "Indiana TOD",
+      "query": "Indianapolis workforce",
+      "title": "Indiana unemployment insurance program targeted in nationwide cybersecurity attack, takes portal down in response - WTHR",
+      "source": "WTHR",
+      "url": "https://news.google.com/rss/articles/CBMivgJBVV95cUxNOGw0T3RCZVV0M3lvR2J2MFFRbFI0SVFWYnpUZ1A2VDA5a0NGQjRaYVUwdmNhRXdsZ1Z2bDBhR1U0aW04MVBOcVVDbkFDbU9oYmFfZFJZOFBPUF9DTS1HVUxCSDhpc1BtWjNvWWE4Q21wOEw3OVZ5dmwwd2hPcnhNaXVnTFEtclJLSnFkOUlJZlVvVXhVWm90aV9fRVN3Z2x5MktyQlVCMUNaamJFVW1uWGdWdmJrVDRDVkdWMS0tQXlBNVhhazJqMWpRRjNpQURGNk9UWmpleVRxOXZsNE9KM3g4dTRobzl4RmRXRVdpNkVva0VKNVh5QlRzSFFncGRveEkwZjlxYnN4VVdxa1c2OEszbVl6TkVjQnhMaE5iMnhoVjhtczlTYmdHN05lLXJrUzRnUHRGUnR5RG9Eb0E?oc=5",
+      "canonical_url": "",
+      "guid": "CBMivgJBVV95cUxNOGw0T3RCZVV0M3lvR2J2MFFRbFI0SVFWYnpUZ1A2VDA5a0NGQjRaYVUwdmNhRXdsZ1Z2bDBhR1U0aW04MVBOcVVDbkFDbU9oYmFfZFJZOFBPUF9DTS1HVUxCSDhpc1BtWjNvWWE4Q21wOEw3OVZ5dmwwd2hPcnhNaXVnTFEtclJLSnFkOUlJZlVvVXhVWm90aV9fRVN3Z2x5MktyQlVCMUNaamJFVW1uWGdWdmJrVDRDVkdWMS0tQXlBNVhhazJqMWpRRjNpQURGNk9UWmpleVRxOXZsNE9KM3g4dTRobzl4RmRXRVdpNkVva0VKNVh5QlRzSFFncGRveEkwZjlxYnN4VVdxa1c2OEszbVl6TkVjQnhMaE5iMnhoVjhtczlTYmdHN05lLXJrUzRnUHRGUnR5RG9Eb0E",
+      "published_ts": 1796928000,
+      "id": "67109ca62f1157446fc11048"
     },
     {
       "bundle": "Indiana TOD",
@@ -456,6 +555,17 @@
       "guid": "CBMirAFBVV95cUxQUzk5UWJySmFlOWtVeC1BY0xOdWVRQ3VOT1NOR0s3cDBsbTEtQmlaYXd5elJkNlcxLUtHSllDWmpIcUdLYmpWRUw0dVpIN1lMLUlsTkpSR2JzbExsT0VzWWFZalAzN3NIMktlNC1nSkhTN2xaX0FYOXpSUFdYT0sxZTFjSUl4WnVhNEpROWdhcHZBVHhGMi1WZFZGUHExblRFRDlJa0swbUJOdDI1",
       "published_ts": 1796724360,
       "id": "ddb9f4e754cbf37f0281abd4"
+    },
+    {
+      "bundle": "Wayne County TOD",
+      "query": "Detroit economic development",
+      "title": "Gloomy growth stats, predictions loom over Gov. Whitmer's exit - The Detroit News",
+      "source": "The Detroit News",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxONFBjR3l3Rmt3ajZJVW1RcUVmYm1LSkg0QTBvN2xUTFNFVDh1RkF1OUNKVGhPOGpaWXVKNzlRZzMySU5SRVQ5a1RhaHJlbElvQm9mY0pHdHcwU0QzYnlkaWp6aGpFMmpOcnVEdFVuN0RyLW15dUlPMzJiRFVLVEtYSllxNklFbnhUcDFlaWVKMERVOXJGOV9Jc3VJWGJNMGFjSjFOc0QwUElhLWJjTi1OeXRFT3AtdF80TDN3ZEl3ZTlIdVk?oc=5",
+      "canonical_url": "",
+      "guid": "CBMiwwFBVV95cUxONFBjR3l3Rmt3ajZJVW1RcUVmYm1LSkg0QTBvN2xUTFNFVDh1RkF1OUNKVGhPOGpaWXVKNzlRZzMySU5SRVQ5a1RhaHJlbElvQm9mY0pHdHcwU0QzYnlkaWp6aGpFMmpOcnVEdFVuN0RyLW15dUlPMzJiRFVLVEtYSllxNklFbnhUcDFlaWVKMERVOXJGOV9Jc3VJWGJNMGFjSjFOc0QwUElhLWJjTi1OeXRFT3AtdF80TDN3ZEl3ZTlIdVk",
+      "published_ts": 1796706120,
+      "id": "febe9fdb0c9a186fb3fd1ad4"
     },
     {
       "bundle": "Wayne County TOD",
@@ -1369,6 +1479,17 @@
       "guid": "CBMirgJBVV95cUxOTkd1aXprOHpFT0s3OGRGWTg4dGhqd2w0OHlCaGRuQUk3V2ZDOVptc2lDTUN5RTJpS2Y0UHRiVG12MUFQcnJHUVlJcXUzb3VrbVRJUG1NS1FuNnZKRXJDM29zUTdwZF9HdTE2QWJmQy14Z1RMUkw3SEhOMWoySDdMMzlvVkN0b1ZkcWoxYWd1MlcxYmRoT0s0a3pVczBlbVBSbXpkOW84OXFHUmZEWlllekxyUF9HSENoeUxOVXF4S0h1T0VxdGNMMGswVkthZEprbktCcEdLMkExaUdQYlJoOHZoR2c2NlRoODVPX1EtNDZqX3hBendsNTFUSldMNmtNWGpwRFB2UGhUNnk1TkVsRHh3dlpWd21YSTFXVjl4WEVzQTU0WTVfVnVrMUs1UQ",
       "published_ts": 1796138846,
       "id": "d96786a488a28f6b0715c54f"
+    },
+    {
+      "bundle": "Indiana TOD",
+      "query": "Indianapolis transit",
+      "title": "IndyGo seeks applicants for $2.16 million in transit grants - WRTV",
+      "source": "WRTV",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNRW5YNmlnYmJuTjdHLVctYlRBTE1SNEhaNS1FYmNKb0JKRXAzNWZlR1FzQ3ROdlNkcmlqWWJKcExzOHpzTWNHUHJEeHNWU2pFMVYzUnpCMnhsUmZqdk84SDJLOWY5VUNnZkxkMjh4MUFxSmRiWmdnZUx6ZUM1b1V5UVE1SDFVckNBUEhYU090N1JMQnFTeDMyN3dtckU?oc=5",
+      "canonical_url": "",
+      "guid": "CBMinAFBVV95cUxNRW5YNmlnYmJuTjdHLVctYlRBTE1SNEhaNS1FYmNKb0JKRXAzNWZlR1FzQ3ROdlNkcmlqWWJKcExzOHpzTWNHUHJEeHNWU2pFMVYzUnpCMnhsUmZqdk84SDJLOWY5VUNnZkxkMjh4MUFxSmRiWmdnZUx6ZUM1b1V5UVE1SDFVckNBUEhYU090N1JMQnFTeDMyN3dtckU",
+      "published_ts": 1796138820,
+      "id": "3605e8234f758178be9dd393"
     },
     {
       "bundle": "Wayne County TOD",
@@ -4287,6 +4408,17 @@
     },
     {
       "bundle": "Wayne County TOD",
+      "query": "Wayne County economic development",
+      "title": "Duke Energy Announces Up to $756 Million Investment in Wayne County - EIN News",
+      "source": "EIN News",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNSmRqLVpES1Rxckh2M2p4cElITUM3TUEtSS1UcXlVenJFOTVMdGNWNlcwNEY1Wlo0R25RUTZDMGRMNTQ3QkFXNFY2bjRkSkVMakdWZC1hSWNjMkFROEs5eGhudFEwOGlLSndTbHhQRURXeTJLaXdaNnpmTEp6bF9mZTRCeVBGVVJYdWZLZVRUajBfS3loYVRMV2F5dUtMOXhfaC1zYVFrSVBDUzR5?oc=5",
+      "canonical_url": "",
+      "guid": "CBMirAFBVV95cUxNSmRqLVpES1Rxckh2M2p4cElITUM3TUEtSS1UcXlVenJFOTVMdGNWNlcwNEY1Wlo0R25RUTZDMGRMNTQ3QkFXNFY2bjRkSkVMakdWZC1hSWNjMkFROEs5eGhudFEwOGlLSndTbHhQRURXeTJLaXdaNnpmTEp6bF9mZTRCeVBGVVJYdWZLZVRUajBfS3loYVRMV2F5dUtMOXhfaC1zYVFrSVBDUzR5",
+      "published_ts": 1794988800,
+      "id": "06652eb219715615aa769639"
+    },
+    {
+      "bundle": "Wayne County TOD",
       "query": "Detroit housing",
       "title": "Detroit's North End Gets 32 New Homes as Piety Hill II Breaks Ground - Hoodline",
       "source": "Hoodline",
@@ -5736,6 +5868,17 @@
       "guid": "CBMixwdBVV95cUxNYTVDaFFiYjlrbTVFLW9YdzJnQlU2dHZHRk8yUjBqMC03QW9EaFJRWWZBYkJRZGVaNFhGS1JUNEtLZ3IwbjBQY1RIc0ZvSUw2VlotQnJaUFl1UmNEMVpDZnZfZFBpMWtnR0t6MzBxbHpmb0xWSXZJc2VtVjRaV24taFJyWVI5NG5LWVFBSHlESUp4dU80UDVlUDItRUxBNmVMcnRRNDhEd1luOG5zWHJ5TjRPbWlPNzVPTm8xX2NkY1ZBRU5GQURDY181UFBNaTV0YU9SNy13eU80bGt5Rmt3NXFNdTE2eERKaU5XVnY3RnhTOGlGRzRuTXJIeU51YW9fb0VneWduUV9xclhKanBhVVBRbmNQU1k2MnhjNVZrMVhKRXBfZnh5cjhBUVhDR1Rhcll6RXlidmt6QXdUOG1waWhfbHhmR0d6N3h4bGxBNWhEQm5mQ2dzX3Brblo0Zmd0ZVJacjd3UXVVcDNwaDI4dndiSGdlbFpLWWowRzRpU0s2YkNNTmVIVGZKUDZ6dkczZF9pVTNVN0RLcUtORHVfWERFbnBsbmRUVVJ4Q2ctWmQ2NkNzVkhTeHRFTmN1OXlVd2I1YUp1UG1qTGxnN2V4UW56Smd1SnZwT2FzZXJySnE3MEN6ZUNxenM5eEt6NWZ3eTMzU19UNzJWYnpjNVVFRkJSQWNueVdJWTJIV1hsM3lXaXFVMUZ6QzUzc3g2aUxsV0NRbU9NNnktb24xdGNvX0tPRkRJMjd0RFpiWVFDczVyWjlLUjFkVzY3Q2xlcEZraWVzTk8xdHEtdFhPRUJCcjdZQl92WkZPd2hyOFRjd1htV0NBdjFXSy1rVmVaWVV0TFg4S1lsS0FZeERkN3F6b3FZYm1wc2JVakwxMmp4QUt2NVJicHByTWNvMjNSdGNfZE5naXVfc1dMWTQ4Tmd1TU91cG5EUkZnd1pSTkxOVGx1RnJCZ3QzRFFzVllob09HS1diMFJ5V3ZRYTJIb2Vpa2RVRDZHVUN5OEtVNXJnM1pRaHFoUjVvT3FsaVZsYnVEb1A1aUpnMDdTTkg0R21hanBuQXM5YTNYSlNlREhrbGJkck5Id0xyLVE4MS1nV1htNmVoNW9VckNQU05aNGUyOTdyNDN1WTVDSFhscmVnbmZVWDdsWk1YV09fZy0xbGdrWk9sOGI0c3QyZTNQWWRwam16SXhoNTFWRXA0bGtYeGhJWWFlYUlJVUhGMGl3MGZndXVmbWxtQ2R4U2hUNFdVbTBnYzYtTWIzMWd3QjZNeDAzYlktay13",
       "published_ts": 1794556800,
       "id": "f77fc5441a715e684054a3bb"
+    },
+    {
+      "bundle": "Wayne County TOD",
+      "query": "Detroit transit",
+      "title": "Detroit transit officials looking into 'unsafe' incident where 2 horses boarded public bus - ABC7 Bay Area",
+      "source": "ABC7 Bay Area",
+      "url": "https://news.google.com/rss/articles/CBMirA1BVV95cUxOOV82QXRWaE10SmRrdDRiWlZSVHUxYTFadnpEUWN6VzZNQ2RnTlpDVEdxUk1CX2dqX0QtaXhPNWF1aFhVdVl2OGdRUXVYVmFIako2N2ltNFJlR2lHN1Y1TDQ4VjJHc1JUOTBRaFI0Vjg0Qnk0T2VlR09HdmpzYmlHQzlaSzM2S29VaERpUGlwMGdzZU9mUHZwU2xqdXJJR2E3REowb054Q1M3RDFHNmxsQW95NjF0cEdSUEVzU2swVjR2OFQyNEhDT0N5ekdmcXJmQ1JlYkVHaXhybUpnUEt0V3lMY0x4bXI3U05jdjB3eHdOWlBxUXdXbWxndVlwdHltUTByU3JIbk16bDRCaVdrcGxzZ0ZTTW9lY21CcW4yNjM2MURiZGJXTzdKYWgzZDhZakM0LVQ0bVk5UUc4V0R5VV9lZHBvUkJ6cldQNTdhQ2t1dWpteHdjZTlDblJUVnYwcjcxYTVxVVNzRVF6Z3hUVTVrcFJodEpERVB5Q2FxVXZFMl9Tdlc1X0NZS3JxaG9FTTlRRi1jTW1MeEJBYktOV1NybnlIOGdTdkdGTWZpU3Awd3k0OWNqaGl6LUN4UU5SLVZ0b3R5b3RscEhzdjcxMXBXeTdrTjdhLTJMUkxWcVpRajdHczA4aTB6VU8yT3R1OGp6b0taanlxS0pyZ2xOZG1XR0NnQlhxbFV1UmtlNVNIbFAzaWc4bUx1ekJVTVg0MlRBNXlzcjl2aFo2bFVleEZqVmRHcXpicE9BaE5LRm43djhGN1cyejJvb00zb0UxMTFyMExzZHBETDVYREhpcU1UY0k4MkptLWpKNXRULWhqNjh5emFYQW13cHpucHNvQ2tEOUtxRlRpa2FwWW1Ub0tRclNSMkV6QUJtbDlpQWdLUEJQT3lKeWV6RkhvS1cxSGNhQlBTYngyeXNNcVBrcHVIVlE5bTlPX0F2T1hrU3ljdXZCRUpSa25OaUVhY20zOW9td1YwLXdOTUNRNDBJN2dMc0doWF9IakdvZm9aSnQ2NzBWYld0ZFJpNmxEWEh2dHJQMmRFTDhub1ZVTXlpR0dkWWI3bmZqMENzQV81S1I2dkVybURxS0gxLTYydFVMVkF1eEJ3QUpjQmdKOHZ3QWd5NkRIT2tiSHkyeTFVdW9zd1VxYzFXYXkxMVAwRTFiQVpiT2EtamhxdWNSY3pVRTIwM3Z0dlFwaDJzMGc2RkFXSjZfQ042SkkwaXRBaWhKUUtaTS1QYjUwc2kxd3B5VU1lLVJlaUc2YmVLdG9RVXJQdUVOb0F3cFpqejNhQkZfVXV2LXJtVWtLc1drdm44c1cwSzFpUnB6cHVsZW5iTWxmWURSSkQ4WEMyMkpGWHVnU19WNXRVaktrSERLY3duV1l5T3lLSll1NmNWd1JIOU9qT09DRllGb21pdjR6bmZSRW9Idm9mNkNLRUwtRl94R1N4aUxIMGt2YUJGLW55dVdBYTB3YnBlN2xYRVgtSDJEM3k1cTBJRWcwVTJoa0NHSy1CYzI1LVF3YVhESUVJNTYtSXRqR3h1NjdXQU8tQ28zR2dIU3c2eUtQLTRFODB4QlRDbnJIMzM3VVh5bEpmYkxISnpHZkctLTJzd2RkejlfSWszUVhnSE1vZUlibG5zS201YnNYbUNGUnRhZF9HeGpiZW9UeUtQaW5EaDZHOG93eWUxWkxydWNlbERGd3dSdEFnVG12OVoxZE5FeVZINkF6SllLME5hV1FVejlWVU1FbWRIOXZxekhVdUpEczJRdDU1WVNQOWl4N2FncjJKTFhDVkR5Wk54RzFZeGxoNDhYQThiUmVGZzc2RUItOTN6VzI3ZzVpb1NZanhteHZWTTVLdlVQRmE4aDJkcjBNYjJXeWN6N3FVRS1QblptUE5VSXpJbmlrNU9wNVlhSUhvVGVyWnZtcF84U2t6a3h1VXd0TEwtajZtYW9yVk5xWm80Tm56R0JxaXJIZVhtNGJLOW1sQ2R6dG1oWm1CV2twWkNEV3hnN3FFM0JfSXk2UnRNYkl1QUdtT0hWNktPdWxRa1hpVl82SE1WOEVVNFB5a2ZyUEx6UWZZZlpaTldzYVJMelJOUGRPeUlzb0poeFhzYUdVaWJiUWxESHRLQ0VMSXlsOTdQeFk2SmRGVEpMa010Z0JrdlpkSDdBQU56RFQ3MVpQcUZNd0ZYQm9JaVVvN0ZZR3BHQlBMQURzMlY2SDh1RENVYUZHcUR4WkRib25MLTd0SzhIb2dBNGVUVHNwMm9BNjdvcVByeloza1FZ?oc=5",
+      "canonical_url": "",
+      "guid": "CBMirA1BVV95cUxOOV82QXRWaE10SmRrdDRiWlZSVHUxYTFadnpEUWN6VzZNQ2RnTlpDVEdxUk1CX2dqX0QtaXhPNWF1aFhVdVl2OGdRUXVYVmFIako2N2ltNFJlR2lHN1Y1TDQ4VjJHc1JUOTBRaFI0Vjg0Qnk0T2VlR09HdmpzYmlHQzlaSzM2S29VaERpUGlwMGdzZU9mUHZwU2xqdXJJR2E3REowb054Q1M3RDFHNmxsQW95NjF0cEdSUEVzU2swVjR2OFQyNEhDT0N5ekdmcXJmQ1JlYkVHaXhybUpnUEt0V3lMY0x4bXI3U05jdjB3eHdOWlBxUXdXbWxndVlwdHltUTByU3JIbk16bDRCaVdrcGxzZ0ZTTW9lY21CcW4yNjM2MURiZGJXTzdKYWgzZDhZakM0LVQ0bVk5UUc4V0R5VV9lZHBvUkJ6cldQNTdhQ2t1dWpteHdjZTlDblJUVnYwcjcxYTVxVVNzRVF6Z3hUVTVrcFJodEpERVB5Q2FxVXZFMl9Tdlc1X0NZS3JxaG9FTTlRRi1jTW1MeEJBYktOV1NybnlIOGdTdkdGTWZpU3Awd3k0OWNqaGl6LUN4UU5SLVZ0b3R5b3RscEhzdjcxMXBXeTdrTjdhLTJMUkxWcVpRajdHczA4aTB6VU8yT3R1OGp6b0taanlxS0pyZ2xOZG1XR0NnQlhxbFV1UmtlNVNIbFAzaWc4bUx1ekJVTVg0MlRBNXlzcjl2aFo2bFVleEZqVmRHcXpicE9BaE5LRm43djhGN1cyejJvb00zb0UxMTFyMExzZHBETDVYREhpcU1UY0k4MkptLWpKNXRULWhqNjh5emFYQW13cHpucHNvQ2tEOUtxRlRpa2FwWW1Ub0tRclNSMkV6QUJtbDlpQWdLUEJQT3lKeWV6RkhvS1cxSGNhQlBTYngyeXNNcVBrcHVIVlE5bTlPX0F2T1hrU3ljdXZCRUpSa25OaUVhY20zOW9td1YwLXdOTUNRNDBJN2dMc0doWF9IakdvZm9aSnQ2NzBWYld0ZFJpNmxEWEh2dHJQMmRFTDhub1ZVTXlpR0dkWWI3bmZqMENzQV81S1I2dkVybURxS0gxLTYydFVMVkF1eEJ3QUpjQmdKOHZ3QWd5NkRIT2tiSHkyeTFVdW9zd1VxYzFXYXkxMVAwRTFiQVpiT2EtamhxdWNSY3pVRTIwM3Z0dlFwaDJzMGc2RkFXSjZfQ042SkkwaXRBaWhKUUtaTS1QYjUwc2kxd3B5VU1lLVJlaUc2YmVLdG9RVXJQdUVOb0F3cFpqejNhQkZfVXV2LXJtVWtLc1drdm44c1cwSzFpUnB6cHVsZW5iTWxmWURSSkQ4WEMyMkpGWHVnU19WNXRVaktrSERLY3duV1l5T3lLSll1NmNWd1JIOU9qT09DRllGb21pdjR6bmZSRW9Idm9mNkNLRUwtRl94R1N4aUxIMGt2YUJGLW55dVdBYTB3YnBlN2xYRVgtSDJEM3k1cTBJRWcwVTJoa0NHSy1CYzI1LVF3YVhESUVJNTYtSXRqR3h1NjdXQU8tQ28zR2dIU3c2eUtQLTRFODB4QlRDbnJIMzM3VVh5bEpmYkxISnpHZkctLTJzd2RkejlfSWszUVhnSE1vZUlibG5zS201YnNYbUNGUnRhZF9HeGpiZW9UeUtQaW5EaDZHOG93eWUxWkxydWNlbERGd3dSdEFnVG12OVoxZE5FeVZINkF6SllLME5hV1FVejlWVU1FbWRIOXZxekhVdUpEczJRdDU1WVNQOWl4N2FncjJKTFhDVkR5Wk54RzFZeGxoNDhYQThiUmVGZzc2RUItOTN6VzI3ZzVpb1NZanhteHZWTTVLdlVQRmE4aDJkcjBNYjJXeWN6N3FVRS1QblptUE5VSXpJbmlrNU9wNVlhSUhvVGVyWnZtcF84U2t6a3h1VXd0TEwtajZtYW9yVk5xWm80Tm56R0JxaXJIZVhtNGJLOW1sQ2R6dG1oWm1CV2twWkNEV3hnN3FFM0JfSXk2UnRNYkl1QUdtT0hWNktPdWxRa1hpVl82SE1WOEVVNFB5a2ZyUEx6UWZZZlpaTldzYVJMelJOUGRPeUlzb0poeFhzYUdVaWJiUWxESHRLQ0VMSXlsOTdQeFk2SmRGVEpMa010Z0JrdlpkSDdBQU56RFQ3MVpQcUZNd0ZYQm9JaVVvN0ZZR3BHQlBMQURzMlY2SDh1RENVYUZHcUR4WkRib25MLTd0SzhIb2dBNGVUVHNwMm9BNjdvcVByeloza1FZ",
+      "published_ts": 1794556800,
+      "id": "e7117c6b62747adcb18d78c9"
     },
     {
       "bundle": "Wayne County TOD",
@@ -19433,6 +19576,17 @@
       "id": "4e251bec4b9e05214a9a5f5b"
     },
     {
+      "bundle": "Detroit Mayor",
+      "query": "Detroit Government",
+      "title": "NLC program offers AI to assist local governments with cybersecurity efforts - Smart Cities Dive",
+      "source": "Smart Cities Dive",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQemttMHFUcng3dUMxZThuZ0pfYllhZGhfdjl5TW4xWUxtNWVidmxaNjdtNUE3MEh4aldMSFNuRTJyZEEtSFJxRUhKSWlLclJMQkZtWHYzQlY1LThKVHpGR3E2Uk5kMS1PdUIwVEtQTTQ0d3NYenJhSjZQRmNkWGxMQWhaUEtVYURYc29Yb0ZZQVhTZEN0UUc5dHdhMk5lY0ZnUGVlcEJkaw?oc=5",
+      "canonical_url": "",
+      "guid": "CBMipwFBVV95cUxQemttMHFUcng3dUMxZThuZ0pfYllhZGhfdjl5TW4xWUxtNWVidmxaNjdtNUE3MEh4aldMSFNuRTJyZEEtSFJxRUhKSWlLclJMQkZtWHYzQlY1LThKVHpGR3E2Uk5kMS1PdUIwVEtQTTQ0d3NYenJhSjZQRmNkWGxMQWhaUEtVYURYc29Yb0ZZQVhTZEN0UUc5dHdhMk5lY0ZnUGVlcEJkaw",
+      "published_ts": 1787554800,
+      "id": "09ee1841509a0c0576b5908c"
+    },
+    {
       "bundle": "Wayne County TOD",
       "query": "Wayne County workforce",
       "title": "GTP earns award through workforce expo - Goldsboro News-Argus",
@@ -31267,72 +31421,6 @@
       "guid": "CBMizgFBVV95cUxORG5SaVdtQVBzbXV1Z3Z6ZWdYZkVNdHRwYzhqTmdIcnc0bDJ2NWJaQ2UxNnpaakltQW02UFpYZFlEZlhEWFc0X09ra3VHM1hnd3BnMXAwSXBsUi1CVUgyMDJDMHlmZWhjU2Nia2wtRUpGVkhUWF9Leklqa0dLUlRxUXZwa2JtbFg2dlNWODZvdGU1eUVSVnFaY0J6Rm1aODRvTVZ3aEFsNWJ2OFpqUFJkcWFOSTB0SXVMeHdFSGQzX0NSSHphckpGT2xuamo0Zw",
       "published_ts": 1781516940,
       "id": "8235f3fbf9b7cac0c6042b7d"
-    },
-    {
-      "bundle": "Indiana TOD",
-      "query": "Indianapolis economic development",
-      "title": "Indiana commerce secretary leaving post; will serve as adviser until end of year - News From The States",
-      "source": "News From The States",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQTVU2eTlRTVo5NFBMUEg5bEsxTGlBaHBsZEJCaFdEMHg3VlJ1ZjMtTFhnWjFIanF4WnhyekxiVGtwLWNocEpZeVhVWGI5eDNzTHRINGdITUlPR1RnVTFVTHZNaVFXdHNjdHFzLXNueFBTTmlxZjRpOWlkWkxXYzBtbzF6QkZaM1RSY1UwSDJtWlNOUUdfLUNRSkc5UHh3WXhHa1NCdVFPSzI5bEYtS01ZM0w5Vl9hZw?oc=5",
-      "canonical_url": "",
-      "guid": "CBMitgFBVV95cUxQTVU2eTlRTVo5NFBMUEg5bEsxTGlBaHBsZEJCaFdEMHg3VlJ1ZjMtTFhnWjFIanF4WnhyekxiVGtwLWNocEpZeVhVWGI5eDNzTHRINGdITUlPR1RnVTFVTHZNaVFXdHNjdHFzLXNueFBTTmlxZjRpOWlkWkxXYzBtbzF6QkZaM1RSY1UwSDJtWlNOUUdfLUNRSkc5UHh3WXhHa1NCdVFPSzI5bEYtS01ZM0w5Vl9hZw",
-      "published_ts": 1781506800,
-      "id": "55bc2a78157d0b46467e84fc"
-    },
-    {
-      "bundle": "Wayne County TOD",
-      "query": "Wayne County economic development",
-      "title": "State fines Wilson County Animal Services shelter after investigation into dog care - WCTI",
-      "source": "WCTI",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNcHpoRFgxRFRTSUdLX2hnRXNPY04tSy1EUjgwS21TQi1UeWJ6emlvSTRKT2lFMDV6NWU5MElfRHhrd1hBNVUtb0I3bktwV0hMRWM0RUM4V3RkdUJEWlk2YTlsdkhGc1drOE05cXFWZUtQcEM3aHEzODJhVzNSa0VnZjlDOTdVQVFSdkNDNjZzeUxuX0JBRUhTSDZ1ZDVJRDJRcTg0T1dXT0ZMY1hlTlNUUl9LNA?oc=5",
-      "canonical_url": "",
-      "guid": "CBMiswFBVV95cUxNcHpoRFgxRFRTSUdLX2hnRXNPY04tSy1EUjgwS21TQi1UeWJ6emlvSTRKT2lFMDV6NWU5MElfRHhrd1hBNVUtb0I3bktwV0hMRWM0RUM4V3RkdUJEWlk2YTlsdkhGc1drOE05cXFWZUtQcEM3aHEzODJhVzNSa0VnZjlDOTdVQVFSdkNDNjZzeUxuX0JBRUhTSDZ1ZDVJRDJRcTg0T1dXT0ZMY1hlTlNUUl9LNA",
-      "published_ts": 1781506800,
-      "id": "786d193cf72cc17aa6915ad5"
-    },
-    {
-      "bundle": "Detroit Mayor",
-      "query": "\"Mayor Sheffield\"",
-      "title": "Detroit Mayor Sheffield outlines city’s top priorities after historic community survey - ClickOnDetroit | WDIV Local 4",
-      "source": "ClickOnDetroit | WDIV Local 4",
-      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNcGM2VHJINEpYajhkUjFqeTI3TXRITkd3bGdDWXJ1anAzaVNLOVBQR1Utc0FRS2d0NDByZHFYcEptN2FLa0o2azZPaWNRQ3hEZ0NRTTVrbjhiNkRYaTBWN2NLYzhKaDU0eWVZelUyTFo4R2ZPTHFjdzM1bndtbDJCV3V0MVhrbXJ0NzRzNFBwNVRYUWszQmg5UGlmd2lkSkdMUjJ5a3lFMS1DQXA0WllKekI0d1Y4TFVoZjIxWDNfRm96VkhhNnNVX19YWF9kMUcwbktTbWZR?oc=5",
-      "canonical_url": "",
-      "guid": "CBMi1gFBVV95cUxNcGM2VHJINEpYajhkUjFqeTI3TXRITkd3bGdDWXJ1anAzaVNLOVBQR1Utc0FRS2d0NDByZHFYcEptN2FLa0o2azZPaWNRQ3hEZ0NRTTVrbjhiNkRYaTBWN2NLYzhKaDU0eWVZelUyTFo4R2ZPTHFjdzM1bndtbDJCV3V0MVhrbXJ0NzRzNFBwNVRYUWszQmg5UGlmd2lkSkdMUjJ5a3lFMS1DQXA0WllKekI0d1Y4TFVoZjIxWDNfRm96VkhhNnNVX19YWF9kMUcwbktTbWZR",
-      "published_ts": 1781506800,
-      "id": "cc8f1ce82dd52e3b4bafce7b"
-    },
-    {
-      "bundle": "Wayne County TOD",
-      "query": "Detroit economic development",
-      "title": "WATCH: DTE Energy’s Trevor Lauer on why data centers are a win for Michigan - Crain's Detroit",
-      "source": "Crain's Detroit",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNWXItdG1ZVjFJSTV2VXdGUFFISW9TZGJBYng0M1F5YnlOMEZOMWZhZXM0T1J3U19rYzZRQVdsQ212SWdUTXk3NTkxdlAzeWRLNEtQZVpRX2c0ellkYzNfZmpZZU9mZThuSjBOX2FYS0dCd1ZMMl90aXFSaU9UOGo3NHdUYTNTV2d2OHpnbkppc2JaSGpkUnhGYnBqTU16SDdjeFhHZ3o5WGFrSDdkV2NvVW85T0M?oc=5",
-      "canonical_url": "",
-      "guid": "CBMitAFBVV95cUxNWXItdG1ZVjFJSTV2VXdGUFFISW9TZGJBYng0M1F5YnlOMEZOMWZhZXM0T1J3U19rYzZRQVdsQ212SWdUTXk3NTkxdlAzeWRLNEtQZVpRX2c0ellkYzNfZmpZZU9mZThuSjBOX2FYS0dCd1ZMMl90aXFSaU9UOGo3NHdUYTNTV2d2OHpnbkppc2JaSGpkUnhGYnBqTU16SDdjeFhHZ3o5WGFrSDdkV2NvVW85T0M",
-      "published_ts": 1781506800,
-      "id": "5596d2cbce60bb2a62c37d38"
-    },
-    {
-      "bundle": "Wayne County TOD",
-      "query": "Detroit transit",
-      "title": "QLine crash case tests if RTA is immune to lawsuits on accidents - The Detroit News",
-      "source": "The Detroit News",
-      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOd2t3Y0ppQzlrX2gxamZ5VG9JS01OTWMyNFZjVW5mRy05cXpLZExoMVl0b2Zjendpc1hkNTZ5V205MUtJNlZta3lRVzJxcU5EN25DUEZ3cjU0QWZteDh2ZmxCaU5acml0ektKcmpJLUJuRG5pX3EtemFTRG4xa0JZeGVYYUhINGgzX1JPZmR3d2tMMk9sQlRiYjRrRzF6djJDbnNyQnY0aGk2WVR3WDVKdVhVZDZHd0dQTDMyTFVUQm5pWjNETnFVTFc2U3RLb2dxbXc?oc=5",
-      "canonical_url": "",
-      "guid": "CBMi0gFBVV95cUxOd2t3Y0ppQzlrX2gxamZ5VG9JS01OTWMyNFZjVW5mRy05cXpLZExoMVl0b2Zjendpc1hkNTZ5V205MUtJNlZta3lRVzJxcU5EN25DUEZ3cjU0QWZteDh2ZmxCaU5acml0ektKcmpJLUJuRG5pX3EtemFTRG4xa0JZeGVYYUhINGgzX1JPZmR3d2tMMk9sQlRiYjRrRzF6djJDbnNyQnY0aGk2WVR3WDVKdVhVZDZHd0dQTDMyTFVUQm5pWjNETnFVTFc2U3RLb2dxbXc",
-      "published_ts": 1781496120,
-      "id": "1b46978d64f8fbff84e958b2"
-    },
-    {
-      "bundle": "Wayne County TOD",
-      "query": "Wayne County transit",
-      "title": "Trump's America 250 UFC fight is just beyond belief | Letters - Detroit Free Press",
-      "source": "Detroit Free Press",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNd0dUUHJieDBTZTItTWRkUDRWbDI2Mzh3NG5oNkk5R2JuQ0dYbWVTRDlzX2E2VVdIYXI1bkY2RkhYV1A3RUl1WVE4UlBWcHlNMlhTYXprTW5uSExWZ2w5eTkxTmdtZ1dzeENNSnFGTk11VVUzcXB3SFNEMUxFc3pvZHhFMm1Tbnd0aWdpQ2xIbmxKZUFhbXFjQ2t1eWxUY2h1MmU5c1pQTFpSdklOdFBXVDNmYU5PSG1DSTdZTkszcHRtak1V?oc=5",
-      "canonical_url": "",
-      "guid": "CBMixAFBVV95cUxNd0dUUHJieDBTZTItTWRkUDRWbDI2Mzh3NG5oNkk5R2JuQ0dYbWVTRDlzX2E2VVdIYXI1bkY2RkhYV1A3RUl1WVE4UlBWcHlNMlhTYXprTW5uSExWZ2w5eTkxTmdtZ1dzeENNSnFGTk11VVUzcXB3SFNEMUxFc3pvZHhFMm1Tbnd0aWdpQ2xIbmxKZUFhbXFjQ2t1eWxUY2h1MmU5c1pQTFpSdklOdFBXVDNmYU5PSG1DSTdZTkszcHRtak1V",
-      "published_ts": 1781431380,
-      "id": "ad4e29dd3dd9554133e6ebbd"
     }
   ]
 }
