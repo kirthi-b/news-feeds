@@ -1,10 +1,10 @@
 {
   "meta": {
-    "generated_at": "2026-12-13T09:13:52.732127+00:00",
+    "generated_at": "2026-12-14T09:19:14.943755+00:00",
     "retention_days": 180,
     "bundles_count": 3,
     "queries_count": 22,
-    "items_count": 2834,
+    "items_count": 2815,
     "bundles_file": "config/bundles.md",
     "bundle_specs": {
       "Indiana TOD": [
@@ -128,6 +128,28 @@
   },
   "items": [
     {
+      "bundle": "Wayne County TOD",
+      "query": "Detroit transit",
+      "title": "Why did the Detroit People Mover not become part of a larger regional transit system? - Britannica",
+      "source": "Britannica",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQVERJZU1fdlJDQWJqdDZTdFJua1Q5elNtREoyOXcweXJza3Bra2l0c2tVZGdFeTVuZWNkaUxpZC1IYk9fV3pMRXpTOS1ZRkFuai1kc3NxYks2ZnNhVWZPY292RWhHR2xYdG9tc241UHBydGtUSEcwS3NfYTNTb21FVFdmRl9La05KVlVTQlZvQ3ltNTJFNGR3TFlhU2xtTWNGczNlRHdNWnFjMjdlbmNlWjF2ZlZjeHg3?oc=5",
+      "canonical_url": "",
+      "guid": "CBMiuAFBVV95cUxQVERJZU1fdlJDQWJqdDZTdFJua1Q5elNtREoyOXcweXJza3Bra2l0c2tVZGdFeTVuZWNkaUxpZC1IYk9fV3pMRXpTOS1ZRkFuai1kc3NxYks2ZnNhVWZPY292RWhHR2xYdG9tc241UHBydGtUSEcwS3NfYTNTb21FVFdmRl9La05KVlVTQlZvQ3ltNTJFNGR3TFlhU2xtTWNGczNlRHdNWnFjMjdlbmNlWjF2ZlZjeHg3",
+      "published_ts": 1797156759,
+      "id": "49032ff37416f6156a55c970"
+    },
+    {
+      "bundle": "Indiana TOD",
+      "query": "Indianapolis BRT",
+      "title": "What North Charleston can learn from an Indianapolis neighborhood transformed by bus rapid transit - Post and Courier",
+      "source": "Post and Courier",
+      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQRGM3Ym5JRXJoTWRGbEZqSUFlQTk0NnZsbEtSYjZLNXA3c3l1YmQzNm9qMVdvS3UtZXpnT0VHa1RqendndW51S0pXUjFsbmlDZVRxZjNqaWhYX1plV1Z0Y0pYYXladlpJTTB4bjR1cWd5MnRqVk5WWGEzRmdadXFtU1JvSW1GaVlTMWdzVE5Ra1hOaUpJQzBydEpJMjlmaEo0d3FNSTNqa3UxTENsVEIyekFOOVhzai13RzY5WVJNTFJGbVhkaTZyU3RxMm96M1BGY2VlY09TcjVkeW9obGNNQVRySQ?oc=5",
+      "canonical_url": "",
+      "guid": "CBMi4wFBVV95cUxQRGM3Ym5JRXJoTWRGbEZqSUFlQTk0NnZsbEtSYjZLNXA3c3l1YmQzNm9qMVdvS3UtZXpnT0VHa1RqendndW51S0pXUjFsbmlDZVRxZjNqaWhYX1plV1Z0Y0pYYXladlpJTTB4bjR1cWd5MnRqVk5WWGEzRmdadXFtU1JvSW1GaVlTMWdzVE5Ra1hOaUpJQzBydEpJMjlmaEo0d3FNSTNqa3UxTENsVEIyekFOOVhzai13RzY5WVJNTFJGbVhkaTZyU3RxMm96M1BGY2VlY09TcjVkeW9obGNNQVRySQ",
+      "published_ts": 1797155100,
+      "id": "47ccad2fbdd4620cbfc6b7a8"
+    },
+    {
       "bundle": "Indiana TOD",
       "query": "Indianapolis transit",
       "title": "IndyGo Runs Free Christmas Buses on a Sunday Schedule - deeparrival.com",
@@ -181,6 +203,17 @@
       "guid": "CBMiiwFBVV95cUxOZnVaanZONXZjQ3pvMmhURFByc2FvWlFzeFVkbVN0ZThMbWJpMFpib09MeDg2SWZMb3JSLUtvTldKcWFWdkV6aEE5akFsNDZZc05yQXMxY21qSHpoZXRiTTZvWXRIdjVZVHc4aUtyZzA0VHpyclFnNkxvWkxVdXBVQkdBVmhUci13YkNj",
       "published_ts": 1797015600,
       "id": "64cb5ca6ddcd09efe0230bab"
+    },
+    {
+      "bundle": "Indiana TOD",
+      "query": "Indianapolis housing",
+      "title": "Proposed zoning code changes aim to boost city’s supply - Indianapolis Business Journal",
+      "source": "Indianapolis Business Journal",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNTkNQNURBNHpXdDBoNFpsUjg5RGRldkI0ZnZTczNmMGtEWGlSTlVpX1c5ZVhvQkZKai0xaHpvdkF3WnNZY0FNbGhncXg4d2NHT2NleFVQdm4xU1lxckZwQ3lEMGZESEZCVWhOWkFCUWZGUUFBT3ZzZFdoeE15d2h6d0U3UkdWemRnTFhrVUJuU2drZE9scm50Z3lWMXB4aEgwSmM0ZVJZZDRaOGtfRl9KRlBpNElHbW1SeFBUWDZkWHE3czdKenlv?oc=5",
+      "canonical_url": "",
+      "guid": "CBMixwFBVV95cUxNTkNQNURBNHpXdDBoNFpsUjg5RGRldkI0ZnZTczNmMGtEWGlSTlVpX1c5ZVhvQkZKai0xaHpvdkF3WnNZY0FNbGhncXg4d2NHT2NleFVQdm4xU1lxckZwQ3lEMGZESEZCVWhOWkFCUWZGUUFBT3ZzZFdoeE15d2h6d0U3UkdWemRnTFhrVUJuU2drZE9scm50Z3lWMXB4aEgwSmM0ZVJZZDRaOGtfRl9KRlBpNElHbW1SeFBUWDZkWHE3czdKenlv",
+      "published_ts": 1797015600,
+      "id": "faac3409512fa22698101919"
     },
     {
       "bundle": "Wayne County TOD",
@@ -744,6 +777,17 @@
       "id": "6b71ad957fdeb4914241ef7f"
     },
     {
+      "bundle": "Detroit Mayor",
+      "query": "Detroit Government",
+      "title": "Detroit could consider bringing Birch Smith back on minor league deal - Chosunbiz",
+      "source": "Chosunbiz",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBXQmpRTVdHY01GRXI4U1h1MTNXUWVUQUFHNzBwMlphTmkwWmdFMWZfQlp1aDBIZ0txd1dlOFpWYjhLLUZZa3ZCVGs0WUZCRU9iYVV0OG5wcmRyS1JBaHJRVzNfQUhhcmQxR1lOWHZGSG1VYkVtSjZmdTBaZzVJZTTSAZMBQVVfeXFMTnZNb0FIdFFhaEZRZ3k1TUFXMEQtWE1faVZjVWRXRkpkQ0R3Qk5uMzRsZUl0Yzl0NTR4Z281ZTRIVnZnVWRkMERkQXVKZFlsS0RBYzE1VHdKRW0zSG1HUnRfbVNSbW41WjNOTDh6MXczTTMxLUVyemY3TkFfRTh2S2w3VldwRmJuM1lPWEUybDM4azZZ?oc=5",
+      "canonical_url": "",
+      "guid": "CBMif0FVX3lxTFBXQmpRTVdHY01GRXI4U1h1MTNXUWVUQUFHNzBwMlphTmkwWmdFMWZfQlp1aDBIZ0txd1dlOFpWYjhLLUZZa3ZCVGs0WUZCRU9iYVV0OG5wcmRyS1JBaHJRVzNfQUhhcmQxR1lOWHZGSG1VYkVtSjZmdTBaZzVJZTTSAZMBQVVfeXFMTnZNb0FIdFFhaEZRZ3k1TUFXMEQtWE1faVZjVWRXRkpkQ0R3Qk5uMzRsZUl0Yzl0NTR4Z281ZTRIVnZnVWRkMERkQXVKZFlsS0RBYzE1VHdKRW0zSG1HUnRfbVNSbW41WjNOTDh6MXczTTMxLUVyemY3TkFfRTh2S2w3VldwRmJuM1lPWEUybDM4azZZ",
+      "published_ts": 1796544000,
+      "id": "4d77cb8c78d3c618fbd2a829"
+    },
+    {
       "bundle": "Indiana TOD",
       "query": "Indianapolis economic development",
       "title": "Indiana Reports Expose Data Center Costs and Environmental Risks - Peradaban.id",
@@ -1259,6 +1303,17 @@
       "guid": "CBMijAFBVV95cUxQZWlRX2R1c2lQQjRoSVhqRk9IM0tYVlI4bmtnT25OdjhLSGJ0eUZfWThUOWVrR3NKMEZnV3czRzNuUnRacERsSjZWOHZ3aVZiZzRKUnk2OHNyTk13NlFsR2xBTnFmQ0JRNTViQV9wRHNWa3Bfdi1fdkFseFNUbnFUUXpIb0t0LXNmZ2xTUw",
       "published_ts": 1796201535,
       "id": "75457e4cde5ef643261d4b01"
+    },
+    {
+      "bundle": "Detroit Mayor",
+      "query": "Detroit Mayor",
+      "title": "Major League Baseball begins lockout stage - CBS News",
+      "source": "CBS News",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOYy15d2x0eDBCaUVSTWtNbDZGMFRPZndOaldfNWZCbnR1X1FNUGxMWGUxVktieHJLRUdSeU5uT2htOFZPa3hDNmpicHlXMXBIaXlZMFF3bUJWbmJFYy12NVVhZ3hoenpOemFtM0ZyMGM1MzJjUXZjNjY1UUxzY09VRldKak9Ua1pj?oc=5",
+      "canonical_url": "",
+      "guid": "CBMiiAFBVV95cUxOYy15d2x0eDBCaUVSTWtNbDZGMFRPZndOaldfNWZCbnR1X1FNUGxMWGUxVktieHJLRUdSeU5uT2htOFZPa3hDNmpicHlXMXBIaXlZMFF3bUJWbmJFYy12NVVhZ3hoenpOemFtM0ZyMGM1MzJjUXZjNjY1UUxzY09VRldKak9Ua1pj",
+      "published_ts": 1796198400,
+      "id": "29282354ba77d26f83a5bcb8"
     },
     {
       "bundle": "Indiana TOD",
@@ -31036,270 +31091,6 @@
       "guid": "CBMiwwFBVV95cUxQRF9wRFMxSUdGcDJXOHFqLXVVdGtMNXA3VHlDYlRCUWswd0FzVVRrYmxwZzFMOGZOVGxOMEJ4UjNlUWY0VUtQUS0yLU9xbTJIWjNPLTRNcnlhcTJUMVlsU0pWaVlZMG5nMC1fbThfUmRaWW9oSjRPdVVpZ3EwTlBrcE83VGpOQzhZN3Y1NVVVWHRZWUNraFQxY1poWVQzSE9McFcxeU9xdExFcHl0M0QyWUxSeFk3aHYybEtJNk8tSzhnYzQ",
       "published_ts": 1781690880,
       "id": "3bca95f0be27f6d8293ad713"
-    },
-    {
-      "bundle": "Wayne County TOD",
-      "query": "Detroit transit",
-      "title": "ITS America Conference draws record crowds in Detroit - Traffic Technology Today",
-      "source": "Traffic Technology Today",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNUW1yVkhYcjN3cnlhcFNpMF9DVnNCWWtacF9CRWdUb2IxZEJDRExlajNiR3RMQXVyNUlmVTFHOXpyUk92aU9ZekVGOXNSV0FGRmh4a01hM2JYNjI3THFWYXl2Ti1tdWdjd3dUeUh0OHVjTXJ4TlVDSXFkbnJOMThjQzhfa296ZjlqaUlPUlFuY2lRbF9LZW95aVMtVmdnWmJaaXp3c1B2WEk0Uzluc180YUhqaw?oc=5",
-      "canonical_url": "",
-      "guid": "CBMiswFBVV95cUxNUW1yVkhYcjN3cnlhcFNpMF9DVnNCWWtacF9CRWdUb2IxZEJDRExlajNiR3RMQXVyNUlmVTFHOXpyUk92aU9ZekVGOXNSV0FGRmh4a01hM2JYNjI3THFWYXl2Ti1tdWdjd3dUeUh0OHVjTXJ4TlVDSXFkbnJOMThjQzhfa296ZjlqaUlPUlFuY2lRbF9LZW95aVMtVmdnWmJaaXp3c1B2WEk0Uzluc180YUhqaw",
-      "published_ts": 1781683295,
-      "id": "cb48d794935c6da26866da36"
-    },
-    {
-      "bundle": "Detroit Mayor",
-      "query": "Detroit Mayor",
-      "title": "Go Woo-suk Dominates Triple-A, LG Twins Eye Return - 조선일보",
-      "source": "조선일보",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOUTdxV2U0eUNJYlVmSk9IOXVLX1JWV0hVQlVkZDhWYm4tSG5WNzZOenBIbHRRS0dPT216RDB6dWMzQXE0a0Q1WUxPS25mcDgxbkdsSFRaUFZOTzVQLUdqQktCb2NhU3Fhd0pOWlNtdUg1di03YXNnZFdxSjNsUHJVbFFueFVtdw?oc=5",
-      "canonical_url": "",
-      "guid": "CBMihgFBVV95cUxOUTdxV2U0eUNJYlVmSk9IOXVLX1JWV0hVQlVkZDhWYm4tSG5WNzZOenBIbHRRS0dPT216RDB6dWMzQXE0a0Q1WUxPS25mcDgxbkdsSFRaUFZOTzVQLUdqQktCb2NhU3Fhd0pOWlNtdUg1di03YXNnZFdxSjNsUHJVbFFueFVtdw",
-      "published_ts": 1781679600,
-      "id": "b0b6ea424177f0852418733f"
-    },
-    {
-      "bundle": "Detroit Mayor",
-      "query": "Detroit Governance",
-      "title": "Detroit vs Houston: Spread | Prediction Markets - Coinbase",
-      "source": "Coinbase",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPVmZiRnZ6eGhuQnVOSmdOM1hrRFhPWDN1dHFRUzBlb1UtcHNaaWQzUmFwUlZyNGZiSjdaMXN2YnI0TngwZEthMFJwU3U4SjhENHBreHV6bTY1ZmhKak81LUt3OWZYR0duX0NSLVVsTTBOSlktVjltdHQ2UWFFOWxvdUs1aEk?oc=5",
-      "canonical_url": "",
-      "guid": "CBMihAFBVV95cUxPVmZiRnZ6eGhuQnVOSmdOM1hrRFhPWDN1dHFRUzBlb1UtcHNaaWQzUmFwUlZyNGZiSjdaMXN2YnI0TngwZEthMFJwU3U4SjhENHBreHV6bTY1ZmhKak81LUt3OWZYR0duX0NSLVVsTTBOSlktVjltdHQ2UWFFOWxvdUs1aEk",
-      "published_ts": 1781674155,
-      "id": "9b6740c00e3e33c1acb7146f"
-    },
-    {
-      "bundle": "Wayne County TOD",
-      "query": "Detroit housing",
-      "title": "Land contract use remains steady in Detroit despite improved housing market, report finds - Crain's Detroit",
-      "source": "Crain's Detroit",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNZDZjT2hhSG9UTnBzLWxRNkF3eE1SN1VwYkhscFl3ZVZGcC1Cd0FPNWo5azdmZUV2SE1pSnQtMFZ0bXJYbVhsMllKV081RlJBS0x3UEFUcmh5NC11bjhYaEozS2dxUk9uN2t0cTN3eDVESmVZcncwS29QOVMzSnBzd3VHdnlnZ0JFQUllNWVaeE11V2ptR3JQd05pbjVTZw?oc=5",
-      "canonical_url": "",
-      "guid": "CBMingFBVV95cUxNZDZjT2hhSG9UTnBzLWxRNkF3eE1SN1VwYkhscFl3ZVZGcC1Cd0FPNWo5azdmZUV2SE1pSnQtMFZ0bXJYbVhsMllKV081RlJBS0x3UEFUcmh5NC11bjhYaEozS2dxUk9uN2t0cTN3eDVESmVZcncwS29QOVMzSnBzd3VHdnlnZ0JFQUllNWVaeE11V2ptR3JQd05pbjVTZw",
-      "published_ts": 1781668860,
-      "id": "ea02a711401027591dc28a2a"
-    },
-    {
-      "bundle": "Wayne County TOD",
-      "query": "Detroit housing",
-      "title": "Detroit to Direct $4 Million of City Commercial Property Sale Proceeds to Affordable Housing Fund - Realtor.com",
-      "source": "Realtor.com",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQMkxaUnlEaTc2QXBwenpqNzVueC1YODRIOXhrbFVXU3NvVmFVb3QzYlNhQzktSlp6bkV0Nk5tODh4dkFVU1FjNVlhS0tIT3Z5NjJYaDZ6cVQwYmdHcFZrR0tmN2hkTHQyT2RMMDNiWjZ1d3czTXB0dF82eGJ5MldmRFFHcU1QTzBOek9jb3VLX2VpS2dCSm92dTRiTGhYdnNRZ1BneFl1eXhXY1FfZDhjd3Z5RkR3emFfTlY0?oc=5",
-      "canonical_url": "",
-      "guid": "CBMiuwFBVV95cUxQMkxaUnlEaTc2QXBwenpqNzVueC1YODRIOXhrbFVXU3NvVmFVb3QzYlNhQzktSlp6bkV0Nk5tODh4dkFVU1FjNVlhS0tIT3Z5NjJYaDZ6cVQwYmdHcFZrR0tmN2hkTHQyT2RMMDNiWjZ1d3czTXB0dF82eGJ5MldmRFFHcU1QTzBOek9jb3VLX2VpS2dCSm92dTRiTGhYdnNRZ1BneFl1eXhXY1FfZDhjd3Z5RkR3emFfTlY0",
-      "published_ts": 1781654329,
-      "id": "665038b1ed2c082cc492a0ca"
-    },
-    {
-      "bundle": "Wayne County TOD",
-      "query": "Wayne County economic development",
-      "title": "Wayne County Commissioners Approve Healthcare Agreement with More Than $675 Million in Planned Investment - Goldsboro Daily News",
-      "source": "Goldsboro Daily News",
-      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOTl9CZXIxYV8tNVp0ekdyQ2pDNldiMXRhT01mbU9aSS1jb3VrajRLRENuYzVmblEzbGI3aF9kZ3ZYaWI4YUV3TVpsUU5uOFE4VnpuS3NHT1lOdUR0UHJaTGpBSDA3TUFpcUVuWE1saFROOEhlT1Z6SXdFU3ZrNlY0YlpQSVRFSnYtMG8ydUdRVDRrcEEzYlJxM0ZLVjAyVlItc2FNaVRHWUhrVFlBRWtyM3BKOXV3bTBrUmZWUDNlTFdtdTNBQU1aQW96bTg1c0NUQVdaRTZpRmRpY2NDaDJaUVFJT3Vjdw?oc=5",
-      "canonical_url": "",
-      "guid": "CBMi5gFBVV95cUxOTl9CZXIxYV8tNVp0ekdyQ2pDNldiMXRhT01mbU9aSS1jb3VrajRLRENuYzVmblEzbGI3aF9kZ3ZYaWI4YUV3TVpsUU5uOFE4VnpuS3NHT1lOdUR0UHJaTGpBSDA3TUFpcUVuWE1saFROOEhlT1Z6SXdFU3ZrNlY0YlpQSVRFSnYtMG8ydUdRVDRrcEEzYlJxM0ZLVjAyVlItc2FNaVRHWUhrVFlBRWtyM3BKOXV3bTBrUmZWUDNlTFdtdTNBQU1aQW96bTg1c0NUQVdaRTZpRmRpY2NDaDJaUVFJT3Vjdw",
-      "published_ts": 1781646571,
-      "id": "65f7f9942ccad1dede623ffb"
-    },
-    {
-      "bundle": "Indiana TOD",
-      "query": "Indianapolis workforce",
-      "title": "Indianapolis airport builds workforce pipeline to alleviate incoming retirements - Fox 59",
-      "source": "Fox 59",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxORUdsYTlYWHdfMXR3UkNVWUtEY2JPQkgwVWtyZTYwdnZnOXY1aFpWc3gyM19UYUd6S0ZkRURYTlJud0x2Ukc0cl9hcG1WLWZqRDZRV0dPR1pDcVZXN3ZsMWdtTUZnX2dqYzltTkxWMjNEWkdmRkx3QWkxZld2YTJSclQ2eUd6LXdDSnhIVGJGb3JUeFQ5WXNXamRsOC1Sck5wU0E5X2xkWmZqTTZCbzI5Y3VZdU4?oc=5",
-      "canonical_url": "",
-      "guid": "CBMitAFBVV95cUxORUdsYTlYWHdfMXR3UkNVWUtEY2JPQkgwVWtyZTYwdnZnOXY1aFpWc3gyM19UYUd6S0ZkRURYTlJud0x2Ukc0cl9hcG1WLWZqRDZRV0dPR1pDcVZXN3ZsMWdtTUZnX2dqYzltTkxWMjNEWkdmRkx3QWkxZld2YTJSclQ2eUd6LXdDSnhIVGJGb3JUeFQ5WXNXamRsOC1Sck5wU0E5X2xkWmZqTTZCbzI5Y3VZdU4",
-      "published_ts": 1781646080,
-      "id": "45983f9f526666469b33b8ab"
-    },
-    {
-      "bundle": "Indiana TOD",
-      "query": "Indianapolis workforce",
-      "title": "Indianapolis airport builds workforce pipeline to alleviate incoming retirements - AOL.com",
-      "source": "AOL.com",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxObWNzM3JENVNWOEh2ZVlLc1lVTkRzekJhR3lnVVN1Ykh1U3o0ZlNPa3RnSWE2QkdOS0szeEVvYmtoLVpmVlYwdzZ6SzdxM1pZQkp1cWw4Q3Z1c2F6MDR0TlFyQXVYSkROdTh3NnpiRUE1a2VkREhvZm1YN3lTbVc1QXA5bWh2eXA3WVhCS1lkYw?oc=5",
-      "canonical_url": "",
-      "guid": "CBMijwFBVV95cUxObWNzM3JENVNWOEh2ZVlLc1lVTkRzekJhR3lnVVN1Ykh1U3o0ZlNPa3RnSWE2QkdOS0szeEVvYmtoLVpmVlYwdzZ6SzdxM1pZQkp1cWw4Q3Z1c2F6MDR0TlFyQXVYSkROdTh3NnpiRUE1a2VkREhvZm1YN3lTbVc1QXA5bWh2eXA3WVhCS1lkYw",
-      "published_ts": 1781646080,
-      "id": "01e476ca3f28936fd902954b"
-    },
-    {
-      "bundle": "Indiana TOD",
-      "query": "Indianapolis workforce",
-      "title": "Indianapolis airport builds workforce pipeline to alleviate incoming retirements - Yahoo",
-      "source": "Yahoo",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNU1FFcG0zREVzRkxTNHFGUkRaZTFPLS01MmlwbDItNXB4SWI0NWxxQ1RTdHBvak1QelFwVUVmUUp1M25GY2J5aTdiX0wxTmtZeS1VOGQyd0cyZnp6dHFuRDRRcndfOEJBa2xWbkFocWxzRTcwOVRldHdfcS1RVk8wZzlHbTV1MV9mdWtleXZwUF9RaElrWWhTUHlQVQ?oc=5",
-      "canonical_url": "",
-      "guid": "CBMimwFBVV95cUxNU1FFcG0zREVzRkxTNHFGUkRaZTFPLS01MmlwbDItNXB4SWI0NWxxQ1RTdHBvak1QelFwVUVmUUp1M25GY2J5aTdiX0wxTmtZeS1VOGQyd0cyZnp6dHFuRDRRcndfOEJBa2xWbkFocWxzRTcwOVRldHdfcS1RVk8wZzlHbTV1MV9mdWtleXZwUF9RaElrWWhTUHlQVQ",
-      "published_ts": 1781646080,
-      "id": "24eb8c48e0620e433d791372"
-    },
-    {
-      "bundle": "Indiana TOD",
-      "query": "Indianapolis workforce",
-      "title": "Indianapolis airport builds workforce pipeline to alleviate incoming retirements - Fox 59",
-      "source": "Fox 59",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQejJkUnlmZFNYSzFUWDctZnVaNkttQTlQSU51QURvYkNvRnlYcjFPQTRCcWN5YTFaV09oY3pKOUlUb0tlZUJwbXhJUXhmNHFDSDRiOTRMUW91a0diNTZjTFp5b1UtMTRqQUlCTHV3WWZuUmdXemM5WnNQdE5sdTdaa0c1VGpqY1gzUmlsWjRlTmZOcmZ3WldaekhTT3NKa0xxTnYzdTVpdnBJYnNxZlNoWjFR0gG3AUFVX3lxTE03cHBGYjFRSkZOQ0tPcGx5eFlQR0d6UGpzMGVTalQ5eFRwbllnak1hY29KT0gteGlIZ08yaEUtNVhrY3dxR3pISmVyZnM5SlZUZGs2U3dQaXotY0tNYzV5Nm5qbmE1cEJaWFA2UU0zbUREU0xKWUd4VFVTQ0x6SE0xSUpnd1g1TjNKZ1BMdnV3Q2E1NjZuUXBVT0s3bFNjcGdOTkZSdGV5UEx0MFh1SnBQLVNkcTh6TQ?oc=5",
-      "canonical_url": "",
-      "guid": "CBMisgFBVV95cUxQejJkUnlmZFNYSzFUWDctZnVaNkttQTlQSU51QURvYkNvRnlYcjFPQTRCcWN5YTFaV09oY3pKOUlUb0tlZUJwbXhJUXhmNHFDSDRiOTRMUW91a0diNTZjTFp5b1UtMTRqQUlCTHV3WWZuUmdXemM5WnNQdE5sdTdaa0c1VGpqY1gzUmlsWjRlTmZOcmZ3WldaekhTT3NKa0xxTnYzdTVpdnBJYnNxZlNoWjFR0gG3AUFVX3lxTE03cHBGYjFRSkZOQ0tPcGx5eFlQR0d6UGpzMGVTalQ5eFRwbllnak1hY29KT0gteGlIZ08yaEUtNVhrY3dxR3pISmVyZnM5SlZUZGs2U3dQaXotY0tNYzV5Nm5qbmE1cEJaWFA2UU0zbUREU0xKWUd4VFVTQ0x6SE0xSUpnd1g1TjNKZ1BMdnV3Q2E1NjZuUXBVT0s3bFNjcGdOTkZSdGV5UEx0MFh1SnBQLVNkcTh6TQ",
-      "published_ts": 1781639578,
-      "id": "c1bd3d7f59d53173a6a3fe74"
-    },
-    {
-      "bundle": "Indiana TOD",
-      "query": "Indianapolis housing",
-      "title": "IU to renovate Willkie Quadrangle in Bloomington, expand student housing in Indianapolis - Indiana Public Media",
-      "source": "Indiana Public Media",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPRDJjd0ZmSS1lTXVRdGc2eXdWazlPUFByUlp4TWxxS1FUQ3VpTjBkc2NiLUJsTnNkRVl4RnlUZGxyY2toRE5vdUFRX0tQY1I3aldsQTFBRURYMUZ6VDZmS2Y2dHdVc2dpcnUwX2ViX2l4cmZxZWFyLVdQMTVhZFY3X0psQmo1TVBQODZUY3lCZEpBaVlnMUZ6T2ZzWWdGcFRZWWs4a3dyOUlRcDh5VDktTVdZd3NjaFJvRlRPSzBkTGE?oc=5",
-      "canonical_url": "",
-      "guid": "CBMiwAFBVV95cUxPRDJjd0ZmSS1lTXVRdGc2eXdWazlPUFByUlp4TWxxS1FUQ3VpTjBkc2NiLUJsTnNkRVl4RnlUZGxyY2toRE5vdUFRX0tQY1I3aldsQTFBRURYMUZ6VDZmS2Y2dHdVc2dpcnUwX2ViX2l4cmZxZWFyLVdQMTVhZFY3X0psQmo1TVBQODZUY3lCZEpBaVlnMUZ6T2ZzWWdGcFRZWWs4a3dyOUlRcDh5VDktTVdZd3NjaFJvRlRPSzBkTGE",
-      "published_ts": 1781637540,
-      "id": "f90ca4c75b08655a8954d943"
-    },
-    {
-      "bundle": "Indiana TOD",
-      "query": "Indianapolis economic development",
-      "title": "Indiana secretary of commerce to leave role, serve as senior advisor to Gov. Braun - IndyStar",
-      "source": "IndyStar",
-      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPaG5ZVW1INjNjVHRJSnJaS09sajVITS01enJibXg1X2gzYXZmMDgyUXVyXzNXYktVSmZUZGdVb1dHM29iWE5UUGRyMUdwSEJoT2dNZGpyeXlkWXJUYnRSOGFlX21aU2lHVnlIQi02NnkycTBNeWhlYWhXZzRaUlJTX0lDbHFzQzF5VjZSM09IOVczYi1PUi04d3ZhVEZFZEZ5b2x2YkhqVzhiR2tDS3JZLU9UNGxZbm04bzhxaW5fNHl3V0E1TzVhYVI5c24xRXdVUUI1NzAzUzgydw?oc=5",
-      "canonical_url": "",
-      "guid": "CBMi2gFBVV95cUxPaG5ZVW1INjNjVHRJSnJaS09sajVITS01enJibXg1X2gzYXZmMDgyUXVyXzNXYktVSmZUZGdVb1dHM29iWE5UUGRyMUdwSEJoT2dNZGpyeXlkWXJUYnRSOGFlX21aU2lHVnlIQi02NnkycTBNeWhlYWhXZzRaUlJTX0lDbHFzQzF5VjZSM09IOVczYi1PUi04d3ZhVEZFZEZ5b2x2YkhqVzhiR2tDS3JZLU9UNGxZbm04bzhxaW5fNHl3V0E1TzVhYVI5c24xRXdVUUI1NzAzUzgydw",
-      "published_ts": 1781635860,
-      "id": "f2abcfd6cdbd263224ee00d3"
-    },
-    {
-      "bundle": "Wayne County TOD",
-      "query": "Wayne County economic development",
-      "title": "Subdivision chance ‘tugged at my heart’ - Western Wayne News",
-      "source": "Western Wayne News",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFA0bUpWR1IyMURjUm9qZmdkZTI1ZUp3RWlkc2taWGttNUhKaC1KXzViTW5MOFNwSkVRRnZUUU9sX18zS2JJMVZlejQtTmplWmF5cDBRUEo0QzJEOW9ONjFPXzJGcUZTemtENVQzbDExNWxtam1yUEE?oc=5",
-      "canonical_url": "",
-      "guid": "CBMidkFVX3lxTFA0bUpWR1IyMURjUm9qZmdkZTI1ZUp3RWlkc2taWGttNUhKaC1KXzViTW5MOFNwSkVRRnZUUU9sX18zS2JJMVZlejQtTmplWmF5cDBRUEo0QzJEOW9ONjFPXzJGcUZTemtENVQzbDExNWxtam1yUEE",
-      "published_ts": 1781634600,
-      "id": "6e796fcb695954289ed46b36"
-    },
-    {
-      "bundle": "Wayne County TOD",
-      "query": "Detroit transit",
-      "title": "Windsor–Detroit Tunnel Bus Shows Border Mobility Is More Than Trucks And Cars - Bus-News",
-      "source": "Bus-News",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOb2ppQ0oyMzc5WEdTaE94R2lmTW9qYldjb0hOT21wR0FFNWFPMDNid3I0b0hmRDBtVHhfaGxJV3lZSWVNSDZsNmd0a3lNWUpQcUpLZ2NtYl9FOWFhWl8tbWtLRlB1eXhmLUdqRkU1ZFBhdjJLTF84Ynh5Q3pTdEg0M0F3WFBNRzMySDhZVEJ3ZlF5YWU3WVBSSDd4dkRLZEdC?oc=5",
-      "canonical_url": "",
-      "guid": "CBMioAFBVV95cUxOb2ppQ0oyMzc5WEdTaE94R2lmTW9qYldjb0hOT21wR0FFNWFPMDNid3I0b0hmRDBtVHhfaGxJV3lZSWVNSDZsNmd0a3lNWUpQcUpLZ2NtYl9FOWFhWl8tbWtLRlB1eXhmLUdqRkU1ZFBhdjJLTF84Ynh5Q3pTdEg0M0F3WFBNRzMySDhZVEJ3ZlF5YWU3WVBSSDd4dkRLZEdC",
-      "published_ts": 1781634290,
-      "id": "9779d2fec87129d9b7d724b1"
-    },
-    {
-      "bundle": "Wayne County TOD",
-      "query": "Detroit transit",
-      "title": "DDOT created six-figure job for Duggan appointee before removing him months later - Detroit Metro Times",
-      "source": "Detroit Metro Times",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNZVZ0b2pHQWFLbERYU2tNX3Z2NXV3M2hVckJ4djVXQ2tfOXFuNVpBd2cxNDZuT2tWaXhPNThoUkRYSUtoaDIyRWUzMC0wYXotQTNVVUtrT1FjeUdFRU1UY25zX0VrUkJoT0pvbFJYaGNMd0x4SGVkN1dVcVlhOE8yeEswU1FCamxmVWp3VlBybXdTWjRvUHVOcHhwQzhTenlFWGJBY1d3MktWejBUNDlqU1JOZXM?oc=5",
-      "canonical_url": "",
-      "guid": "CBMitAFBVV95cUxNZVZ0b2pHQWFLbERYU2tNX3Z2NXV3M2hVckJ4djVXQ2tfOXFuNVpBd2cxNDZuT2tWaXhPNThoUkRYSUtoaDIyRWUzMC0wYXotQTNVVUtrT1FjeUdFRU1UY25zX0VrUkJoT0pvbFJYaGNMd0x4SGVkN1dVcVlhOE8yeEswU1FCamxmVWp3VlBybXdTWjRvUHVOcHhwQzhTenlFWGJBY1d3MktWejBUNDlqU1JOZXM",
-      "published_ts": 1781630597,
-      "id": "25a5a457d5be2566d1591ebb"
-    },
-    {
-      "bundle": "Wayne County TOD",
-      "query": "Detroit housing",
-      "title": "Data expert argues U.S. Census Bureau must change its methods for Detroit to get accurate population count - WDET 101.9 FM",
-      "source": "WDET 101.9 FM",
-      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOTDNZWGViV0RSTVdiMDRWb1VkaFhzR3RiOHYxYkVNdEZVSHh2TTY4YXJSUUEzNDNhS2xKR250MGJiVkVjN2tEN0kzY3h3X3dvbEhHb1ZIQ01qLUY4ZFYwY2pCczRFcU9hSS05T0JXUldUV0Y4S1FqYnAyQzNUWU5vWUNqanNlNVFtWklOSG5oNmxibjZWSFhiS0c2MmQ3RDJWZ05hMmMzZUg3UWJrcUttV01MazVYYzV4cFNhRFE5RFlVei13aGYyYkgtcmlvcTg?oc=5",
-      "canonical_url": "",
-      "guid": "CBMizwFBVV95cUxOTDNZWGViV0RSTVdiMDRWb1VkaFhzR3RiOHYxYkVNdEZVSHh2TTY4YXJSUUEzNDNhS2xKR250MGJiVkVjN2tEN0kzY3h3X3dvbEhHb1ZIQ01qLUY4ZFYwY2pCczRFcU9hSS05T0JXUldUV0Y4S1FqYnAyQzNUWU5vWUNqanNlNVFtWklOSG5oNmxibjZWSFhiS0c2MmQ3RDJWZ05hMmMzZUg3UWJrcUttV01MazVYYzV4cFNhRFE5RFlVei13aGYyYkgtcmlvcTg",
-      "published_ts": 1781620368,
-      "id": "8a1249e950dbd6b5f6bbcb39"
-    },
-    {
-      "bundle": "Detroit Mayor",
-      "query": "Detroit Governance",
-      "title": "Detroit vs Houston: Spread | Prediction Markets - Coinbase",
-      "source": "Coinbase",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE85bzlNc3NzMmh1NFBQV3lSUXQ3RzlKeDA1X0pYRGpkeUtCRVdEUmItYnVzYXFiVm5teVNtMnNKWS15MHctOW5hdlZHSEN1bnRWTWRtYUdxSTk3XzV2R1dhN0xWSS1lWHR4N2d0RS1kTzdrUEJMMVJocWd1bnU?oc=5",
-      "canonical_url": "",
-      "guid": "CBMifEFVX3lxTE85bzlNc3NzMmh1NFBQV3lSUXQ3RzlKeDA1X0pYRGpkeUtCRVdEUmItYnVzYXFiVm5teVNtMnNKWS15MHctOW5hdlZHSEN1bnRWTWRtYUdxSTk3XzV2R1dhN0xWSS1lWHR4N2d0RS1kTzdrUEJMMVJocWd1bnU",
-      "published_ts": 1781620285,
-      "id": "49313a0197f45c958f751a84"
-    },
-    {
-      "bundle": "Indiana TOD",
-      "query": "Indianapolis economic development",
-      "title": "New Research Finds Indianapolis Has Built the Most Powerful Sports Economy in America - The National Law Review",
-      "source": "The National Law Review",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQNUV1Q3RvbDM1NTFRSGxyTXZkZGo3ZDRKeVQzamFGSVctamk1WDkzMDhyV0ZXTFU1ajd5cGc1Y3Q2WVJmYzJUWkMyODB3TzdBMEJwR1FUOExNajVCZ1prMU8yN2dUS0VBY2RyLTdwTXR5cWo2N1VxcEJ5WlA5eUxhTUtHVm9qOTd6T0JnNlViTVY1b2lJXzhWMTRhdEU5bVRUNkhTWFBsVlA0cGZmNF9n?oc=5",
-      "canonical_url": "",
-      "guid": "CBMirwFBVV95cUxQNUV1Q3RvbDM1NTFRSGxyTXZkZGo3ZDRKeVQzamFGSVctamk1WDkzMDhyV0ZXTFU1ajd5cGc1Y3Q2WVJmYzJUWkMyODB3TzdBMEJwR1FUOExNajVCZ1prMU8yN2dUS0VBY2RyLTdwTXR5cWo2N1VxcEJ5WlA5eUxhTUtHVm9qOTd6T0JnNlViTVY1b2lJXzhWMTRhdEU5bVRUNkhTWFBsVlA0cGZmNF9n",
-      "published_ts": 1781616773,
-      "id": "812e158cc1d1a44f5b17e299"
-    },
-    {
-      "bundle": "Indiana TOD",
-      "query": "Indianapolis economic development",
-      "title": "United States Travel Sports Explosion as Indianapolis Builds the Most Powerful Sports Economy in America, Redefining Global Sports Tourism and Event Travel in 2026 - Travel And Tour World",
-      "source": "Travel And Tour World",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFA1RllSWEpMdU1zM2RHYjhQVEdVZE12aHRHOEtZTzBITkJaMGhqZzdHN3hPZjktbzFoUjRPUXN2Q0otZVJJMzN3OHZ3bnlxN2xFZURndVVGNnJrc1U1WDEyNzkwTVB5d3lNN0M0T0NR?oc=5",
-      "canonical_url": "",
-      "guid": "CBMibkFVX3lxTFA1RllSWEpMdU1zM2RHYjhQVEdVZE12aHRHOEtZTzBITkJaMGhqZzdHN3hPZjktbzFoUjRPUXN2Q0otZVJJMzN3OHZ3bnlxN2xFZURndVVGNnJrc1U1WDEyNzkwTVB5d3lNN0M0T0NR",
-      "published_ts": 1781616062,
-      "id": "a0d24f8b79fed2aa85b9f545"
-    },
-    {
-      "bundle": "Indiana TOD",
-      "query": "Indianapolis housing",
-      "title": "Sullivan Development to develop 200-unit affordable housing development in Indianapolis - REJournals",
-      "source": "REJournals",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPSDJ2azdhMFAtbl9UZ0dmMzZKdDdKRXk0QmR0NEowWG9peEZ0Y1RmRUpnRzlrSHBDU2wyMjh3WEFmTzdRcmVGR1JNUkR6SGhHNlFQUUxLRUJwaEZMZ3VrMXRId2ZqNnFMYmQ4MGMyVlBsTHNxeHZWU01jX3Itc0d3ajVuSTJ1ekVuRGxsZEEzVUt4SzNMWHoySm1TR3pQUEc1aXd0MklabWhvTTJ0MmFGMQ?oc=5",
-      "canonical_url": "",
-      "guid": "CBMisAFBVV95cUxPSDJ2azdhMFAtbl9UZ0dmMzZKdDdKRXk0QmR0NEowWG9peEZ0Y1RmRUpnRzlrSHBDU2wyMjh3WEFmTzdRcmVGR1JNUkR6SGhHNlFQUUxLRUJwaEZMZ3VrMXRId2ZqNnFMYmQ4MGMyVlBsTHNxeHZWU01jX3Itc0d3ajVuSTJ1ekVuRGxsZEEzVUt4SzNMWHoySm1TR3pQUEc1aXd0MklabWhvTTJ0MmFGMQ",
-      "published_ts": 1781615721,
-      "id": "e2e3d0cca19da6305da34f3f"
-    },
-    {
-      "bundle": "Indiana TOD",
-      "query": "Indianapolis economic development",
-      "title": "New Research Finds Indianapolis Has Built the Most Powerful Sports Economy in America - EIN Presswire",
-      "source": "EIN Presswire",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNTllBeFZVd1RSQUFvdFJxM1F2U3B0V19Fejl0UUhXVV9ET2gxUzhRejgzblFydEM1QjhpYmMtNnNyWmFwak1fOW9ldDVFU1pPTDV6aGpic3pSZzF6YkhOYzBMUDRNWEx1UFJweU9lOEQ2c1N5Und4bzlrNlIzTXdBdHdPaUZITUdsdUV2YjgzNlVHWTVkZTBLTnVVSXZiNXA2d2VNcTRCaDMxT2I1Nk5fZWNSZGVTaE5wYlVxWFBRNnY3WlU0UDU4QXhGTTU?oc=5",
-      "canonical_url": "",
-      "guid": "CBMizAFBVV95cUxNTllBeFZVd1RSQUFvdFJxM1F2U3B0V19Fejl0UUhXVV9ET2gxUzhRejgzblFydEM1QjhpYmMtNnNyWmFwak1fOW9ldDVFU1pPTDV6aGpic3pSZzF6YkhOYzBMUDRNWEx1UFJweU9lOEQ2c1N5Und4bzlrNlIzTXdBdHdPaUZITUdsdUV2YjgzNlVHWTVkZTBLTnVVSXZiNXA2d2VNcTRCaDMxT2I1Nk5fZWNSZGVTaE5wYlVxWFBRNnY3WlU0UDU4QXhGTTU",
-      "published_ts": 1781612100,
-      "id": "1491d9394a870459e0520c69"
-    },
-    {
-      "bundle": "Indiana TOD",
-      "query": "Indianapolis economic development",
-      "title": "Indiana commerce secretary leaving post; will serve as adviser until end of year - Indiana Capital Chronicle",
-      "source": "Indiana Capital Chronicle",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQSXZnQ08xdXVjQ25iYVRFZUgyQ2JjVDdjaHp3MWlIeVd5SHBBRDJhc3ZsYURSQ3JaM3VERkx4akQ5N2hiX0M4RV8zSU9EWV9hLXA2UHpzV1NuUHRab0ZpVjRxaHlobHJFQjNITnFsOHNaN1lRY1NFUmthUUxZZGRyMHFpZGY2ZVU4bGFmeXpvNmlTUGhUdnFLX0VwTFVyLWVEbXVjY0p2VFBmSmpUTTBiRXdsT210a1ktM2lqNk5rMFI4VmNa?oc=5",
-      "canonical_url": "",
-      "guid": "CBMixAFBVV95cUxQSXZnQ08xdXVjQ25iYVRFZUgyQ2JjVDdjaHp3MWlIeVd5SHBBRDJhc3ZsYURSQ3JaM3VERkx4akQ5N2hiX0M4RV8zSU9EWV9hLXA2UHpzV1NuUHRab0ZpVjRxaHlobHJFQjNITnFsOHNaN1lRY1NFUmthUUxZZGRyMHFpZGY2ZVU4bGFmeXpvNmlTUGhUdnFLX0VwTFVyLWVEbXVjY0p2VFBmSmpUTTBiRXdsT210a1ktM2lqNk5rMFI4VmNa",
-      "published_ts": 1781607870,
-      "id": "4ced5dd4aa20c09521831b89"
-    },
-    {
-      "bundle": "Indiana TOD",
-      "query": "Indianapolis housing",
-      "title": "What Indianapolis area homeowners do for a living - Axios",
-      "source": "Axios",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNUTNBY3pkWHV4MjFvRzBYWHh3S1hMN0pwR0g4aGJuT05LNjlRY0d5MjJ4d1ZlMUlldFJ5aVZWMFhNQ0NxeDVmTzZVM3M2cHI4NUdlMW1ZR3hZV2pPSThSVUdmTTdoNWQ5OVBBblc3c1RRMi1Kb3BER05FUHdfVkRmd3FqaGh2VEQzV1pfeWI4aGk4eHJVSHdoMTcwQnA1S2VOelQ0?oc=5",
-      "canonical_url": "",
-      "guid": "CBMiowFBVV95cUxNUTNBY3pkWHV4MjFvRzBYWHh3S1hMN0pwR0g4aGJuT05LNjlRY0d5MjJ4d1ZlMUlldFJ5aVZWMFhNQ0NxeDVmTzZVM3M2cHI4NUdlMW1ZR3hZV2pPSThSVUdmTTdoNWQ5OVBBblc3c1RRMi1Kb3BER05FUHdfVkRmd3FqaGh2VEQzV1pfeWI4aGk4eHJVSHdoMTcwQnA1S2VOelQ0",
-      "published_ts": 1781605299,
-      "id": "c71c7c00c6839ff732ead13c"
-    },
-    {
-      "bundle": "Wayne County TOD",
-      "query": "Detroit housing",
-      "title": "❌ Detroit tenants: No evictions without compliance - Outlier Media",
-      "source": "Outlier Media",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQQm9HcDBoZmQ3OWJZa0xhNEdLWXZDZzQ5MzBIaGFfODlMeTdob3REbkN5elAtWTkweWtESVRJeEpodUN2dmhtNTJfdmF1VEU3eVp0RWtkeFJMby1vUXVRYkRZX1dfdjZKcUVicTBPRVVFVVpTaDJ5OEJ2SDVpRHMwTWhBTXpJS3NMTEZuRg?oc=5",
-      "canonical_url": "",
-      "guid": "CBMijAFBVV95cUxQQm9HcDBoZmQ3OWJZa0xhNEdLWXZDZzQ5MzBIaGFfODlMeTdob3REbkN5elAtWTkweWtESVRJeEpodUN2dmhtNTJfdmF1VEU3eVp0RWtkeFJMby1vUXVRYkRZX1dfdjZKcUVicTBPRVVFVVpTaDJ5OEJ2SDVpRHMwTWhBTXpJS3NMTEZuRg",
-      "published_ts": 1781604900,
-      "id": "c0fdcaac60facf5d5dabe984"
     }
   ]
 }
