@@ -1,10 +1,10 @@
 {
   "meta": {
-    "generated_at": "2026-12-26T09:10:57.131209+00:00",
+    "generated_at": "2026-12-27T09:10:57.574431+00:00",
     "retention_days": 180,
     "bundles_count": 3,
     "queries_count": 22,
-    "items_count": 2836,
+    "items_count": 2825,
     "bundles_file": "config/bundles.md",
     "bundle_specs": {
       "Indiana TOD": [
@@ -127,6 +127,39 @@
     }
   },
   "items": [
+    {
+      "bundle": "Wayne County TOD",
+      "query": "Detroit housing",
+      "title": "Interior Designer speaks on historical Higginbotham School transformation into affordable housing - FOX 2 Detroit",
+      "source": "FOX 2 Detroit",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9LS3p1by05MXdFVExHRUpQV3hJVUc5VURfZjViN1A2MjJ2cExsRjJQOF9wbDNGR0lVV3FUTjR6S1dqZzd2QzVQRDFLVE5PN3JfQ0FPUlZ3Vi1YWXd3c2FRdVlYQjXSAWpBVV95cUxPVUJtS1BSYnEzVlMzNllVRDJ3WVllbnZmb1dXVGF5N2JNbk1IU0M3ODloMnZYTXVfUjJSY1Jvc1lMMXRoS2dLWmVSRFAzTUwwMk1CMFdKN3BsWWVzRnZqWjZCSWUwdk9kYldn?oc=5",
+      "canonical_url": "",
+      "guid": "CBMiZEFVX3lxTE9LS3p1by05MXdFVExHRUpQV3hJVUc5VURfZjViN1A2MjJ2cExsRjJQOF9wbDNGR0lVV3FUTjR6S1dqZzd2QzVQRDFLVE5PN3JfQ0FPUlZ3Vi1YWXd3c2FRdVlYQjXSAWpBVV95cUxPVUJtS1BSYnEzVlMzNllVRDJ3WVllbnZmb1dXVGF5N2JNbk1IU0M3ODloMnZYTXVfUjJSY1Jvc1lMMXRoS2dLWmVSRFAzTUwwMk1CMFdKN3BsWWVzRnZqWjZCSWUwdk9kYldn",
+      "published_ts": 1798303825,
+      "id": "77dbf9612162c2101a0e58b7"
+    },
+    {
+      "bundle": "Indiana TOD",
+      "query": "Amtrak Cardinal",
+      "title": "The American Towns Built Around A Railroad Junction - WorldAtlas",
+      "source": "WorldAtlas",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQeTd1T2hCLTB5XzVwcGtEWXcxRkpCaC1XUUNkLW9JQ0VIVEVvWHA1YU84YjQzUkJ4MDdZbV9KQWR4Q05IR3J5ZHM5YnRjVDQxSy1aSlhUNzBwMjg3QWI4d2laSnJacElIandla1QyQlpPd05nWGg1RTNzb0ViS0JraXA4V0pBREVjYldmVmw2Z3g2WlhQ?oc=5",
+      "canonical_url": "",
+      "guid": "CBMilAFBVV95cUxQeTd1T2hCLTB5XzVwcGtEWXcxRkpCaC1XUUNkLW9JQ0VIVEVvWHA1YU84YjQzUkJ4MDdZbV9KQWR4Q05IR3J5ZHM5YnRjVDQxSy1aSlhUNzBwMjg3QWI4d2laSnJacElIandla1QyQlpPd05nWGg1RTNzb0ViS0JraXA4V0pBREVjYldmVmw2Z3g2WlhQ",
+      "published_ts": 1798300800,
+      "id": "b6a879339d70957d1d160ba8"
+    },
+    {
+      "bundle": "Indiana TOD",
+      "query": "Indianapolis housing",
+      "title": "2935 E Epler Ave, Indianapolis, IN 46227 - Realtor.com",
+      "source": "Realtor.com",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQZ2tUU24yemhQVUNzdk96Mk0wcllrVXkwNWlkOW1fNElfbmRkcmZPX1AyS1JtLUhoQzc0bjJmSzJwZk5LMm1GNVZBY01KOGJSbGxJQTlfb3lEeURrVkRCTlZjQ0ZlUlg1OGYwbmFtQU5PYmYwSVlMd1RuNHRlamlKREhpSnZPZi1QbmEzR2JPaVFMWkxxSFE?oc=5",
+      "canonical_url": "",
+      "guid": "CBMilgFBVV95cUxQZ2tUU24yemhQVUNzdk96Mk0wcllrVXkwNWlkOW1fNElfbmRkcmZPX1AyS1JtLUhoQzc0bjJmSzJwZk5LMm1GNVZBY01KOGJSbGxJQTlfb3lEeURrVkRCTlZjQ0ZlUlg1OGYwbmFtQU5PYmYwSVlMd1RuNHRlamlKREhpSnZPZi1QbmEzR2JPaVFMWkxxSFE",
+      "published_ts": 1798250686,
+      "id": "5e4582157783f4d3a428edef"
+    },
     {
       "bundle": "Wayne County TOD",
       "query": "Wayne County workforce",
@@ -258,6 +291,17 @@
       "guid": "CBMi6wFBVV95cUxNSlVaR3lpekQtRmd1dHNJY2FxZmZmY3Q1dlBmUjNlYUNnQ2JvenFKWXJ1ZlJzakVPcGNmbzVUMTVhSkJ6WTI5TTNWaEJlTUh6dVhIbG9nVGpuczJjVjJhY21nb05pR3JOU2hZWWxjMDR4bnF4M2pCdXdnMTJPSUlhSzhHY1NzVTc2YTUtdDlfU3VDQkx1cko5aGFSVlF2V0VFMVNydkhqeENuWGZCSmxUVkoxanFVdGtpQjFpYlc4QnpVTWZrYms0YVA1cUFkam94c1VNUFEtal9XVV9TZ1UxLTVJQ2JKeG5DWDVN",
       "published_ts": 1798054520,
       "id": "ba6dad2e8141fa673f878e79"
+    },
+    {
+      "bundle": "Wayne County TOD",
+      "query": "Wayne County workforce",
+      "title": "WAYNE COUNTY COMMUNITY COLLEGE DISTRICT IS FIRST IN MICHIGAN APPROVED TO OFFER WORKFORCE PELL GRANTS - Yahoo Finance",
+      "source": "Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOVHRuc1BWekVkdU5hbXhXTjhoNl9MNlRCWjR6NHI0b25teE5uWW52cVNtNGxXRWRpTkNBMUpCUEFXME9LcUJhYU5rVldrUEFJWloyRUgxT1N0VktZTWJPamNpOGo4elpXelJTUXFfaHYzOU5SRDdGRXp3Z3hscnVhQ05vd1dBa1pFS1FsbFlyUl9SS0F2TFRBQVZtRkZVZG9OeXVKaGw3UQ?oc=5",
+      "canonical_url": "",
+      "guid": "CBMipwFBVV95cUxOVHRuc1BWekVkdU5hbXhXTjhoNl9MNlRCWjR6NHI0b25teE5uWW52cVNtNGxXRWRpTkNBMUpCUEFXME9LcUJhYU5rVldrUEFJWloyRUgxT1N0VktZTWJPamNpOGo4elpXelJTUXFfaHYzOU5SRDdGRXp3Z3hscnVhQ05vd1dBa1pFS1FsbFlyUl9SS0F2TFRBQVZtRkZVZG9OeXVKaGw3UQ",
+      "published_ts": 1798052520,
+      "id": "f763769b9f26d9bedcddcd14"
     },
     {
       "bundle": "Indiana TOD",
@@ -3613,6 +3657,17 @@
       "guid": "CBMieEFVX3lxTE9XZV9ZNW5xX1k2b1JkVVYtbjRDbUJqQ2Q1OXN0OV9xbzZBSzA4dDVOTHRScmJGaXo4Y1RoNGhCYnpPNkRpR0pLOUdpa2VmUmxOWFV3T3pRZm1PbWdjWVh6QjNSWkVuNXlkUFNEQkhzb0xjN1AyTVNnZg",
       "published_ts": 1796042760,
       "id": "31f0de4bee8d3ab358bff411"
+    },
+    {
+      "bundle": "Detroit Mayor",
+      "query": "Detroit Governance",
+      "title": "Tigers Sign Gregory Santos to Minor League Deal for 2027 - Demokratis.co.id",
+      "source": "Demokratis.co.id",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9IUDk5Qmlja0w4MFFaTHM1WHhQa0NYUG9kRHdGMzhwTlFfV0RNS0lOSThYNTk1T01VOFJaeWxUNXhrY29IaTJScEVvcWR0czFGN1o2WlNKaXVES1ZvSDRaaHZsdUY?oc=5",
+      "canonical_url": "",
+      "guid": "CBMiZEFVX3lxTE9IUDk5Qmlja0w4MFFaTHM1WHhQa0NYUG9kRHdGMzhwTlFfV0RNS0lOSThYNTk1T01VOFJaeWxUNXhrY29IaTJScEVvcWR0czFGN1o2WlNKaXVES1ZvSDRaaHZsdUY",
+      "published_ts": 1796025600,
+      "id": "e176dc47a3f90b220a21cad0"
     },
     {
       "bundle": "Wayne County TOD",
@@ -15130,6 +15185,17 @@
       "guid": "CBMiswFBVV95cUxOeGxteDcySHl5SXFvSmdxYXlLa1F2ZHl3dkZUR3BrTjh2MmFBYjYwUWZHcUpzWHpURURZQjVtSmYzOU5udVUtYUlma2tfVDlnMlVWb0xEWEZ5alo2bGdfbmNfSmpXd043MFkwZlVxc1BHeXNob3BmLXQ2UTFiWjdMNEs0NENBVi1va01VSWJ1aVFqS1M4ampCRXFQVXVTTTdXa3ZHaDV6VlBnR3k2eDZra2NScw",
       "published_ts": 1791788400,
       "id": "e4455e0873e50c33aaa2b9dd"
+    },
+    {
+      "bundle": "Wayne County TOD",
+      "query": "Wayne County housing",
+      "title": "HUD Announces Arrests of Nearly 500 Fraudsters and Fugitives - waynecojournalbanner.com",
+      "source": "waynecojournalbanner.com",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOWjJxNGVEQ0xWUDZUdDFZcWU4elRpVzZDOWF2ZTJOOGRFRmhzelR4VUN3TXl1SEdPZDBUMFhIa2o5eGxkQk9jdmY1OWdOUktxY1NfNWdubS0xSjhrUldINEFiQWZCdHVCemx2YUZDMjBxM1BCMXQyNGZLN25RcHgyblhvQzFYUTcxOElacG44VDZjb1lnNWZrRjVVUnNOMVMxRTBkZEZTSVhsSlBsV1JnaQ?oc=5",
+      "canonical_url": "",
+      "guid": "CBMisAFBVV95cUxOWjJxNGVEQ0xWUDZUdDFZcWU4elRpVzZDOWF2ZTJOOGRFRmhzelR4VUN3TXl1SEdPZDBUMFhIa2o5eGxkQk9jdmY1OWdOUktxY1NfNWdubS0xSjhrUldINEFiQWZCdHVCemx2YUZDMjBxM1BCMXQyNGZLN25RcHgyblhvQzFYUTcxOElacG44VDZjb1lnNWZrRjVVUnNOMVMxRTBkZEZTSVhsSlBsV1JnaQ",
+      "published_ts": 1791788400,
+      "id": "68562734f5b9a9cfdfff5b36"
     },
     {
       "bundle": "Wayne County TOD",
@@ -31005,6 +31071,17 @@
       "id": "7836babf6ec3ec8dbfcec98d"
     },
     {
+      "bundle": "Detroit Mayor",
+      "query": "Detroit Government",
+      "title": "Fraud, paid family leave were hot topics at forum held by Sen. Kupec and Rep. Joy in Detroit Lakes - Detroit Lakes Tribune",
+      "source": "Detroit Lakes Tribune",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOZDZMVmtfTndYZFNGd01zd0ZqaXdGclRNTVlWU0xHWDVmRDJyLXkwZV9fZFV1QVpLNDFrLUd1VEc2MHFOMUVRRWN0VDA0LUw1MVdWZTJaeEdvRmY1NlNHWEpJZ1JkMk52VXRfTzI4SUdBWkNLNXhjaDg4MUVlQzFCaU9SVUVGU3U2R1FUa2xETGt4a2RFX0F3QkU3RVpyV0lRaWZpamtXX3hWQ096LTBUa2JDZDVCRnN6M2RSMTllTlg2dmRfX0NZSTdaYjM?oc=5",
+      "canonical_url": "",
+      "guid": "CBMizAFBVV95cUxOZDZMVmtfTndYZFNGd01zd0ZqaXdGclRNTVlWU0xHWDVmRDJyLXkwZV9fZFV1QVpLNDFrLUd1VEc2MHFOMUVRRWN0VDA0LUw1MVdWZTJaeEdvRmY1NlNHWEpJZ1JkMk52VXRfTzI4SUdBWkNLNXhjaDg4MUVlQzFCaU9SVUVGU3U2R1FUa2xETGt4a2RFX0F3QkU3RVpyV0lRaWZpamtXX3hWQ096LTBUa2JDZDVCRnN6M2RSMTllTlg2dmRfX0NZSTdaYjM",
+      "published_ts": 1782889200,
+      "id": "7418ce95666178a1ea569d37"
+    },
+    {
       "bundle": "Wayne County TOD",
       "query": "Wayne County transit",
       "title": "LWV Dearborn-Dearborn Heights Supports the Wayne County Public Transportation Millage and the City of Dearborn Library Millage Renewal - League of Women Voters",
@@ -31124,204 +31201,6 @@
       "guid": "CBMi3wFBVV95cUxONUFpaUtiYXpNM3BFb3JrQWlZbk5qUll3MExqMmtWZ3RXWk9lTkZlMHVqVlhTS2J5Ym5IODk1Nk1hdVg3SG1tb01wbWRyaUlyc0Eta3pqLTNndTV1SjQxVElyOVhVbzg3MjdNR25aTDRadWFJdWh1cHEzbmxCMTFBbkZSa3ZyR19lbE00YlJpMW5vQWVuam8wV0tTX0VfNEVfTllqX3ZvR213WjdrbHMxeERIS2N3WG5YUFBhOWE2NDRaRlI2NTNXZlZuM0dVVFFaWVR2OXZZNERwUFdITENZ",
       "published_ts": 1782811271,
       "id": "f626a15d2ff6ff1d5ff4f68d"
-    },
-    {
-      "bundle": "Indiana TOD",
-      "query": "Indianapolis economic development",
-      "title": "Indiana’s real motorsports economy goes far beyond race day - Inside INdiana Business",
-      "source": "Inside INdiana Business",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNRG52ajFSQW1EeEc2bDh3UjVVVFJKcWV2R2c5V3d3Y2FqYVFUZXAxb0VaOTBpSllJaXdEalVDQmdQMW14X1JmaXI3eHFraVFJVFpiUWQ1cGppNjAzVWJMTlpEWVY5aHp0TFQ0ejl5Mkd5ZzlXaklkTXl2ZWxSLVV2RFp3dDFFNFVfUGxuVVJvVld5VEVDbUh2d1JyLTBfa1pUbzE4NmpyYlA?oc=5",
-      "canonical_url": "",
-      "guid": "CBMiqAFBVV95cUxNRG52ajFSQW1EeEc2bDh3UjVVVFJKcWV2R2c5V3d3Y2FqYVFUZXAxb0VaOTBpSllJaXdEalVDQmdQMW14X1JmaXI3eHFraVFJVFpiUWQ1cGppNjAzVWJMTlpEWVY5aHp0TFQ0ejl5Mkd5ZzlXaklkTXl2ZWxSLVV2RFp3dDFFNFVfUGxuVVJvVld5VEVDbUh2d1JyLTBfa1pUbzE4NmpyYlA",
-      "published_ts": 1782802800,
-      "id": "72290239e01e91bc6c540a60"
-    },
-    {
-      "bundle": "Wayne County TOD",
-      "query": "Detroit economic development",
-      "title": "Detroit Economic Indicators Report Q1 2026 Release - City of Detroit (.gov)",
-      "source": "City of Detroit (.gov)",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOVGl2MVVNV0h1ME0xZ21tQ3ZRNHFqYlZmRXhqXzhKQVZOanpfdlZaRFc0eXVpT3E3cl80YkRqTXBJWlpFSUZ5MW9FRlEzSVlrYlpILUVtSmxJVEJ5b2RMdjRxMlRDaXJWNVcxU21RaGR0ZHN5OTVkeVMydjMwNl9zd2NPMA?oc=5",
-      "canonical_url": "",
-      "guid": "CBMigwFBVV95cUxOVGl2MVVNV0h1ME0xZ21tQ3ZRNHFqYlZmRXhqXzhKQVZOanpfdlZaRFc0eXVpT3E3cl80YkRqTXBJWlpFSUZ5MW9FRlEzSVlrYlpILUVtSmxJVEJ5b2RMdjRxMlRDaXJWNVcxU21RaGR0ZHN5OTVkeVMydjMwNl9zd2NPMA",
-      "published_ts": 1782802800,
-      "id": "738fec4142b829d2dc5a1f7c"
-    },
-    {
-      "bundle": "Detroit Mayor",
-      "query": "Detroit Government",
-      "title": "Detroit River primed to explode in Michigan Division opener - Major League Fishing",
-      "source": "Major League Fishing",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNRW1hUW9HeTI5X0FpQnRjYWhObHp3TWNrem9VSkVkaWo3anlMRVA5dk4wVmQ5V250NThJMG1zVG5vaHRXendGSTBTb3pvcW1fX09Obk5jVlNkeWNrYTltcDJ6S0prbVpnXzJkQ3ZRWHhYblNTa29pZjdhMnNTTGk5WG9BMDJDWHc5OHMtaHpqaVV4RG1JMDFCSkhpWQ?oc=5",
-      "canonical_url": "",
-      "guid": "CBMimwFBVV95cUxNRW1hUW9HeTI5X0FpQnRjYWhObHp3TWNrem9VSkVkaWo3anlMRVA5dk4wVmQ5V250NThJMG1zVG5vaHRXendGSTBTb3pvcW1fX09Obk5jVlNkeWNrYTltcDJ6S0prbVpnXzJkQ3ZRWHhYblNTa29pZjdhMnNTTGk5WG9BMDJDWHc5OHMtaHpqaVV4RG1JMDFCSkhpWQ",
-      "published_ts": 1782769111,
-      "id": "5d6936dee2922cedb29edf61"
-    },
-    {
-      "bundle": "Indiana TOD",
-      "query": "Indianapolis housing",
-      "title": "Trump calls bipartisan housing bill a 'yawn' as it awaits his signature - WRTV",
-      "source": "WRTV",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOMXl6UnpWbWVNeDZFcUR5aGxOMjVHTmJkbGFhcm9hSU5CSlFMU3FlNkZxb25zbGNteUtHNVZiWU02OW5DZmVlUXJMUkFRR0l6SEstRFdnekNlMElSS2NpSkZ6OHIwMFY5ZWt2bkdBRlJ1QUlycWhRZjJZNklkVW1BTXhHcDNQSFdBaXRzLTViNTVUeEZacEQtLVp2X3dvN0ZFR0xRNjdoVC1LUUZSaTNscWR6MHczMVU2Sld4bw?oc=5",
-      "canonical_url": "",
-      "guid": "CBMivAFBVV95cUxOMXl6UnpWbWVNeDZFcUR5aGxOMjVHTmJkbGFhcm9hSU5CSlFMU3FlNkZxb25zbGNteUtHNVZiWU02OW5DZmVlUXJMUkFRR0l6SEstRFdnekNlMElSS2NpSkZ6OHIwMFY5ZWt2bkdBRlJ1QUlycWhRZjJZNklkVW1BTXhHcDNQSFdBaXRzLTViNTVUeEZacEQtLVp2X3dvN0ZFR0xRNjdoVC1LUUZSaTNscWR6MHczMVU2Sld4bw",
-      "published_ts": 1782767767,
-      "id": "6345041e97079a94d70515af"
-    },
-    {
-      "bundle": "Wayne County TOD",
-      "query": "Wayne County economic development",
-      "title": "GOBA brings up to 1,200 cyclists and tourism boost to Wooster, Wayne County - Your Ohio News",
-      "source": "Your Ohio News",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOZzh0cVJ3LWxHamIyYmpaYUdzMWk1c3A4YUNCbUhGeTFEWXdOcU1FTU11c0Y3TmNMUlB5WkRsRGFFTDZqeVdycF94TERjVEdVTE0xeWxIVEh6Q1E1OExsZEFHZmpmUloxaXJTLW9rRXMzQUxjQk12bTZBeUVybkFXd0k3OG5CY0ZEdmR2UHRuRVhiOVBsQTEzQ3VOV1l6MVZDdFdz?oc=5",
-      "canonical_url": "",
-      "guid": "CBMiowFBVV95cUxOZzh0cVJ3LWxHamIyYmpaYUdzMWk1c3A4YUNCbUhGeTFEWXdOcU1FTU11c0Y3TmNMUlB5WkRsRGFFTDZqeVdycF94TERjVEdVTE0xeWxIVEh6Q1E1OExsZEFHZmpmUloxaXJTLW9rRXMzQUxjQk12bTZBeUVybkFXd0k3OG5CY0ZEdmR2UHRuRVhiOVBsQTEzQ3VOV1l6MVZDdFdz",
-      "published_ts": 1782766800,
-      "id": "e78b7d0a00f165021e86f291"
-    },
-    {
-      "bundle": "Indiana TOD",
-      "query": "Indianapolis economic development",
-      "title": "Indy economic development leaders visiting Switzerland on trade trip - Inside INdiana Business",
-      "source": "Inside INdiana Business",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxONHpEOTVhUWtBYlBVS0dkT25kVmV4alMwUTRySm1EaXZ1U3VIbmpXQllOREVpcTkzWXU2UzJyVWxiTGZWODM4WjdibnpzLXNNbmtOci1QVjFWRFRoaWdaZ2M4VmJWZHNuOWpTM2NoT0FjYWRqaG5va1h1WVh6VERLaDRxeVVabDB4M2phXzhoTHhaWlcybE5vTlV1RXRSMno3RTZ2ejFTdjFncnJfdVdUaXltcTkzdw?oc=5",
-      "canonical_url": "",
-      "guid": "CBMitgFBVV95cUxONHpEOTVhUWtBYlBVS0dkT25kVmV4alMwUTRySm1EaXZ1U3VIbmpXQllOREVpcTkzWXU2UzJyVWxiTGZWODM4WjdibnpzLXNNbmtOci1QVjFWRFRoaWdaZ2M4VmJWZHNuOWpTM2NoT0FjYWRqaG5va1h1WVh6VERLaDRxeVVabDB4M2phXzhoTHhaWlcybE5vTlV1RXRSMno3RTZ2ejFTdjFncnJfdVdUaXltcTkzdw",
-      "published_ts": 1782765353,
-      "id": "5a319323b0b043a4ea156afc"
-    },
-    {
-      "bundle": "Wayne County TOD",
-      "query": "Detroit housing",
-      "title": "Michigan House passes bill to restrict big investors from amassing single-family homes - Crain's Detroit",
-      "source": "Crain's Detroit",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNazNJZHJhdGU1UHhqTjFyRldzY0czcUpBVS11Vm5fM3kwbkhGaDRVM0JFdm04aGdqOVZCRVlqd3NPNlY2a3FJbTJKcUM1ZlZUdzRjTzNYVW5NV1VpYldkOWp6eG5nYk9WTDdQVFlLaTBnVURoRXgxdU10R3ZYR05iYXplWUh1VkRNZ0JLSmptMjRuUXpldkdMZF9TZkxteS00?oc=5",
-      "canonical_url": "",
-      "guid": "CBMioAFBVV95cUxNazNJZHJhdGU1UHhqTjFyRldzY0czcUpBVS11Vm5fM3kwbkhGaDRVM0JFdm04aGdqOVZCRVlqd3NPNlY2a3FJbTJKcUM1ZlZUdzRjTzNYVW5NV1VpYldkOWp6eG5nYk9WTDdQVFlLaTBnVURoRXgxdU10R3ZYR05iYXplWUh1VkRNZ0JLSmptMjRuUXpldkdMZF9TZkxteS00",
-      "published_ts": 1782759300,
-      "id": "8e46e0b1484f3af1c34e605f"
-    },
-    {
-      "bundle": "Wayne County TOD",
-      "query": "Wayne County housing",
-      "title": "How many subsidized housing units are available in Wayne County, IN? - USAFacts.org",
-      "source": "USAFacts.org",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOZlk0NVNhVGx4NjRldmRkWXVCbXFreG9xUkhsWC0ycHUzeDFodUR6UHNob2paZ2I1cDFRMHlWRHdWQWptUG5XWHlHWElLMDhINWJMUy1EbGRTbVQ0VGJsZm5iQnU0eE8tMk8tLTd6eDY5cHRHcmk3N2hHMkwtWlljaEZCNjJWY05kLTA5VmNGc1V5di1YbHk0b21OOXgyaG1aM1E?oc=5",
-      "canonical_url": "",
-      "guid": "CBMiogFBVV95cUxOZlk0NVNhVGx4NjRldmRkWXVCbXFreG9xUkhsWC0ycHUzeDFodUR6UHNob2paZ2I1cDFRMHlWRHdWQWptUG5XWHlHWElLMDhINWJMUy1EbGRTbVQ0VGJsZm5iQnU0eE8tMk8tLTd6eDY5cHRHcmk3N2hHMkwtWlljaEZCNjJWY05kLTA5VmNGc1V5di1YbHk0b21OOXgyaG1aM1E",
-      "published_ts": 1782756566,
-      "id": "61a2a7ce2076556b226a0091"
-    },
-    {
-      "bundle": "Wayne County TOD",
-      "query": "Wayne County housing",
-      "title": "How many subsidized housing units are available in Wayne County, IA? - USAFacts",
-      "source": "USAFacts",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxORGxNbWlsb3ExOEVNX2tmSEpYUDU4SzI1cXEzTUdLajY5VVNNTmZtSk9HNmdmN095Wl9HVHlLeDZxdFBuMy1iVjJxQXJCcXA2bFZnVDJ1YTIzREMxV2FDZkFTdU4yWjJILVpUYTN0X2JFdFRjLXNDLTIweGFpX3ZhYmx4Q2R1UlNXeDVZa1dzTTV4LTFnMWdSbGdQaXo2YVhLX3c?oc=5",
-      "canonical_url": "",
-      "guid": "CBMiogFBVV95cUxORGxNbWlsb3ExOEVNX2tmSEpYUDU4SzI1cXEzTUdLajY5VVNNTmZtSk9HNmdmN095Wl9HVHlLeDZxdFBuMy1iVjJxQXJCcXA2bFZnVDJ1YTIzREMxV2FDZkFTdU4yWjJILVpUYTN0X2JFdFRjLXNDLTIweGFpX3ZhYmx4Q2R1UlNXeDVZa1dzTTV4LTFnMWdSbGdQaXo2YVhLX3c",
-      "published_ts": 1782756566,
-      "id": "3f44c79fa9351a62fc957fbd"
-    },
-    {
-      "bundle": "Wayne County TOD",
-      "query": "Wayne County housing",
-      "title": "How many subsidized housing units are available in Wayne County, MI? - USAFacts",
-      "source": "USAFacts",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOWllHNVRUMWNIZGdlNlNqT01vUHRvZURGU0YwMHE3c3pqWW5CMDhPdXo3dlhzQjctdGkzampsck9rREw1aFExbk9mNklWanFxT2hSaElxSTRnSnZYUVZhN3VlSlpkYTFESElOVzNqSGpTSU0wSlhnMy1hZl9pUUhHWnZZSkxGM3VObExOdThsaWg0VFRmazd1U1dOUlFaZXdzYlE?oc=5",
-      "canonical_url": "",
-      "guid": "CBMiogFBVV95cUxOWllHNVRUMWNIZGdlNlNqT01vUHRvZURGU0YwMHE3c3pqWW5CMDhPdXo3dlhzQjctdGkzampsck9rREw1aFExbk9mNklWanFxT2hSaElxSTRnSnZYUVZhN3VlSlpkYTFESElOVzNqSGpTSU0wSlhnMy1hZl9pUUhHWnZZSkxGM3VObExOdThsaWg0VFRmazd1U1dOUlFaZXdzYlE",
-      "published_ts": 1782756566,
-      "id": "6f3cf411f9d31fb22cd81214"
-    },
-    {
-      "bundle": "Wayne County TOD",
-      "query": "Wayne County housing",
-      "title": "How many subsidized housing units are available in Wayne County, OH? - USAFacts",
-      "source": "USAFacts",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNcWRpd3RUV2h4ZTZ6bVJoZWhVUDJjWXZreWVxRGp2OWY3bDlpZlVYaHlxMGtBTjh2QXZQOEJYRWtSQWR1a083cnZQTnJSR042ZWNNUkVlMXVoWFo5LW9mbUdKU0w3Q281clFQS1hwcUdySjBYVVRtclNQR21Eb2hLdXNtQmtJVk9tVmlYT0hRMzdjZlFQYktJMndQUUJUUnJ0NlE?oc=5",
-      "canonical_url": "",
-      "guid": "CBMiogFBVV95cUxNcWRpd3RUV2h4ZTZ6bVJoZWhVUDJjWXZreWVxRGp2OWY3bDlpZlVYaHlxMGtBTjh2QXZQOEJYRWtSQWR1a083cnZQTnJSR042ZWNNUkVlMXVoWFo5LW9mbUdKU0w3Q281clFQS1hwcUdySjBYVVRtclNQR21Eb2hLdXNtQmtJVk9tVmlYT0hRMzdjZlFQYktJMndQUUJUUnJ0NlE",
-      "published_ts": 1782756566,
-      "id": "f43e07a5e16bea5cd68cf884"
-    },
-    {
-      "bundle": "Wayne County TOD",
-      "query": "Wayne County housing",
-      "title": "How many subsidized housing units are available in Wayne County, GA? - USAFacts",
-      "source": "USAFacts",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQaThnNWFzczZnYjhtSS1jWTdOTGpyTFdyblQ1OXR4WFFrRnpWa09jRXJjRzU1M2RIcWxiSmJpcUlmVWp6SDBuUnpheS1tdVhLTzdLM3NiVldRYXBHZDU0T1JneFJxMElEakdMVjRINWJ3cmZ3SnVPQ1lnWGpYeTkwbUJrS0lwMUVvM0xIZDgzYzlZLWgxMXl0OVZTVHFMdFBYTmc?oc=5",
-      "canonical_url": "",
-      "guid": "CBMiogFBVV95cUxQaThnNWFzczZnYjhtSS1jWTdOTGpyTFdyblQ1OXR4WFFrRnpWa09jRXJjRzU1M2RIcWxiSmJpcUlmVWp6SDBuUnpheS1tdVhLTzdLM3NiVldRYXBHZDU0T1JneFJxMElEakdMVjRINWJ3cmZ3SnVPQ1lnWGpYeTkwbUJrS0lwMUVvM0xIZDgzYzlZLWgxMXl0OVZTVHFMdFBYTmc",
-      "published_ts": 1782756566,
-      "id": "2a155dfca019677f2b3b7e82"
-    },
-    {
-      "bundle": "Wayne County TOD",
-      "query": "Detroit housing",
-      "title": "Novi convention center owner’s mega development proposal grows to $400M-plus with added housing - Crain's Detroit",
-      "source": "Crain's Detroit",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPa1VNRGY5cEFXbTQ5WVJHdENWRmk5a1cwOEVCU2N0UWJtLVdJUnB3a0U1cGdCYnVwRkptcDVxU3I3c2ctaGpOV2ROWWFhY2pFcVB5TjBCem14S0JSRHBhS1NrM2NPbmZ1ZkJHUFVqbDBMa2JPZWJHcGd4Zk1ka2d0TF9JVEdnNXdpSWs2X29tRDY?oc=5",
-      "canonical_url": "",
-      "guid": "CBMikAFBVV95cUxPa1VNRGY5cEFXbTQ5WVJHdENWRmk5a1cwOEVCU2N0UWJtLVdJUnB3a0U1cGdCYnVwRkptcDVxU3I3c2ctaGpOV2ROWWFhY2pFcVB5TjBCem14S0JSRHBhS1NrM2NPbmZ1ZkJHUFVqbDBMa2JPZWJHcGd4Zk1ka2d0TF9JVEdnNXdpSWs2X29tRDY",
-      "published_ts": 1782755760,
-      "id": "f539240e521355128be8a452"
-    },
-    {
-      "bundle": "Indiana TOD",
-      "query": "Indianapolis economic development",
-      "title": "Indy economic development leaders visiting Switzerland on trade trip - Indianapolis Business Journal",
-      "source": "Indianapolis Business Journal",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxORHFsaTZoNnNYaFdMYnBOSlhTV0ZScXBtWUpfTTRpbURPQ0FjNmpqRUpSNC1VZFJzOU5zR0NsekdEODZlMXAzMkl2R0pyRi1JQ1daTjNQVXFWYllNcEM4N25xeVd0ZlZzaFdzQzFaZGw3RE40dTZ4cm43R0RIRk9iX3pxdjlDVjRwT0VXVlRZMVYwY2NwX3ExbUtYdHpZTWxMZThheVFCTTZhLVFjZThlVXBud3dpSTZOcGF5XzlnSXFrUQ?oc=5",
-      "canonical_url": "",
-      "guid": "CBMiwgFBVV95cUxORHFsaTZoNnNYaFdMYnBOSlhTV0ZScXBtWUpfTTRpbURPQ0FjNmpqRUpSNC1VZFJzOU5zR0NsekdEODZlMXAzMkl2R0pyRi1JQ1daTjNQVXFWYllNcEM4N25xeVd0ZlZzaFdzQzFaZGw3RE40dTZ4cm43R0RIRk9iX3pxdjlDVjRwT0VXVlRZMVYwY2NwX3ExbUtYdHpZTWxMZThheVFCTTZhLVFjZThlVXBud3dpSTZOcGF5XzlnSXFrUQ",
-      "published_ts": 1782753620,
-      "id": "58366f1d7f19cae4950484b2"
-    },
-    {
-      "bundle": "Detroit Mayor",
-      "query": "Detroit Mayor",
-      "title": "3 democrats vie for Michigan’s 12th District House seat in August primary - MLive.com",
-      "source": "MLive.com",
-      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPeWotRWVwZ1IwbGkwZC1feW9rcTNmMFlQOHNBWG0yX3JPWHZzOXFkTTlPZWl6cnMxMTE1R09PSnlLVHNfcVpiSzV0dHpDV1FXX1JnYm1CRUxiZGh5Nm9LWWh4NVY3aXpId0JmM2ZKQy1rRl8yYXRHN0lEQ2NiSUlaMlg1bU9DRUpoUEpNNi1pVkRHTEtEUjZIdTEtNDMyZ0gxMFZ6OHo2T3UwY1JWNm14R3R4ZnIwX1JfdW10dDMtS3RfcUpxVGJqYVR1M29UckRE0gHQAUFVX3lxTE95ai1FZXBnUjBsaTBkLV95b2txM2YwWVA4c0FYbTJfck9YdnM5cWRNOU9laXpyczExMTVHT09KeUtUc19xWmJLNXR0ekNXUVdfUmdibUJFTGJkaHk2b0tZaHg1Vjdpekh3QmYzZkpDLWtGXzJhdEc3SURDY2JJSVoyWDVtT0NFSmhQSk02LWlWREdMS0RSNkh1MS00MzJnSDEwVno4ejZPdTBjUlY2bXhHdHhmcjBfUl91bXR0My1LdF9xSnFUYmphVHUzb1RyREQ?oc=5",
-      "canonical_url": "",
-      "guid": "CBMi0AFBVV95cUxPeWotRWVwZ1IwbGkwZC1feW9rcTNmMFlQOHNBWG0yX3JPWHZzOXFkTTlPZWl6cnMxMTE1R09PSnlLVHNfcVpiSzV0dHpDV1FXX1JnYm1CRUxiZGh5Nm9LWWh4NVY3aXpId0JmM2ZKQy1rRl8yYXRHN0lEQ2NiSUlaMlg1bU9DRUpoUEpNNi1pVkRHTEtEUjZIdTEtNDMyZ0gxMFZ6OHo2T3UwY1JWNm14R3R4ZnIwX1JfdW10dDMtS3RfcUpxVGJqYVR1M29UckRE0gHQAUFVX3lxTE95ai1FZXBnUjBsaTBkLV95b2txM2YwWVA4c0FYbTJfck9YdnM5cWRNOU9laXpyczExMTVHT09KeUtUc19xWmJLNXR0ekNXUVdfUmdibUJFTGJkaHk2b0tZaHg1Vjdpekh3QmYzZkpDLWtGXzJhdEc3SURDY2JJSVoyWDVtT0NFSmhQSk02LWlWREdMS0RSNkh1MS00MzJnSDEwVno4ejZPdTBjUlY2bXhHdHhmcjBfUl91bXR0My1LdF9xSnFUYmphVHUzb1RyREQ",
-      "published_ts": 1782748860,
-      "id": "d9610630aa7e4caf7d09a7a6"
-    },
-    {
-      "bundle": "Detroit Mayor",
-      "query": "Detroit Mayor",
-      "title": "3 Democrats vie for Michigan’s 12th District House seat in August primary - MLive.com",
-      "source": "MLive.com",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOS01qd1N6cDJQZ3dmQXpmdmhTZjhibmdFUzRzTWtWTVdFSHQzYUFQLWJlaW1HcTdxQnBuVFAtZTl4VDdNZ181NExsVC0yeGJvckdFTWFycThfcVpjZzVReGtPMExFTFRwSVFoX1owMWpBenpYRzdBcEF6SUlWUW96YmloVHJEWlZVNDlnX19FWFVJQUgzY3cyR1E1QTFqZTMwenVxMEJ2ZDNIcE1nZW14Ny1sWXdXVHR1a3RIUdIB0AFBVV95cUxPeWotRWVwZ1IwbGkwZC1feW9rcTNmMFlQOHNBWG0yX3JPWHZzOXFkTTlPZWl6cnMxMTE1R09PSnlLVHNfcVpiSzV0dHpDV1FXX1JnYm1CRUxiZGh5Nm9LWWh4NVY3aXpId0JmM2ZKQy1rRl8yYXRHN0lEQ2NiSUlaMlg1bU9DRUpoUEpNNi1pVkRHTEtEUjZIdTEtNDMyZ0gxMFZ6OHo2T3UwY1JWNm14R3R4ZnIwX1JfdW10dDMtS3RfcUpxVGJqYVR1M29UckRE?oc=5",
-      "canonical_url": "",
-      "guid": "CBMivAFBVV95cUxOS01qd1N6cDJQZ3dmQXpmdmhTZjhibmdFUzRzTWtWTVdFSHQzYUFQLWJlaW1HcTdxQnBuVFAtZTl4VDdNZ181NExsVC0yeGJvckdFTWFycThfcVpjZzVReGtPMExFTFRwSVFoX1owMWpBenpYRzdBcEF6SUlWUW96YmloVHJEWlZVNDlnX19FWFVJQUgzY3cyR1E1QTFqZTMwenVxMEJ2ZDNIcE1nZW14Ny1sWXdXVHR1a3RIUdIB0AFBVV95cUxPeWotRWVwZ1IwbGkwZC1feW9rcTNmMFlQOHNBWG0yX3JPWHZzOXFkTTlPZWl6cnMxMTE1R09PSnlLVHNfcVpiSzV0dHpDV1FXX1JnYm1CRUxiZGh5Nm9LWWh4NVY3aXpId0JmM2ZKQy1rRl8yYXRHN0lEQ2NiSUlaMlg1bU9DRUpoUEpNNi1pVkRHTEtEUjZIdTEtNDMyZ0gxMFZ6OHo2T3UwY1JWNm14R3R4ZnIwX1JfdW10dDMtS3RfcUpxVGJqYVR1M29UckRE",
-      "published_ts": 1782748860,
-      "id": "62099607ba06695089cb0050"
-    },
-    {
-      "bundle": "Wayne County TOD",
-      "query": "Detroit housing",
-      "title": "On the front lines of chronic absenteeism: What Detroit’s Health Hubs do to get kids to school - Chalkbeat",
-      "source": "Chalkbeat",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQMXZFVGpWOUEtOU04R0lsLU5QNHdOVzZfYVFtZmxlRVR0SDFmblVVWWhGeWt3Qi01YzZ2X3hfb1VUNjd0ajVkMzRia2NOcW82MU1qSHRWLXB2OWpYZXBVb3BvUUp6Zl9uZnRhcjBsM0h6TXFGcVhSaGRWSnNwc1dkR05qbEdCMWl3Zm5xbHR0Z3gySmdGRUE0dHFXVXdMQmlH?oc=5",
-      "canonical_url": "",
-      "guid": "CBMioAFBVV95cUxQMXZFVGpWOUEtOU04R0lsLU5QNHdOVzZfYVFtZmxlRVR0SDFmblVVWWhGeWt3Qi01YzZ2X3hfb1VUNjd0ajVkMzRia2NOcW82MU1qSHRWLXB2OWpYZXBVb3BvUUp6Zl9uZnRhcjBsM0h6TXFGcVhSaGRWSnNwc1dkR05qbEdCMWl3Zm5xbHR0Z3gySmdGRUE0dHFXVXdMQmlH",
-      "published_ts": 1782727200,
-      "id": "a3cd23e916846260184fa2c0"
-    },
-    {
-      "bundle": "Wayne County TOD",
-      "query": "Wayne County transit",
-      "title": "Tax proposal would put all of tri-county metro Detroit in SMART transit system - Crain's Detroit",
-      "source": "Crain's Detroit",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPcDU5dUZEdEk0RTc2N3ZReExtdzNSaTVXQUg3ZVlxWlVlb3dZbU1QQTQyWEdRU1RaNVdYYlJKOXhIR29DdEVWcG9udlpQWWx2UDBHanE3cWhSX3BKZ2hCeEFXRHFSVjJyR1FRM3JXT3lWd2RobU42WW5YLU9xLVBrWDJ4T2E5TlJzT3ZZeA?oc=5",
-      "canonical_url": "",
-      "guid": "CBMijAFBVV95cUxPcDU5dUZEdEk0RTc2N3ZReExtdzNSaTVXQUg3ZVlxWlVlb3dZbU1QQTQyWEdRU1RaNVdYYlJKOXhIR29DdEVWcG9udlpQWWx2UDBHanE3cWhSX3BKZ2hCeEFXRHFSVjJyR1FRM3JXT3lWd2RobU42WW5YLU9xLVBrWDJ4T2E5TlJzT3ZZeA",
-      "published_ts": 1782726300,
-      "id": "bc4c693742128100e6c8dc78"
     }
   ]
 }
