@@ -1,10 +1,10 @@
 {
   "meta": {
-    "generated_at": "2026-12-31T09:12:26.747633+00:00",
+    "generated_at": "2027-01-01T09:13:45.970073+00:00",
     "retention_days": 180,
     "bundles_count": 3,
     "queries_count": 22,
-    "items_count": 2837,
+    "items_count": 2838,
     "bundles_file": "config/bundles.md",
     "bundle_specs": {
       "Indiana TOD": [
@@ -127,6 +127,39 @@
     }
   },
   "items": [
+    {
+      "bundle": "Indiana TOD",
+      "query": "IndyGo",
+      "title": "IndyGo records more than 5 million impressions for YATVAC campaign in year - WRTV",
+      "source": "WRTV",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQQ1NQeGRYcndGaHBOOF9hRHloWEVFRTJFblg3TU9PUkRvaFg2aE5ZQjdSblhvM0ttQmgxaFVZc1FzUkZWTkQ1V01rejdaWHp6NnZJWHpPWjJ4RkY4NmF4ZUp5YllGemtOdlJCZzNicnc3RGpYaEVoVVIyX09GV3FReDM5TDIzV0JFQ0lMYUtBeEltcjBaVE13VjFZNVY3cnhjT3RSOXZB?oc=5",
+      "canonical_url": "",
+      "guid": "CBMipgFBVV95cUxQQ1NQeGRYcndGaHBOOF9hRHloWEVFRTJFblg3TU9PUkRvaFg2aE5ZQjdSblhvM0ttQmgxaFVZc1FzUkZWTkQ1V01rejdaWHp6NnZJWHpPWjJ4RkY4NmF4ZUp5YllGemtOdlJCZzNicnc3RGpYaEVoVVIyX09GV3FReDM5TDIzV0JFQ0lMYUtBeEltcjBaVE13VjFZNVY3cnhjT3RSOXZB",
+      "published_ts": 1798767600,
+      "id": "c6ecbd27a0239a70d02644c5"
+    },
+    {
+      "bundle": "Wayne County TOD",
+      "query": "Detroit housing",
+      "title": "10 new Detroit developments you may have missed in 2026 - Detroit Free Press",
+      "source": "Detroit Free Press",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNWmd1ZE04b1RIRjI3cG9qaC15SjEwSzAzRUxtV1J5VkNVX0h1a1dHVXk1NFJfT05UM0F5UDNyeGlkbGYtTlhmb3U4bl9vRHBJdXdDOUhMdnJBOEtZTTBPaWhIbko1MjhJNFZYS2RKQ2VCamNHM1JpcHVFRjVuaHRVZ0tVbmNfR3JkWnowcF9ObFBMcE9CWEdETjVmaXN3cXNPTW9nc2h1Wjk3dw?oc=5",
+      "canonical_url": "",
+      "guid": "CBMiqgFBVV95cUxNWmd1ZE04b1RIRjI3cG9qaC15SjEwSzAzRUxtV1J5VkNVX0h1a1dHVXk1NFJfT05UM0F5UDNyeGlkbGYtTlhmb3U4bl9vRHBJdXdDOUhMdnJBOEtZTTBPaWhIbko1MjhJNFZYS2RKQ2VCamNHM1JpcHVFRjVuaHRVZ0tVbmNfR3JkWnowcF9ObFBMcE9CWEdETjVmaXN3cXNPTW9nc2h1Wjk3dw",
+      "published_ts": 1798715460,
+      "id": "e31d719614a55cc5caa04e6d"
+    },
+    {
+      "bundle": "Wayne County TOD",
+      "query": "Detroit workforce",
+      "title": "Michigan minimum wage to go up in the New Year - FOX 2 Detroit",
+      "source": "FOX 2 Detroit",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5oVkllbkxMQmNTMkY3OEI2UWxzZVFIRnYtYWtuUHc4OGwyNWdBeXJDR2xWVkp6eFdLcU1uMV9oWnNpSnZMYi1xQ01KaTFOS00zR1FuX0Z5dkhpc05DNWFzM2tycGHSAWpBVV95cUxQQ2hmQ2dBcjlUR3hzSEhkMHpzX0owMXFiRGd5X1VDVXZrRkY3LVJBNEl3Tm1PLUV3VzVLdnVhLUFocDFqSE9LRE1ESTdyUHpwelVjZ1hqbkJyVml1UzdkLVZQcnU4NEhKdDZ3?oc=5",
+      "canonical_url": "",
+      "guid": "CBMiZEFVX3lxTE5oVkllbkxMQmNTMkY3OEI2UWxzZVFIRnYtYWtuUHc4OGwyNWdBeXJDR2xWVkp6eFdLcU1uMV9oWnNpSnZMYi1xQ01KaTFOS00zR1FuX0Z5dkhpc05DNWFzM2tycGHSAWpBVV95cUxQQ2hmQ2dBcjlUR3hzSEhkMHpzX0owMXFiRGd5X1VDVXZrRkY3LVJBNEl3Tm1PLUV3VzVLdnVhLUFocDFqSE9LRE1ESTdyUHpwelVjZ1hqbkJyVml1UzdkLVZQcnU4NEhKdDZ3",
+      "published_ts": 1798670226,
+      "id": "2d4d76a31f2d213c97f12c32"
+    },
     {
       "bundle": "Wayne County TOD",
       "query": "Detroit housing",
@@ -390,6 +423,17 @@
       "guid": "CBMiuwFBVV95cUxPNU9QM0RqUDZpYXI0OFd5WmcxLXRwTE9nbjlySjV6bUdSYTRzcFA1c0FLTkIxRmo4Q3hWVlc2ZnNvYzZsalRkMXpPTFh0aVJWZFhRUl9Zb2NLUnZNa0VBWHV2SUNMTElsaXNiMUJJYmRkQmptWlFydHd3SXE3S3owVDI2Mm5nQkNNbTBPdUlrNDdwUGw2UV9XSHZjNy1yMEM5T3U1Q0toblZVVERMOExyNGF4UWM3LUs3T01J",
       "published_ts": 1798538400,
       "id": "a953e1f08305040443b88221"
+    },
+    {
+      "bundle": "Indiana TOD",
+      "query": "Indianapolis transit",
+      "title": "🚌 Multiple Indianapolis Transportation Jobs With Strong Pay Options - NewsBreak: Local News & Alerts",
+      "source": "NewsBreak: Local News & Alerts",
+      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQbG1CYmZyRXY4dk1fYjJBR1pxWHJEcEhpZTUyczZBWVFQZXRDTTliRTY1ZlRJQzJkR080eVB6cVhtZVJLRG9pdmZzU3lWNU95anUzMnhxVDEwVlhXdFVjRF90aTE1VE9telducTlFbzA3OFZqbzA1elJFUVpDaWxCczZNWXp3MDc1YUZpbG83UUplQ2VzeTk5WjZocXVlbXVfV0E2WWxwWVBrOTV6bnN5MlpIeTN4czFSWC05ZEFwX2tGdG9HcUYyOE1GMGI1R1Q4RFVlMDhFWElTZXM?oc=5",
+      "canonical_url": "",
+      "guid": "CBMi2wFBVV95cUxQbG1CYmZyRXY4dk1fYjJBR1pxWHJEcEhpZTUyczZBWVFQZXRDTTliRTY1ZlRJQzJkR080eVB6cVhtZVJLRG9pdmZzU3lWNU95anUzMnhxVDEwVlhXdFVjRF90aTE1VE9telducTlFbzA3OFZqbzA1elJFUVpDaWxCczZNWXp3MDc1YUZpbG83UUplQ2VzeTk5WjZocXVlbXVfV0E2WWxwWVBrOTV6bnN5MlpIeTN4czFSWC05ZEFwX2tGdG9HcUYyOE1GMGI1R1Q4RFVlMDhFWElTZXM",
+      "published_ts": 1798525023,
+      "id": "61487d606a445e704ef1f352"
     },
     {
       "bundle": "Indiana TOD",
@@ -1501,6 +1545,17 @@
       "guid": "CBMiuAFBVV95cUxPSkk4VFYzM0QzVm1sbGlvZkp3dDg4WnlqZFBvdm02cG1oSzdYOXBDeHRDaHkzeGFsWGlwVnZtUjRWanEwdElTUENtZUhRTTlFeWhCdXRqV283R3ZYd0hFWDZXdURNbWttdndDZU83S014V0llaFNaUWJJX0l2cVFnUEJybEdaR1phSFhTdGVQU0N3YWVnMm1fcmFtdnV1WmZPcU0tbHRsY2w5ZUxPTkpoUmVuM2hIREhJ",
       "published_ts": 1797598800,
       "id": "def2373af4d2c8aed266bef4"
+    },
+    {
+      "bundle": "Indiana TOD",
+      "query": "IndyGo",
+      "title": "See the new way you can pay for an IndyGo bus ride - IndyStar",
+      "source": "IndyStar",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBTZU5ZYkxMTWV0bHFKTmZkaTJ3LXEyS2E1Q3gxUGpLN0dEZExsRFVFM21EQ3RXQnQwaDJNQnVWUk9odDhwM2VuVXl1dUR3QkhRU09XNW0ycUtNbnRyYlE?oc=5",
+      "canonical_url": "",
+      "guid": "CBMiXkFVX3lxTFBTZU5ZYkxMTWV0bHFKTmZkaTJ3LXEyS2E1Q3gxUGpLN0dEZExsRFVFM21EQ3RXQnQwaDJNQnVWUk9odDhwM2VuVXl1dUR3QkhRU09XNW0ycUtNbnRyYlE",
+      "published_ts": 1797585235,
+      "id": "0d8c9b060e6619fd05d713e6"
     },
     {
       "bundle": "Wayne County TOD",
@@ -24416,6 +24471,17 @@
       "id": "563e9ebddb67e6174494e2b4"
     },
     {
+      "bundle": "Indiana TOD",
+      "query": "IndyGo",
+      "title": "IndyGo Route 3 detoured for fallen tree - NewsBreak: Local News & Alerts",
+      "source": "NewsBreak: Local News & Alerts",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOc1JXTHUtazVXd0llNmRZVXc3Q1JqM1ZHNFNOV0pWVVk4cnNWYUFsVzk2d2pBRTRRUHFxSkx2RmVXWS1QNWtCQzZEcTA5bkxQTTZwRlU5WU56OVRNOXBCSWZQYXhoRF9pb3RPdFlEdno5WDN2UDhwcmVwNE5QOHBHdFpud182dDJydDNwR2d4NEpkQWNnYThMY2dKdV9DZGhGaG1ZbnBGWVRRU2pfWkMyLS1FbWdkTkNF?oc=5",
+      "canonical_url": "",
+      "guid": "CBMiuAFBVV95cUxOc1JXTHUtazVXd0llNmRZVXc3Q1JqM1ZHNFNOV0pWVVk4cnNWYUFsVzk2d2pBRTRRUHFxSkx2RmVXWS1QNWtCQzZEcTA5bkxQTTZwRlU5WU56OVRNOXBCSWZQYXhoRF9pb3RPdFlEdno5WDN2UDhwcmVwNE5QOHBHdFpud182dDJydDNwR2d4NEpkQWNnYThMY2dKdV9DZGhGaG1ZbnBGWVRRU2pfWkMyLS1FbWdkTkNF",
+      "published_ts": 1786518000,
+      "id": "000f12b01cdb2fd9206f77bb"
+    },
+    {
       "bundle": "Wayne County TOD",
       "query": "Wayne County housing",
       "title": "Allen County Awarded $9.9 Million to Expand Housing in Fort Wayne - wowo.com",
@@ -31278,61 +31344,6 @@
       "guid": "CBMivwFBVV95cUxNR2k1eUJzdHF5NXQ2QmpuYTJHeVNUXzVvYzlTVnZ2MVY1VmZrcURwV2ZNd05laDIza3l5R2dKZXQ5a1hDa0NBMzNNM005bHFoZFpIVkRlU0N4OXRmaTVjdGpidEJ0MTRjeC04MEN3R3g1OTJlYlVKY3RheGJDUmN3Y2NNbWc1eHViRy0yVFhhTnJUaC1NaHduT296WlVyM0FLM3MyZjBJak5lZlN6cGhabFRtZW1ObXdwbVNaREhHMA",
       "published_ts": 1783252800,
       "id": "ccd891b6cfbf2144b53f3e9b"
-    },
-    {
-      "bundle": "Wayne County TOD",
-      "query": "Detroit workforce",
-      "title": "GM Reduces Workforce by Over 1,000 at Detroit Plant, Deploys 50 Robots - Interim Report - dars.gov.et",
-      "source": "dars.gov.et",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQRHZuRDBWOVRsc1B2ckh0WUxTUXdYcTFVbWRHS3dIOGlmcXFPN0FZY3lwVE82azZKemp6MjZYRC1zaFRIZmdkbXR1SnBmcVhWUkphRldGUEhXcHRUbmE1d2pLRkdBZkRZYUdsWGc5aE96YlVmTTBscXlWV0g5N0lTLUFkaTRSMUZsT3NzeWIweWVfRC1wMjB4QkVKVVZqaTZVN0tZOWd5MEZMWFZ4dTVPbg?oc=5",
-      "canonical_url": "",
-      "guid": "CBMisAFBVV95cUxQRHZuRDBWOVRsc1B2ckh0WUxTUXdYcTFVbWRHS3dIOGlmcXFPN0FZY3lwVE82azZKemp6MjZYRC1zaFRIZmdkbXR1SnBmcVhWUkphRldGUEhXcHRUbmE1d2pLRkdBZkRZYUdsWGc5aE96YlVmTTBscXlWV0g5N0lTLUFkaTRSMUZsT3NzeWIweWVfRC1wMjB4QkVKVVZqaTZVN0tZOWd5MEZMWFZ4dTVPbg",
-      "published_ts": 1783234800,
-      "id": "6a6d75b410147c064c939f34"
-    },
-    {
-      "bundle": "Detroit Mayor",
-      "query": "Detroit Mayor",
-      "title": "Riley Greene homers and triples for 4 RBIs as Tigers top Rangers 6-3 - ClickOnDetroit | WDIV Local 4",
-      "source": "ClickOnDetroit | WDIV Local 4",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNUHM3OWlSbnVySHNYeTVLODVLcm1UeTFVMXREaUxIbEVVeDI1Z3ZWNC1qT21rWmZ5NVJOWTUtWEZhN3dySUF0RndoVUxRYnRyYk1tMG9FbWoyVjNnaHkyTEZvcDRIU1Z3RlZPaENMQW9zU3JJZ3JhR2VNUUZjYzdESXBXR1psQTc2U3U0dUVGdnNEbnN4ckd3bGRxczVnN2pFclRtRkVaLWJ4eHhBRERPdHUwN0ZUZXdWamc?oc=5",
-      "canonical_url": "",
-      "guid": "CBMiugFBVV95cUxNUHM3OWlSbnVySHNYeTVLODVLcm1UeTFVMXREaUxIbEVVeDI1Z3ZWNC1qT21rWmZ5NVJOWTUtWEZhN3dySUF0RndoVUxRYnRyYk1tMG9FbWoyVjNnaHkyTEZvcDRIU1Z3RlZPaENMQW9zU3JJZ3JhR2VNUUZjYzdESXBXR1psQTc2U3U0dUVGdnNEbnN4ckd3bGRxczVnN2pFclRtRkVaLWJ4eHhBRERPdHUwN0ZUZXdWamc",
-      "published_ts": 1783234800,
-      "id": "b2c91c9ce85e3d39bf572c9d"
-    },
-    {
-      "bundle": "Wayne County TOD",
-      "query": "Wayne County transit",
-      "title": "Here are the tax proposals Wayne County voters will decide Aug. 4 - MLive.com",
-      "source": "MLive.com",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPd2hYLXVlUUFlMnRoVVFaSVdHM3dQYXJTTUZnR3pLVnRZS09kaTVmSTZnMlZ6cGRvOWhlQkVBTUNvb1RVYjQyY2pXcDdJejd5WXVCME5FcXlWMjdoUDNxTkZDc3p6REU0V0tENHpkZWw1eEtZYllHYnVMOG5EeXlzRlIzX0VuSHZsNXRKYmVkMkRIVEJaMnZXbld1RUFfb1lyam82NFpjMEFWVzJpZnhpYU1B?oc=5",
-      "canonical_url": "",
-      "guid": "CBMisgFBVV95cUxPd2hYLXVlUUFlMnRoVVFaSVdHM3dQYXJTTUZnR3pLVnRZS09kaTVmSTZnMlZ6cGRvOWhlQkVBTUNvb1RVYjQyY2pXcDdJejd5WXVCME5FcXlWMjdoUDNxTkZDc3p6REU0V0tENHpkZWw1eEtZYllHYnVMOG5EeXlzRlIzX0VuSHZsNXRKYmVkMkRIVEJaMnZXbld1RUFfb1lyam82NFpjMEFWVzJpZnhpYU1B",
-      "published_ts": 1783234800,
-      "id": "b93e657fd2c03910d78de5db"
-    },
-    {
-      "bundle": "Wayne County TOD",
-      "query": "Wayne County economic development",
-      "title": "Wayne County Summer Marketplace and Business Expo set for July 24 in Wooster - Your Ohio News",
-      "source": "Your Ohio News",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQdnByTThZblhfMHZESWpMZC1TMXZMeUZ1d0oyZ2gxZzloU2JJcmlUTVM3YUFHWU5RMDE0WUdQOHd0eGZ3eHhVQ08wNzhjdVl6M1FNQU5TbENrUUxqR2UzMXBxUDUwd3ZoLTFMcTdWWXhfazVtbHh0MDctUXN6dXFwd0ZnR1RFLVBXT1B5cW4zbw?oc=5",
-      "canonical_url": "",
-      "guid": "CBMijwFBVV95cUxQdnByTThZblhfMHZESWpMZC1TMXZMeUZ1d0oyZ2gxZzloU2JJcmlUTVM3YUFHWU5RMDE0WUdQOHd0eGZ3eHhVQ08wNzhjdVl6M1FNQU5TbENrUUxqR2UzMXBxUDUwd3ZoLTFMcTdWWXhfazVtbHh0MDctUXN6dXFwd0ZnR1RFLVBXT1B5cW4zbw",
-      "published_ts": 1783182600,
-      "id": "311e5dadd9e5c4d292a2954a"
-    },
-    {
-      "bundle": "Indiana TOD",
-      "query": "Indianapolis workforce",
-      "title": "Indiana joins federal Workforce Pell Grant program with Ivy Tech, Vincennes - dailyjournal.net",
-      "source": "dailyjournal.net",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNNVphWFhzUGY5NmNNa3B1UWdITEhieV9fNGw5SGRROTJhSjA2STZ0cWtDUklGZ2RpUzhYWjRiR2xUb2l0aGtMRnFLTXFYY2VhYlNmWmd4eEdZUnl2SzRvc1Qxdlc5cGNzNTh3V0hMTEVVU3ZzQWVpMXNGaDlaRGxacDMxd2EtLTlENWJWb3Vod2lxY2xGOUZFRUszTkpKdHRqZVBocXdmLWJnSEV4RG9VdA?oc=5",
-      "canonical_url": "",
-      "guid": "CBMisAFBVV95cUxNNVphWFhzUGY5NmNNa3B1UWdITEhieV9fNGw5SGRROTJhSjA2STZ0cWtDUklGZ2RpUzhYWjRiR2xUb2l0aGtMRnFLTXFYY2VhYlNmWmd4eEdZUnl2SzRvc1Qxdlc5cGNzNTh3V0hMTEVVU3ZzQWVpMXNGaDlaRGxacDMxd2EtLTlENWJWb3Vod2lxY2xGOUZFRUszTkpKdHRqZVBocXdmLWJnSEV4RG9VdA",
-      "published_ts": 1783179670,
-      "id": "dc3790bf27dcb103751fb7a7"
     }
   ]
 }
