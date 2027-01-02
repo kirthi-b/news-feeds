@@ -1,10 +1,10 @@
 {
   "meta": {
-    "generated_at": "2027-01-01T09:13:45.970073+00:00",
+    "generated_at": "2027-01-02T09:10:25.770725+00:00",
     "retention_days": 180,
     "bundles_count": 3,
     "queries_count": 22,
-    "items_count": 2838,
+    "items_count": 2827,
     "bundles_file": "config/bundles.md",
     "bundle_specs": {
       "Indiana TOD": [
@@ -127,6 +127,39 @@
     }
   },
   "items": [
+    {
+      "bundle": "Indiana TOD",
+      "query": "IndyGo",
+      "title": "IndyGo helps spread awareness of youth alternatives to violence and crime - WISH-TV",
+      "source": "WISH-TV",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPOXRtMngzNHVFcHNncUUxTk1uV3dmUTBPYzB6a0N0OXdRRUlkcjBkQndLVkJfT290TmN6VnlGcHZYOFpIeDJEN25rVlRpT1lwQjZLMlhmWmlmOTAwMW5MbVdCVzdMREUyU1ZReU5KMVo4MXBqbllYSE52eTNoRzktaURYQ25PRmxwUVpHWkNWNTNuVVV2TFBrTFVXOGxJcnpJU0Jva1VSVQ?oc=5",
+      "canonical_url": "",
+      "guid": "CBMipwFBVV95cUxPOXRtMngzNHVFcHNncUUxTk1uV3dmUTBPYzB6a0N0OXdRRUlkcjBkQndLVkJfT290TmN6VnlGcHZYOFpIeDJEN25rVlRpT1lwQjZLMlhmWmlmOTAwMW5MbVdCVzdMREUyU1ZReU5KMVo4MXBqbllYSE52eTNoRzktaURYQ25PRmxwUVpHWkNWNTNuVVV2TFBrTFVXOGxJcnpJU0Jva1VSVQ",
+      "published_ts": 1798851360,
+      "id": "a20a44dd3fe12b572e75faae"
+    },
+    {
+      "bundle": "Wayne County TOD",
+      "query": "Detroit housing",
+      "title": "Jonathan Rose Companies Preserves Affordable Housing Through Major Rehabilitation and Long-Term Financing in Detroit - Yield PRO",
+      "source": "Yield PRO",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1wZlBRZjZEdGN6YjMtQUN6SndKZ2ZiMldRUXB2N085X0c1RzFJNUxlcTMwSjNsNE9Lc1pIa09FanlYYThCdVBsbl9ZMW81bUZ1enBreWREaHp0QQ?oc=5",
+      "canonical_url": "",
+      "guid": "CBMiWkFVX3lxTE1wZlBRZjZEdGN6YjMtQUN6SndKZ2ZiMldRUXB2N085X0c1RzFJNUxlcTMwSjNsNE9Lc1pIa09FanlYYThCdVBsbl9ZMW81bUZ1enBreWREaHp0QQ",
+      "published_ts": 1798817521,
+      "id": "960c4285e83092c7798c686e"
+    },
+    {
+      "bundle": "Wayne County TOD",
+      "query": "Detroit housing",
+      "title": "5075 Chalmers St Unit B1, Detroit, MI 48213 - Realtor.com",
+      "source": "Realtor.com",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPMFhnQTRIcnZwVzZoVmtma0lIYXBYNlVOeXJKN1lyTTFNUkxSRjN0V1dNUE4tQjdkUElxMDJqY2Y3b2thZmxqaGhRd21rRk9neGlpdWZ2ck1peE5tUU1ZR3VYUzE1dzZkTkd4Y2FMUy1ldU9ZdG5HYVkyNTFvOFRCYzAxanByRWZVOE5CcjRES29PVWs?oc=5",
+      "canonical_url": "",
+      "guid": "CBMikwFBVV95cUxPMFhnQTRIcnZwVzZoVmtma0lIYXBYNlVOeXJKN1lyTTFNUkxSRjN0V1dNUE4tQjdkUElxMDJqY2Y3b2thZmxqaGhRd21rRk9neGlpdWZ2ck1peE5tUU1ZR3VYUzE1dzZkTkd4Y2FMUy1ldU9ZdG5HYVkyNTFvOFRCYzAxanByRWZVOE5CcjRES29PVWs",
+      "published_ts": 1798800797,
+      "id": "ee3aa7f0b6bea4bab72377fa"
+    },
     {
       "bundle": "Indiana TOD",
       "query": "IndyGo",
@@ -434,6 +467,28 @@
       "guid": "CBMi2wFBVV95cUxQbG1CYmZyRXY4dk1fYjJBR1pxWHJEcEhpZTUyczZBWVFQZXRDTTliRTY1ZlRJQzJkR080eVB6cVhtZVJLRG9pdmZzU3lWNU95anUzMnhxVDEwVlhXdFVjRF90aTE1VE9telducTlFbzA3OFZqbzA1elJFUVpDaWxCczZNWXp3MDc1YUZpbG83UUplQ2VzeTk5WjZocXVlbXVfV0E2WWxwWVBrOTV6bnN5MlpIeTN4czFSWC05ZEFwX2tGdG9HcUYyOE1GMGI1R1Q4RFVlMDhFWElTZXM",
       "published_ts": 1798525023,
       "id": "61487d606a445e704ef1f352"
+    },
+    {
+      "bundle": "Wayne County TOD",
+      "query": "Detroit housing",
+      "title": "10 Metro Detroit projects, programs that federal pandemic aid helped fund - The Detroit News",
+      "source": "The Detroit News",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQYkc0clE2Yi1xWk9TQUlWeUJoemRMb0Q1cG1oWS0xbk5lbW1Kb0hnaThXZHl0S3lrSm5uTUFETW5WcUFMMm81d181XzI5a1c0dktVYkFmd19COWs2bl9STzVIMWp5TTlTWkkzdFhYVjdqSnI4c09HRjNKSVhpdy0yVjN3NVNYbVNxYUg1RWE4enplV0dSRTdCbmVGS3Q1RTB2VWE2enF3WTdhWTI0WWFrYkpEalJkWTlENmhlZXZyRjJHa1lIVVhSdG9uam4?oc=5",
+      "canonical_url": "",
+      "guid": "CBMizAFBVV95cUxQYkc0clE2Yi1xWk9TQUlWeUJoemRMb0Q1cG1oWS0xbk5lbW1Kb0hnaThXZHl0S3lrSm5uTUFETW5WcUFMMm81d181XzI5a1c0dktVYkFmd19COWs2bl9STzVIMWp5TTlTWkkzdFhYVjdqSnI4c09HRjNKSVhpdy0yVjN3NVNYbVNxYUg1RWE4enplV0dSRTdCbmVGS3Q1RTB2VWE2enF3WTdhWTI0WWFrYkpEalJkWTlENmhlZXZyRjJHa1lIVVhSdG9uam4",
+      "published_ts": 1798521660,
+      "id": "f536b98b9e62458da61af70c"
+    },
+    {
+      "bundle": "Indiana TOD",
+      "query": "Indianapolis economic development",
+      "title": "Pipe fabrication company plans $5.3M investment, 80 jobs - Indianapolis Business Journal",
+      "source": "Indianapolis Business Journal",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQZTBJTXRHWmh2aVhjM0tIQlVHYTFIUTBuVnFZcjlnNWN2WG9oWFZDYkVNLUJVcTNFUGFxM2hnc1JXMXAwNjExd1YzNE5ZT0FIaWgyRmdvdU9CcFIycjJqcXBOYXRHTkJRU0hRNEJBcmJFbjd2X1BEOWQ0aXRQWGNUZm9zSkZ2SFFKWVZj?oc=5",
+      "canonical_url": "",
+      "guid": "CBMiiwFBVV95cUxQZTBJTXRHWmh2aVhjM0tIQlVHYTFIUTBuVnFZcjlnNWN2WG9oWFZDYkVNLUJVcTNFUGFxM2hnc1JXMXAwNjExd1YzNE5ZT0FIaWgyRmdvdU9CcFIycjJqcXBOYXRHTkJRU0hRNEJBcmJFbjd2X1BEOWQ0aXRQWGNUZm9zSkZ2SFFKWVZj",
+      "published_ts": 1798519687,
+      "id": "300a52e87e3320ec5f28a2a2"
     },
     {
       "bundle": "Indiana TOD",
@@ -1292,6 +1347,17 @@
       "guid": "CBMikgFBVV95cUxPZVM2MVZaVzRmd1MyelEyWGVJTkV3WklTUkwtLXQ2NFpHLWtYSlhTRWhLNVFXaVJLdWRqM0YwbUM0TkxMeXV4VHhYb1QzaFRsZ0U4M1ozM0lFTFlVUkRRdTVmOEpTOGhhN1VfMU9Kd2lnRkZIcWMzeUwwOWQySThjbGZUVF8tRTY0ZUhFVFBaR2xvZw",
       "published_ts": 1797849900,
       "id": "85f4ecfc426f16b7d56280e8"
+    },
+    {
+      "bundle": "Wayne County TOD",
+      "query": "Wayne County economic development",
+      "title": "Business, industrial investments around Richmond - Fox 59",
+      "source": "Fox 59",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQdDI5cVhjRkVHdXNxSmZqcnpqdkR2OHdnQVRBSGd0TXZqV0g3TEJmTEQ3WlR3VERYR0s4aTBmMEJzS2xuTVJlemZxZ05GazU2bFpfQzBnSkw2YVpxZVVVOFFDOFVQckpKZ3p5ODVuMVBXTnB4dWRIcFZBSTVJa0FzRUxSLUlsLUl6TlFmZmY3Slg3ZHl00gGLAUFVX3lxTE11MUR5Q2dVeUpIa2RXcmlkRXJGUnQtRmNWajFTcG9vS241TG1GSkF2dnNkdElBY0EtTE5oR0p3b1FOSzFzSHpjX05GeFdvMVI4MEo2SGJxY3NYTHlpRTRtVWVVeWkybm9PUVh4VjlqeXhsYkhWMXBDMVhMSEVlUTh2SHRZVmx6OXE2cHc?oc=5",
+      "canonical_url": "",
+      "guid": "CBMilAFBVV95cUxQdDI5cVhjRkVHdXNxSmZqcnpqdkR2OHdnQVRBSGd0TXZqV0g3TEJmTEQ3WlR3VERYR0s4aTBmMEJzS2xuTVJlemZxZ05GazU2bFpfQzBnSkw2YVpxZVVVOFFDOFVQckpKZ3p5ODVuMVBXTnB4dWRIcFZBSTVJa0FzRUxSLUlsLUl6TlFmZmY3Slg3ZHl00gGLAUFVX3lxTE11MUR5Q2dVeUpIa2RXcmlkRXJGUnQtRmNWajFTcG9vS241TG1GSkF2dnNkdElBY0EtTE5oR0p3b1FOSzFzSHpjX05GeFdvMVI4MEo2SGJxY3NYTHlpRTRtVWVVeWkybm9PUVh4VjlqeXhsYkhWMXBDMVhMSEVlUTh2SHRZVmx6OXE2cHc",
+      "published_ts": 1797840000,
+      "id": "f76980f3aca3a03b3165df14"
     },
     {
       "bundle": "Indiana TOD",
@@ -2801,6 +2867,17 @@
       "id": "25ec1230e84e4b591fda6c2c"
     },
     {
+      "bundle": "Indiana TOD",
+      "query": "Indianapolis workforce",
+      "title": "New IU program aims to bolster rural nursing workforce - Inside INdiana Business",
+      "source": "Inside INdiana Business",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOZk9LMlVmM0JGY1pyNmllMHc2YWtWZUZIWFY5MTg2Qk51TkNUR2FmZ0ZiSlp6VDVfRE5ZWGpNazlRazFyQXZvNGFVNEVYM0hGaDhLbW9kZWxUaExyZTJvTzR5bFlZd2NuMW5xaXp6cEJsclJ5ZVV0S2M2Q1BidXBXSUxJRF9QTlpjMVhiRnpvLTIxdzNBLWYzRHNoQV9PWGtPRGc4?oc=5",
+      "canonical_url": "",
+      "guid": "CBMiowFBVV95cUxOZk9LMlVmM0JGY1pyNmllMHc2YWtWZUZIWFY5MTg2Qk51TkNUR2FmZ0ZiSlp6VDVfRE5ZWGpNazlRazFyQXZvNGFVNEVYM0hGaDhLbW9kZWxUaExyZTJvTzR5bFlZd2NuMW5xaXp6cEJsclJ5ZVV0S2M2Q1BidXBXSUxJRF9QTlpjMVhiRnpvLTIxdzNBLWYzRHNoQV9PWGtPRGc4",
+      "published_ts": 1796889600,
+      "id": "e660ffd6847032572d3384b1"
+    },
+    {
       "bundle": "Wayne County TOD",
       "query": "Detroit housing",
       "title": "Detroit senior apartment residents stuck in lobby for hours after elevators stop working - ClickOnDetroit | WDIV Local 4",
@@ -3626,6 +3703,17 @@
       "id": "aad6f46f08aadea766221c41"
     },
     {
+      "bundle": "Wayne County TOD",
+      "query": "Wayne County workforce",
+      "title": "Wayne County Bank Number of Employees 2026 | Employee Count & Headcount Data - Revelio Labs",
+      "source": "Revelio Labs",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBxODVFMDc2Vm9xVkhMaXlIZjdpYzVzb3lrUm9xaFdWdFF5SUNtT2p2dVBpX3QtOTZoNElaNTc2Sm5kTFVkbXd1dE0tVldZRTBNRGdFZXBHekNrVF9LZUdCVUV3Rm5rN1FEUTJJMTI5UGRQdjA?oc=5",
+      "canonical_url": "",
+      "guid": "CBMic0FVX3lxTFBxODVFMDc2Vm9xVkhMaXlIZjdpYzVzb3lrUm9xaFdWdFF5SUNtT2p2dVBpX3QtOTZoNElaNTc2Sm5kTFVkbXd1dE0tVldZRTBNRGdFZXBHekNrVF9LZUdCVUV3Rm5rN1FEUTJJMTI5UGRQdjA",
+      "published_ts": 1796284800,
+      "id": "20e0e3c81f8913027e9bfbcd"
+    },
+    {
       "bundle": "Detroit Mayor",
       "query": "Detroit Government",
       "title": "Hasina says her return could be delayed as Bangladesh's government insists on extradition - ClickOnDetroit | WDIV Local 4",
@@ -3822,6 +3910,17 @@
       "guid": "CBMiiAFBVV95cUxOYy15d2x0eDBCaUVSTWtNbDZGMFRPZndOaldfNWZCbnR1X1FNUGxMWGUxVktieHJLRUdSeU5uT2htOFZPa3hDNmpicHlXMXBIaXlZMFF3bUJWbmJFYy12NVVhZ3hoenpOemFtM0ZyMGM1MzJjUXZjNjY1UUxzY09VRldKak9Ua1pj",
       "published_ts": 1796198400,
       "id": "29282354ba77d26f83a5bcb8"
+    },
+    {
+      "bundle": "Detroit Mayor",
+      "query": "Detroit Government",
+      "title": "MLB enters lockout. What they're fighting over. What it means for Tigers - Lansing State Journal",
+      "source": "Lansing State Journal",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNMWNER3YzLTJmeUF5eFJERUhJSmZ1VHF1d0x2R1pHY2JxX3JUSHFhY183N0oyQjRjbTJEN0U0OVJlc2lzRmpPVjRVLXJwNnROUGNYX3BJNDVyazk0RFJabEJLQUVVVWZJWmx0d3FQWks5eDZHNHdhRzhvLVd1bE9OcC0yOF9JRVBYOVVwOUd1aVJFMDRySFhtRS14elZwN0dSaFhzejBTN2p1cmE3MEpkVlBZNjR6THZra0xNVlp6SmM?oc=5",
+      "canonical_url": "",
+      "guid": "CBMiwAFBVV95cUxNMWNER3YzLTJmeUF5eFJERUhJSmZ1VHF1d0x2R1pHY2JxX3JUSHFhY183N0oyQjRjbTJEN0U0OVJlc2lzRmpPVjRVLXJwNnROUGNYX3BJNDVyazk0RFJabEJLQUVVVWZJWmx0d3FQWks5eDZHNHdhRzhvLVd1bE9OcC0yOF9JRVBYOVVwOUd1aVJFMDRySFhtRS14elZwN0dSaFhzejBTN2p1cmE3MEpkVlBZNjR6THZra0xNVlp6SmM",
+      "published_ts": 1796198400,
+      "id": "44d181f9c20693c108c07df1"
     },
     {
       "bundle": "Indiana TOD",
@@ -24878,6 +24977,17 @@
       "id": "df85f302d3bf347eaaf425ca"
     },
     {
+      "bundle": "Wayne County TOD",
+      "query": "Wayne County economic development",
+      "title": "Help wanted: Economic Development Region – Communications & Marketing Manager - Neuse News",
+      "source": "Neuse News",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPTTZEYWNpcU8wNXVqRUNpcDJhV1l2dDExQ2w1dlI3TnFBTnJRdUxTS0h4RF9HZzU3dXhnS25LUkEyQVNJM0VuTWk1bm01Rml6WkxkbGtYS0laejVvVE1pRnZFZ0dReVdjejYxNU4wTnk3bTdhTkgzcnJVNG9RRHhBVTFDemNOVHhuWEFLMWsxa0VWQzliREtWUjN6MklRdlpzWjdiNlNIX254Y095N0R3TmduQ0lmel9D?oc=5",
+      "canonical_url": "",
+      "guid": "CBMiuAFBVV95cUxPTTZEYWNpcU8wNXVqRUNpcDJhV1l2dDExQ2w1dlI3TnFBTnJRdUxTS0h4RF9HZzU3dXhnS25LUkEyQVNJM0VuTWk1bm01Rml6WkxkbGtYS0laejVvVE1pRnZFZ0dReVdjejYxNU4wTnk3bTdhTkgzcnJVNG9RRHhBVTFDemNOVHhuWEFLMWsxa0VWQzliREtWUjN6MklRdlpzWjdiNlNIX254Y095N0R3TmduQ0lmel9D",
+      "published_ts": 1786258800,
+      "id": "b2d26ee0a526829f8bd6ff80"
+    },
+    {
       "bundle": "Indiana TOD",
       "query": "IndyGo",
       "title": "IndyGo offering Purple Line 'Park & Ride' from Lawrence to Indiana State Fair - WTHR",
@@ -31113,237 +31223,6 @@
       "guid": "CBMiugFBVV95cUxPM0hZWks1N09zaUdnQnJNOXo1UW1yZ0VULUt2amlmSEFqMFJxVEM0ank2TEVwMTNpLVBLNEFUdHNjZGdrTnhNS25rcHYzT2txVjJnUktTRjY5RmgzUTNEWGpfZFVnakZsb3Roc2pmUU9BdEFDQS0wSHd6QlNRbk9EZVpPX2tWcVFhS3pDdEpVcnAySEdwdkhhcGpmeXBMLWRydzNfdkRod21YYW9ROHhzQkVuTzZjOWJtdkE",
       "published_ts": 1783349847,
       "id": "6fb53584018284b67b3c46bd"
-    },
-    {
-      "bundle": "Detroit Mayor",
-      "query": "Detroit Government",
-      "title": "Go Woo-suk Traded to Twins, Secures MLB Opportunity - 조선일보",
-      "source": "조선일보",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOMDBzZnVBdnNoWlhzX2FkZE5ZTV9LbTFkQXhQbDNoRUpyaXpCQUR3NzJlc3NpSHVsUDFHdnJycnZPN2cwVl9rdVBUT2RrNEZISmtaRy0yT2tZZjVlYktKaFNTOXFJbU9VVlNEc1daa3hEcjR6U3pDWWlxR2RvcmRfWmo2b2lxZw?oc=5",
-      "canonical_url": "",
-      "guid": "CBMihgFBVV95cUxOMDBzZnVBdnNoWlhzX2FkZE5ZTV9LbTFkQXhQbDNoRUpyaXpCQUR3NzJlc3NpSHVsUDFHdnJycnZPN2cwVl9rdVBUT2RrNEZISmtaRy0yT2tZZjVlYktKaFNTOXFJbU9VVlNEc1daa3hEcjR6U3pDWWlxR2RvcmRfWmo2b2lxZw",
-      "published_ts": 1783325982,
-      "id": "e59bad083037606d6fca7c60"
-    },
-    {
-      "bundle": "Indiana TOD",
-      "query": "Indianapolis workforce",
-      "title": "Indiana childcare workers warn proposed FSSA rule changes could weaken workforce - Indiana Public Media",
-      "source": "Indiana Public Media",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOYVlLcVhxV0tPcGFvd2ZtQzQ4YzdMRVV2TWRZQVFXS003R0RHOEFnMHczdlplMGdwN1dlcHF6V2o5NmhuRnVja2pqSXZET1VRRjR4RW9ETHc5blVwMHlzdFRoMlAxd2tUSTdjWnU1Z2YyT1FDWTRvMW5VUVFocGVkQnlISWtxeUJVLVk5VEdOUTdReUpqZTZYQ1Z1QjlnM0dBbXVHMGx0QVdieGhfOXZBdEFGSTBRbkk?oc=5",
-      "canonical_url": "",
-      "guid": "CBMitwFBVV95cUxOYVlLcVhxV0tPcGFvd2ZtQzQ4YzdMRVV2TWRZQVFXS003R0RHOEFnMHczdlplMGdwN1dlcHF6V2o5NmhuRnVja2pqSXZET1VRRjR4RW9ETHc5blVwMHlzdFRoMlAxd2tUSTdjWnU1Z2YyT1FDWTRvMW5VUVFocGVkQnlISWtxeUJVLVk5VEdOUTdReUpqZTZYQ1Z1QjlnM0dBbXVHMGx0QVdieGhfOXZBdEFGSTBRbkk",
-      "published_ts": 1783321200,
-      "id": "1ed532015894ee144602987c"
-    },
-    {
-      "bundle": "Wayne County TOD",
-      "query": "Wayne County economic development",
-      "title": "Wayne County Calendar Events - Healing Strong - Your Ohio News",
-      "source": "Your Ohio News",
-      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOUk1NYllvaUx6Zm9vU0IzU0Q1d3JLTEpLZWJWOUZTcWhULTdDWkplSlZCWFdoMk9JNk5Eb1EtZWlFUmFwLWlsbF9LX08zbHpSU1I0ckRzUWdvNjB6eVFvUTNRS1JvNFQwamkyVVM1UHdDWFNhanJUZWp5cEJYUFdDM0VVOTZZZTJoU1RzQTFycE5EbHZrWmxGRXRma2g0dFhrLU82ektvNU9CWjJBdmtWOWdCcjNGQXBFTmdXSkZLS09SXzQ1SkFnZVVSb1JLNU5wSks2RXpIblMxR1pFSnpmZHJCNzZkOURMZFE?oc=5",
-      "canonical_url": "",
-      "guid": "CBMi6gFBVV95cUxOUk1NYllvaUx6Zm9vU0IzU0Q1d3JLTEpLZWJWOUZTcWhULTdDWkplSlZCWFdoMk9JNk5Eb1EtZWlFUmFwLWlsbF9LX08zbHpSU1I0ckRzUWdvNjB6eVFvUTNRS1JvNFQwamkyVVM1UHdDWFNhanJUZWp5cEJYUFdDM0VVOTZZZTJoU1RzQTFycE5EbHZrWmxGRXRma2g0dFhrLU82ektvNU9CWjJBdmtWOWdCcjNGQXBFTmdXSkZLS09SXzQ1SkFnZVVSb1JLNU5wSks2RXpIblMxR1pFSnpmZHJCNzZkOURMZFE",
-      "published_ts": 1783321200,
-      "id": "9d817e43e1e67da756cda7ac"
-    },
-    {
-      "bundle": "Wayne County TOD",
-      "query": "Wayne County economic development",
-      "title": "Wayne County Calendar Events - Learn To Solve Family Problems - Your Ohio News",
-      "source": "Your Ohio News",
-      "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNMVZ5ajBjYXRDVVg4WFlVNlpJWmdZSzJvdUp6RkFiSUI1S0kyai1KMlVTTF9XT0JfUkVLcFRfOHhEMzdZbkpQeVA3cGJBNktTSTdSWnk3T3FpWkw1Q19aLUNkZGY2ZG1SakFBRGVuZ1hoN3QweFp4OFZmSW1YWDM1X3hUUnhlN0NPeGpaNXVqMEVKd1hHU0p4dmVsU3kzajNqWjRNTDNKZ2l2WXN1alBWSVdPOXRLSWs1bk54TGxQQU1WU2htYVBxR2ZxeTNhdHk2eC1WUVZ2a3ZENWNCbjlDNjZuRy1fMUtpZlh4OE03S1lpQnRNX0V0UGFOQU5BdHM?oc=5",
-      "canonical_url": "",
-      "guid": "CBMi_wFBVV95cUxNMVZ5ajBjYXRDVVg4WFlVNlpJWmdZSzJvdUp6RkFiSUI1S0kyai1KMlVTTF9XT0JfUkVLcFRfOHhEMzdZbkpQeVA3cGJBNktTSTdSWnk3T3FpWkw1Q19aLUNkZGY2ZG1SakFBRGVuZ1hoN3QweFp4OFZmSW1YWDM1X3hUUnhlN0NPeGpaNXVqMEVKd1hHU0p4dmVsU3kzajNqWjRNTDNKZ2l2WXN1alBWSVdPOXRLSWs1bk54TGxQQU1WU2htYVBxR2ZxeTNhdHk2eC1WUVZ2a3ZENWNCbjlDNjZuRy1fMUtpZlh4OE03S1lpQnRNX0V0UGFOQU5BdHM",
-      "published_ts": 1783321200,
-      "id": "d75ea96dff6c5e07b3261634"
-    },
-    {
-      "bundle": "Wayne County TOD",
-      "query": "Wayne County economic development",
-      "title": "Wayne County Calendar Events - Church of the Saviour rummage sale - Your Ohio News",
-      "source": "Your Ohio News",
-      "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxORDJPdGJSMGlIZ2xCR0hYX21fc180RzdmT0ZEcTB3eVNnVDB6dGhCR3RSdkpiZThUVHZucjcxb293WlpfZjA2RjZ6bno5dHh0emdzREJCOFVtQ2dLM0VTRlo0MVpiVlczdHBpYXhkc3pmeEVfYUNud1dxell4TE1GTmxid1h5cFNzZFkwQW1SUEtGWVVvQjNoZ3NlYS05R3ZHdzdrT0lOYzNkdlRhS1YzRjFzdTd6b1hHcDVuSURJb0xQblJHNnlIZFVHZmFkcWtZOFFySXZIRzZTOVdzbGRQNDFTd0RoRzcxTUJlWXROYTFWczZ4c09vTExRRTQ1Y3lLd0dlTQ?oc=5",
-      "canonical_url": "",
-      "guid": "CBMihAJBVV95cUxORDJPdGJSMGlIZ2xCR0hYX21fc180RzdmT0ZEcTB3eVNnVDB6dGhCR3RSdkpiZThUVHZucjcxb293WlpfZjA2RjZ6bno5dHh0emdzREJCOFVtQ2dLM0VTRlo0MVpiVlczdHBpYXhkc3pmeEVfYUNud1dxell4TE1GTmxid1h5cFNzZFkwQW1SUEtGWVVvQjNoZ3NlYS05R3ZHdzdrT0lOYzNkdlRhS1YzRjFzdTd6b1hHcDVuSURJb0xQblJHNnlIZFVHZmFkcWtZOFFySXZIRzZTOVdzbGRQNDFTd0RoRzcxTUJlWXROYTFWczZ4c09vTExRRTQ1Y3lLd0dlTQ",
-      "published_ts": 1783321200,
-      "id": "19d1188b8ed1c6f595840f11"
-    },
-    {
-      "bundle": "Wayne County TOD",
-      "query": "Wayne County economic development",
-      "title": "Poultry Plant Expansion to Add 76 Jobs in Ohio, Aided by Tax Credit - Meatingplace",
-      "source": "Meatingplace",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNQmtkRFdvZmtUb3JvcnJlWkVHN1hGUVE2dW9kVFAzbzNuUWpSME1QajJEYS1Yc3FyamlFV3B4eHNqYVRZNVZMQU1mQ3JfTm9PZGFKZkZjRmRELUpOZ3JZOGZRRHRsbVB5TnJ2T2JpTk16OVZKXzlLcmJObDhKamJCWldsS0dmeVQ5bVIzOU5HeVpwSFVIX2dj?oc=5",
-      "canonical_url": "",
-      "guid": "CBMilwFBVV95cUxNQmtkRFdvZmtUb3JvcnJlWkVHN1hGUVE2dW9kVFAzbzNuUWpSME1QajJEYS1Yc3FyamlFV3B4eHNqYVRZNVZMQU1mQ3JfTm9PZGFKZkZjRmRELUpOZ3JZOGZRRHRsbVB5TnJ2T2JpTk16OVZKXzlLcmJObDhKamJCWldsS0dmeVQ5bVIzOU5HeVpwSFVIX2dj",
-      "published_ts": 1783321200,
-      "id": "28db05dcb99230ac33bcb3e7"
-    },
-    {
-      "bundle": "Wayne County TOD",
-      "query": "Detroit economic development",
-      "title": "Michigan’s costly bet on corporate subsidies hasn’t paid off | Opinion - The Detroit News",
-      "source": "The Detroit News",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPQ2V3STByYVJPejlPaEpoRWtPcElnOF84eTlMSWl1bTNvdjh1MjdWV3dhTFF0T3FfQnpodENJOHlvNDNEMWdjLUJtbDZ4TlZ2d0J3NEZsb1JNd3MwSkxfWDROQVpmR3V1WGNNTFZFTUpINFdoU0QwLUFqcWpxZ3d5VXJBRHZVbG1WLXdsNGpNRGwwVzZpVnRIemZ5WGFCM1ZPRm1La1RZbmo3dFBYOUJZMQ?oc=5",
-      "canonical_url": "",
-      "guid": "CBMisAFBVV95cUxPQ2V3STByYVJPejlPaEpoRWtPcElnOF84eTlMSWl1bTNvdjh1MjdWV3dhTFF0T3FfQnpodENJOHlvNDNEMWdjLUJtbDZ4TlZ2d0J3NEZsb1JNd3MwSkxfWDROQVpmR3V1WGNNTFZFTUpINFdoU0QwLUFqcWpxZ3d5VXJBRHZVbG1WLXdsNGpNRGwwVzZpVnRIemZ5WGFCM1ZPRm1La1RZbmo3dFBYOUJZMQ",
-      "published_ts": 1783321200,
-      "id": "17defe87e635ce864b2e8932"
-    },
-    {
-      "bundle": "Detroit Mayor",
-      "query": "Detroit Governance",
-      "title": "Detroit Tigers trade minor league pitcher Matt Seelinger to Mets - AOL.com",
-      "source": "AOL.com",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQU050RkZELXdPWWZING9PZzhQV3FzMTdFVlNzU3NmY3RUUDZjVU13ZmRVY1dmMS1IT2pzc09XYy1jd0FtZVdVWlJWbzlndXgzTGM2NmJUU2kta3dzUEhOZG8zQkRkcm9lR2x6OFZocERkenVLNURPMzNZWktDQTQtTVdGYw?oc=5",
-      "canonical_url": "",
-      "guid": "CBMigwFBVV95cUxQU050RkZELXdPWWZING9PZzhQV3FzMTdFVlNzU3NmY3RUUDZjVU13ZmRVY1dmMS1IT2pzc09XYy1jd0FtZVdVWlJWbzlndXgzTGM2NmJUU2kta3dzUEhOZG8zQkRkcm9lR2x6OFZocERkenVLNURPMzNZWktDQTQtTVdGYw",
-      "published_ts": 1783321200,
-      "id": "fa2eca8dd808ba48520bb6db"
-    },
-    {
-      "bundle": "Wayne County TOD",
-      "query": "Wayne County workforce",
-      "title": "Wayne County children die from carbon monoxide poisoning after generator used during power outage - ClickOnDetroit",
-      "source": "ClickOnDetroit",
-      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQd0c5ZUlTMjRNeExhcFBwVnFJMWFteTRmdGVmbHc0eS1ySW1UZVZvcFpjMEx2cHNnXzZiaWRQNVRhZTFOZE5EbGpEM09YY2Q5c3ZEaWRFNWNEdEFGN2NJc3hZMWgtQUpfb3RWaFFrVjAzTlhERC1YeHRRYmV1cFJEcXlEbFg5UUJYMUVra2Y3OTJjOXdtSUQ4WFhEUTJZbThxN0xBUGZHVDBZWmx5NG9JVFdFOWhBWEJFVmZ0a3U5M3Z0QkRYbWhtX0NBSmJqSlJSZm41eHUwZHB1eVE3cTJjdk9LS0Fidw?oc=5",
-      "canonical_url": "",
-      "guid": "CBMi5gFBVV95cUxQd0c5ZUlTMjRNeExhcFBwVnFJMWFteTRmdGVmbHc0eS1ySW1UZVZvcFpjMEx2cHNnXzZiaWRQNVRhZTFOZE5EbGpEM09YY2Q5c3ZEaWRFNWNEdEFGN2NJc3hZMWgtQUpfb3RWaFFrVjAzTlhERC1YeHRRYmV1cFJEcXlEbFg5UUJYMUVra2Y3OTJjOXdtSUQ4WFhEUTJZbThxN0xBUGZHVDBZWmx5NG9JVFdFOWhBWEJFVmZ0a3U5M3Z0QkRYbWhtX0NBSmJqSlJSZm41eHUwZHB1eVE3cTJjdk9LS0Fidw",
-      "published_ts": 1783321200,
-      "id": "3fcfc1353e5a7fe56fbb7d1d"
-    },
-    {
-      "bundle": "Indiana TOD",
-      "query": "Amtrak Cardinal",
-      "title": "Amtrak’s 51 Cardinal arrives into Indianapolis station, 7/6/26 - YouTube",
-      "source": "YouTube",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE54UlRDSU50X1diUnVQV2tqM0xBaGViTWRnaHROMDlkLTJ6RU5BZ01vSFF4RW40dWdFYUY0QVFWSWlLWmhVUko4TEtrYUNIcDRYTGVESDh0X09DUFI1?oc=5",
-      "canonical_url": "",
-      "guid": "CBMiXEFVX3lxTE54UlRDSU50X1diUnVQV2tqM0xBaGViTWRnaHROMDlkLTJ6RU5BZ01vSFF4RW40dWdFYUY0QVFWSWlLWmhVUko4TEtrYUNIcDRYTGVESDh0X09DUFI1",
-      "published_ts": 1783321200,
-      "id": "e2ff041f79215986075a4e0a"
-    },
-    {
-      "bundle": "Wayne County TOD",
-      "query": "Wayne County economic development",
-      "title": "Wayne County Calendar - Food & Drink events - Your Ohio News",
-      "source": "Your Ohio News",
-      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQMVJDN0R2Z3RwbGY1R3NDZ0pYTERJVUNmYzBNeFVseS1LYnc2a1lwZ21YLVN2R0d6TVBtaEk1WkJCYUZtcHlXVVFPWExzUUtrYzQwbFZfRzhBdnFnaVlYVUFHRElxOFRGd055NF8ycEljbUVkN29qUXVBMDlTbGE0NUxtcWNpUnZ4V2ViTEV4dHhLZnFhdjJUYnU0Y0k3VWF0VjFuSGhWczdPWDROOVdwci1aMGEtRkVFSmU4Q0RvRDhHcW1LQ0k5YmlvNERudEdReDhoYw?oc=5",
-      "canonical_url": "",
-      "guid": "CBMi1AFBVV95cUxQMVJDN0R2Z3RwbGY1R3NDZ0pYTERJVUNmYzBNeFVseS1LYnc2a1lwZ21YLVN2R0d6TVBtaEk1WkJCYUZtcHlXVVFPWExzUUtrYzQwbFZfRzhBdnFnaVlYVUFHRElxOFRGd055NF8ycEljbUVkN29qUXVBMDlTbGE0NUxtcWNpUnZ4V2ViTEV4dHhLZnFhdjJUYnU0Y0k3VWF0VjFuSGhWczdPWDROOVdwci1aMGEtRkVFSmU4Q0RvRDhHcW1LQ0k5YmlvNERudEdReDhoYw",
-      "published_ts": 1783321200,
-      "id": "6f9df74e5a43ade96294edd0"
-    },
-    {
-      "bundle": "Wayne County TOD",
-      "query": "Wayne County economic development",
-      "title": "Wayne County Calendar Events - Greenleaf Family Center Services for Deaf - Your Ohio News",
-      "source": "Your Ohio News",
-      "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxOc1hwV1RPZnVFLTNGOHpWYTFvY0tLTzlBTk9tazJobkhoVkNnSklDSU14dThEZHFzMUFSOHRXb2tTNW9oUFNQQS02Ynhya1NoYnZrd1dCajRQODAwa1QwWU5NcHpsUmVUV3NGVmgtUlpfLVo1WFRHRE5OdFhIYzNKSWlyaXE4NlhyMktsWWZqOHg3YXpIVWFhRnd4MVhPMGZ2RkpYQlloNG81QlZZQ2M2OGVueWhTLUxzc2hqSlYwckJqYnhHR0hmcHlIQS0yUW1ZMlhUVUpDWlpBRnc2S2o1a1g4bTB5Y1Z2aVRPekFMejhvS3RTT2NUaUxPbUFGQ003YlR2VVU4Z0dPVGNKbUE?oc=5",
-      "canonical_url": "",
-      "guid": "CBMijgJBVV95cUxOc1hwV1RPZnVFLTNGOHpWYTFvY0tLTzlBTk9tazJobkhoVkNnSklDSU14dThEZHFzMUFSOHRXb2tTNW9oUFNQQS02Ynhya1NoYnZrd1dCajRQODAwa1QwWU5NcHpsUmVUV3NGVmgtUlpfLVo1WFRHRE5OdFhIYzNKSWlyaXE4NlhyMktsWWZqOHg3YXpIVWFhRnd4MVhPMGZ2RkpYQlloNG81QlZZQ2M2OGVueWhTLUxzc2hqSlYwckJqYnhHR0hmcHlIQS0yUW1ZMlhUVUpDWlpBRnc2S2o1a1g4bTB5Y1Z2aVRPekFMejhvS3RTT2NUaUxPbUFGQ003YlR2VVU4Z0dPVGNKbUE",
-      "published_ts": 1783321200,
-      "id": "f8a7bc5165b869220b956a7d"
-    },
-    {
-      "bundle": "Wayne County TOD",
-      "query": "Wayne County economic development",
-      "title": "Wayne County Calendar Events - Greenleaf Family Center Services for Deaf - Your Ohio News",
-      "source": "Your Ohio News",
-      "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxPenVLMzFHUjgzZmtRM05PZjBOaHNQb0EtRERKYnBSZ2lPdjFlX3ZtdTZmWW04RGMzTFdwSVpBQUwzeTNlMS1SU1dycE5IYlpEMm1odnBBRFI2bmNOVG9TaTNGM3U0R0FRbnlsYmJTOHBxb3Y2eFIzaHJlTTdsalRya3NRNmdPVHhWVGJNbG0wcXR1V1BtVkJGbE5LMFhsdEN5Nm5Od2dRWnJ5QTh5NFJGeC1EVTFxT1BGeE5YWHBMZDdEck9xeDBVRDlLWHZfcVdPQkRjcjVhUDJEWTlaZUppRDFMRFFWTTNHUkNGYy00Y0JETy0zSWpFNVB6dVBFbUsyOFg0eDljNTRHaWI2cFE?oc=5",
-      "canonical_url": "",
-      "guid": "CBMijgJBVV95cUxPenVLMzFHUjgzZmtRM05PZjBOaHNQb0EtRERKYnBSZ2lPdjFlX3ZtdTZmWW04RGMzTFdwSVpBQUwzeTNlMS1SU1dycE5IYlpEMm1odnBBRFI2bmNOVG9TaTNGM3U0R0FRbnlsYmJTOHBxb3Y2eFIzaHJlTTdsalRya3NRNmdPVHhWVGJNbG0wcXR1V1BtVkJGbE5LMFhsdEN5Nm5Od2dRWnJ5QTh5NFJGeC1EVTFxT1BGeE5YWHBMZDdEck9xeDBVRDlLWHZfcVdPQkRjcjVhUDJEWTlaZUppRDFMRFFWTTNHUkNGYy00Y0JETy0zSWpFNVB6dVBFbUsyOFg0eDljNTRHaWI2cFE",
-      "published_ts": 1783321200,
-      "id": "a822a361210db2219ae72004"
-    },
-    {
-      "bundle": "Wayne County TOD",
-      "query": "Wayne County economic development",
-      "title": "Wayne County Calendar Events - TOPS Wooster - Your Ohio News",
-      "source": "Your Ohio News",
-      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQN3pFZTNkTGVXWXlSTUdMd2VVbnhWOUdWMTNPMGh5ZEZQZV94OEd5cGd0cVRDV0swdmVTWF95V3loVHM1dENIRGstSEs5UG1vaFJXRXZTMi1yS2JzTVM2b3MzVDQ4cW90bG1wNzBpZy03TWFRcGtwRFVtSklxVjZzYS1aYl9hT2RQZENpdmZraXJfUnBxa3ppSUlheUJyaUVsV3hNWVl0VWt5dHlTRXp6eGw4dE9yRFNKQzhoRGRiMHdhMEhEQzItVFo3cjBGc3RXZGxXOWJRa190WjZyWC1ubzltTjJGclE?oc=5",
-      "canonical_url": "",
-      "guid": "CBMi5wFBVV95cUxQN3pFZTNkTGVXWXlSTUdMd2VVbnhWOUdWMTNPMGh5ZEZQZV94OEd5cGd0cVRDV0swdmVTWF95V3loVHM1dENIRGstSEs5UG1vaFJXRXZTMi1yS2JzTVM2b3MzVDQ4cW90bG1wNzBpZy03TWFRcGtwRFVtSklxVjZzYS1aYl9hT2RQZENpdmZraXJfUnBxa3ppSUlheUJyaUVsV3hNWVl0VWt5dHlTRXp6eGw4dE9yRFNKQzhoRGRiMHdhMEhEQzItVFo3cjBGc3RXZGxXOWJRa190WjZyWC1ubzltTjJGclE",
-      "published_ts": 1783321200,
-      "id": "695e98d266f317e7882ef10f"
-    },
-    {
-      "bundle": "Wayne County TOD",
-      "query": "Wayne County transit",
-      "title": "Wayne County can better its transit system | Opinion - The Detroit News",
-      "source": "The Detroit News",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQbDdqVnRidEZzMGhfMzNrakNIWWMyaTNMNFlFNFJJS0YtMF9kei11VEFTZ1U5ako4TG8td1BTekpFcWx1VDZXUk9LLUNZWGZhRXhpNTRYNlYwcE5ZOEF0YmFfYl90d2hWdGRVTFp1dEJ0MXdXb0tZeTlFV19USTkwekQtWkdUQXJlcV8tWmg1azZIUXAtQVhmV0tFZS04VVNIUzVxVmpHVnRDZmI5ajV6YTJEdWUzenkxWGpoUTR2MjRFRUZn?oc=5",
-      "canonical_url": "",
-      "guid": "CBMixAFBVV95cUxQbDdqVnRidEZzMGhfMzNrakNIWWMyaTNMNFlFNFJJS0YtMF9kei11VEFTZ1U5ako4TG8td1BTekpFcWx1VDZXUk9LLUNZWGZhRXhpNTRYNlYwcE5ZOEF0YmFfYl90d2hWdGRVTFp1dEJ0MXdXb0tZeTlFV19USTkwekQtWkdUQXJlcV8tWmg1azZIUXAtQVhmV0tFZS04VVNIUzVxVmpHVnRDZmI5ajV6YTJEdWUzenkxWGpoUTR2MjRFRUZn",
-      "published_ts": 1783308840,
-      "id": "69e2ca1bc25217ae3916838c"
-    },
-    {
-      "bundle": "Detroit Mayor",
-      "query": "Detroit Government",
-      "title": "Breaking: Go Woo-suk Traded to Twins, Becomes 30th Korean MLB Player - 조선일보",
-      "source": "조선일보",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPMTVad3ZJS1Z3NTFoWE01VHZHVlR1V3AwOXBfVU40eURrSG5haVdjNVBjNVZzNnBtemctS1EyMDBEbUYxUE9SakxHQ0ZjS185YTJtZlZtZXVFUjdRckRHZWQzSjRzSXNpaVhxYVlpSm50T0ZjWXJJWkIwQjZEV0RFQzFYWkROUQ?oc=5",
-      "canonical_url": "",
-      "guid": "CBMihgFBVV95cUxPMTVad3ZJS1Z3NTFoWE01VHZHVlR1V3AwOXBfVU40eURrSG5haVdjNVBjNVZzNnBtemctS1EyMDBEbUYxUE9SakxHQ0ZjS185YTJtZlZtZXVFUjdRckRHZWQzSjRzSXNpaVhxYVlpSm50T0ZjWXJJWkIwQjZEV0RFQzFYWkROUQ",
-      "published_ts": 1783290373,
-      "id": "2e881af4d2b59a7b1ae00852"
-    },
-    {
-      "bundle": "Indiana TOD",
-      "query": "Indianapolis economic development",
-      "title": "More Than a Vacation: How Tourism Boosts Indiana’s Economic Growth - WIBC 93.1 FM",
-      "source": "WIBC 93.1 FM",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBWTnZXSHBsZ1Y2ZXg4c0NSdG1zalptWGVrSnk4azBhcGFFSXR3WkUzaDRtUVdZRmdOQUdZZ0RlNWc2QTJwb1NSWDZJVEtKb2JaUHJSWHFqZHNmTVB0U3RReUtUNEV5ekxuOHhaQlFPd25WR191akE?oc=5",
-      "canonical_url": "",
-      "guid": "CBMidkFVX3lxTFBWTnZXSHBsZ1Y2ZXg4c0NSdG1zalptWGVrSnk4azBhcGFFSXR3WkUzaDRtUVdZRmdOQUdZZ0RlNWc2QTJwb1NSWDZJVEtKb2JaUHJSWHFqZHNmTVB0U3RReUtUNEV5ekxuOHhaQlFPd25WR191akE",
-      "published_ts": 1783274258,
-      "id": "1c1143bbeaf518979d877548"
-    },
-    {
-      "bundle": "Indiana TOD",
-      "query": "Indianapolis economic development",
-      "title": "Is there equity in economic development? - nuvo.net",
-      "source": "nuvo.net",
-      "url": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxQcWM2MmJnU0RtRmFUMEJES3F0ODh2RFZsTmIzRHk3VWhMU1dmQ0lrUXA2SHdxWmhnRmJxdEFESkdXMVlfcUZsOFgxeVZPbFFad3puMUV3Q0R0RF9Hb0p4M0x3QTZfY1VrVWVxQldpd1hCM1BoNmRsNnhKaUFMdi1mQTF2ajdQUmdVbVpBQ2xNRVVkTUN1VDRDOV9zaFVNcnc2eFI2TTJ2YmIyVHhkTG9Yb1JlcXBxdGROVHNpMHZoakJGVWo2c1pUTWxpM25lU1BnU0xYQTFSWl9zNXU4a0hDOUdodUtxRHVTaVJweHhwMTJOSEZFdlB5czA0Szl1ZHEweXRwT3FDN1VoTWFXbWZCd2p1VG55TVBzaE9FNzd5aDFxeWFYeDh4bHB30gHOAUFVX3lxTE92TXl5ZGFha0plUDdrV2VvaFJRaW1FSllKMnd5eEtNcHBwN0V2QzE0dHZBc2FhOFJtY0ljT3BVR0pxVS03SkNab3ctNFFRcUZOWnhnSGVLeERRdWV5aHY4bUVFWjBSckdGNlZLU3NEMkhVdE1JM1V3Q1pZdjgza1BOU0QtYWN0U2ZNV0hlUm51dU5iTDhvVVJ0SXhaZlR3MUFvX29mcFRaVmJrdW15a1NBeW5iSGxWTHJPLTNNdUxpQTU1ZmgzMUhDdkRPdTdB?oc=5",
-      "canonical_url": "",
-      "guid": "CBMiqgJBVV95cUxQcWM2MmJnU0RtRmFUMEJES3F0ODh2RFZsTmIzRHk3VWhMU1dmQ0lrUXA2SHdxWmhnRmJxdEFESkdXMVlfcUZsOFgxeVZPbFFad3puMUV3Q0R0RF9Hb0p4M0x3QTZfY1VrVWVxQldpd1hCM1BoNmRsNnhKaUFMdi1mQTF2ajdQUmdVbVpBQ2xNRVVkTUN1VDRDOV9zaFVNcnc2eFI2TTJ2YmIyVHhkTG9Yb1JlcXBxdGROVHNpMHZoakJGVWo2c1pUTWxpM25lU1BnU0xYQTFSWl9zNXU4a0hDOUdodUtxRHVTaVJweHhwMTJOSEZFdlB5czA0Szl1ZHEweXRwT3FDN1VoTWFXbWZCd2p1VG55TVBzaE9FNzd5aDFxeWFYeDh4bHB30gHOAUFVX3lxTE92TXl5ZGFha0plUDdrV2VvaFJRaW1FSllKMnd5eEtNcHBwN0V2QzE0dHZBc2FhOFJtY0ljT3BVR0pxVS03SkNab3ctNFFRcUZOWnhnSGVLeERRdWV5aHY4bUVFWjBSckdGNlZLU3NEMkhVdE1JM1V3Q1pZdjgza1BOU0QtYWN0U2ZNV0hlUm51dU5iTDhvVVJ0SXhaZlR3MUFvX29mcFRaVmJrdW15a1NBeW5iSGxWTHJPLTNNdUxpQTU1ZmgzMUhDdkRPdTdB",
-      "published_ts": 1783270940,
-      "id": "e1b34c6720cec09eb8251827"
-    },
-    {
-      "bundle": "Wayne County TOD",
-      "query": "Wayne County transit",
-      "title": "Here are the tax proposals Wayne County voters will decide Aug. 4 - Yahoo",
-      "source": "Yahoo",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNT2xQMFVheXNkaUlBSkRhdXRRNDlKQldLLTNicG0zR3NOdU5EM296eGV3VWxiak9FV251QnZKYWpYVGtzeGZWNkxWTk01SFZQVm1ac2pDMW9WN2xSTndqc0Jmb1ctN2Z4aXp6RWJRdFEtNHNGeHd4UGlSM1N5bXI4NjB2VFladFJXV3lFdjdwbGtOblFUTWZCWQ?oc=5",
-      "canonical_url": "",
-      "guid": "CBMimAFBVV95cUxNT2xQMFVheXNkaUlBSkRhdXRRNDlKQldLLTNicG0zR3NOdU5EM296eGV3VWxiak9FV251QnZKYWpYVGtzeGZWNkxWTk01SFZQVm1ac2pDMW9WN2xSTndqc0Jmb1ctN2Z4aXp6RWJRdFEtNHNGeHd4UGlSM1N5bXI4NjB2VFladFJXV3lFdjdwbGtOblFUTWZCWQ",
-      "published_ts": 1783256444,
-      "id": "d64adcacb36b0c65c6d24d16"
-    },
-    {
-      "bundle": "Wayne County TOD",
-      "query": "Detroit transit",
-      "title": "Here are the tax proposals Wayne County voters will decide Aug. 4 - MLive.com",
-      "source": "MLive.com",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPd2hYLXVlUUFlMnRoVVFaSVdHM3dQYXJTTUZnR3pLVnRZS09kaTVmSTZnMlZ6cGRvOWhlQkVBTUNvb1RVYjQyY2pXcDdJejd5WXVCME5FcXlWMjdoUDNxTkZDc3p6REU0V0tENHpkZWw1eEtZYllHYnVMOG5EeXlzRlIzX0VuSHZsNXRKYmVkMkRIVEJaMnZXbld1RUFfb1lyam82NFpjMEFWVzJpZnhpYU1B0gHGAUFVX3lxTE1URGxOb0RXcXpWenVoYmNpaWFIR0NIZVZhZFNzaC16WTd4QjJUTkUtU2FtSW0yOW05Y0dfZWg4YnRlVTNLMlNvQkczWV90R21kbTZiUzZfQTBvdVJhQXlJVHNLakt6bklTZXAxTFZvQ0NCT3BnNFc0YU9HTWQzVXJURFdtdVVkRkQtUEU1Z0h0a0phdnJ3RE5KSUNNQUtyUzBaUkZVREdWcXlhdXJTNkhaTi1QRFkzZFJJZkt0bXhpeTUzVnJGdw?oc=5",
-      "canonical_url": "",
-      "guid": "CBMisgFBVV95cUxPd2hYLXVlUUFlMnRoVVFaSVdHM3dQYXJTTUZnR3pLVnRZS09kaTVmSTZnMlZ6cGRvOWhlQkVBTUNvb1RVYjQyY2pXcDdJejd5WXVCME5FcXlWMjdoUDNxTkZDc3p6REU0V0tENHpkZWw1eEtZYllHYnVMOG5EeXlzRlIzX0VuSHZsNXRKYmVkMkRIVEJaMnZXbld1RUFfb1lyam82NFpjMEFWVzJpZnhpYU1B0gHGAUFVX3lxTE1URGxOb0RXcXpWenVoYmNpaWFIR0NIZVZhZFNzaC16WTd4QjJUTkUtU2FtSW0yOW05Y0dfZWg4YnRlVTNLMlNvQkczWV90R21kbTZiUzZfQTBvdVJhQXlJVHNLakt6bklTZXAxTFZvQ0NCT3BnNFc0YU9HTWQzVXJURFdtdVVkRkQtUEU1Z0h0a0phdnJ3RE5KSUNNQUtyUzBaUkZVREdWcXlhdXJTNkhaTi1QRFkzZFJJZkt0bXhpeTUzVnJGdw",
-      "published_ts": 1783256400,
-      "id": "5afc14d3839b1c54e7ffe5f9"
-    },
-    {
-      "bundle": "Indiana TOD",
-      "query": "Indianapolis economic development",
-      "title": "Report: Indiana provided more than $3.5B in development incentives from 2005 to 2025 - The Republic News",
-      "source": "The Republic News",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNR2k1eUJzdHF5NXQ2QmpuYTJHeVNUXzVvYzlTVnZ2MVY1VmZrcURwV2ZNd05laDIza3l5R2dKZXQ5a1hDa0NBMzNNM005bHFoZFpIVkRlU0N4OXRmaTVjdGpidEJ0MTRjeC04MEN3R3g1OTJlYlVKY3RheGJDUmN3Y2NNbWc1eHViRy0yVFhhTnJUaC1NaHduT296WlVyM0FLM3MyZjBJak5lZlN6cGhabFRtZW1ObXdwbVNaREhHMA?oc=5",
-      "canonical_url": "",
-      "guid": "CBMivwFBVV95cUxNR2k1eUJzdHF5NXQ2QmpuYTJHeVNUXzVvYzlTVnZ2MVY1VmZrcURwV2ZNd05laDIza3l5R2dKZXQ5a1hDa0NBMzNNM005bHFoZFpIVkRlU0N4OXRmaTVjdGpidEJ0MTRjeC04MEN3R3g1OTJlYlVKY3RheGJDUmN3Y2NNbWc1eHViRy0yVFhhTnJUaC1NaHduT296WlVyM0FLM3MyZjBJak5lZlN6cGhabFRtZW1ObXdwbVNaREhHMA",
-      "published_ts": 1783252800,
-      "id": "ccd891b6cfbf2144b53f3e9b"
     }
   ]
 }
